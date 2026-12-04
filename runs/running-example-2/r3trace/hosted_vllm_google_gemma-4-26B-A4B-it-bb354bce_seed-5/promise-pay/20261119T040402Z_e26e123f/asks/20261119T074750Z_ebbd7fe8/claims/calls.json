@@ -1,0 +1,41 @@
+[
+  {
+    "step": 1,
+    "kind": "claims",
+    "doc": null,
+    "chunk": null,
+    "tokens": {
+      "prompt": 966,
+      "completion": 88,
+      "total": 1054
+    },
+    "usage": {
+      "prompt_tokens": 966,
+      "total_tokens": 1054,
+      "completion_tokens": 88,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "usd": null,
+    "sends": 1,
+    "resend_wait_seconds": 0.0,
+    "seconds": 0.54,
+    "finish_reason": "stop",
+    "error": null,
+    "served_model": "google/gemma-4-26B-A4B-it",
+    "fingerprint": "vllm-0.33.0-1356755d",
+    "prompt": [
+      {
+        "role": "system",
+        "content": "You will be given a question and an answer that is supported by a collection of quotes. Your job is to extract the exact claims made in the answer, word for word (each sentence, list item or table row), along with the IDs of the quotes that support them, if any.\nReturn exactly one JSON object with the key `claims`, where each item has `text` and `quote_ids`. Output only that JSON.\nPreserve the original wording of each claim exactly as it appears in the answer. Include every claim from the answer once, in the same order it appears. Base quote_ids only on the provided quotes; if no quote supports a claim, use an empty array. Do not guess or infer unsupported quote IDs.\n## Example\n<question>\nWhich bakery sold more loaves in March, and by how much?\n</question>\n<answer>\nRye & Co. sold more loaves in March: 1,240 against Hearth's 980, a difference of 260. Neither report gives prices.\n</answer>\n<quotes>\n### Quote ID: q1\nLoaves sold in March: 1,240.\n### Quote ID: q2\nAll flour is milled on site.\n### Quote ID: q3\nLoaves sold in March: 980.\n### Quote ID: q4\nThe shop is open seven days a week.\n</quotes>\nReply: {\"claims\": [{\"text\": \"Rye & Co. sold more loaves in March: 1,240 against Hearth's 980, a difference of 260.\", \"quote_ids\": [\"q1\", \"q3\"]}, {\"text\": \"Neither report gives prices.\", \"quote_ids\": []}]}"
+      },
+      {
+        "role": "user",
+        "content": "<question>\nWhy didn’t the general-fund proposal go through, and who was behind it?\n</question>\n<answer>\nThe general-fund proposal to fund universal free school meals was rejected by the City Council via a 6-3 vote. The proposal to use the general fund instead of the FEPP levy's cost and risk reserve was put forward by Councilmembers Strauss, Hollingsworth, and Foster.\n</answer>\n<quotes>\n### Quote ID: q1\nThree Seattle City Councilmembers announced a proposal today to fund universal free\nschool meals for all Seattle Public School students starting this fall, while maintaining new\ninvestments aimed at ensuring low-income students have food on their tables at home.\n### Quote ID: q2\nDue to limited\nFEPP levy funding, that would have meant the City of Seattle started funding universal free\nschool meals for all Seattle students in the 2027-2028 school year rather than in the 2026-\n2027 school year, as originally proposed by Mayor Katie Wilson\n### Quote ID: q3\nThis proposal would do both. It would amend the city’s budget to start universal free school\nmeals this fall, while maintaining the new investments in student food security outside of the\nclassroom.\n### Quote ID: q4\nThe amendment would fund the program by using funding from the City of\nSeattle’s general fund.\n### Quote ID: q5\nMoving this investment from the limited FEPP Levy to general\nfund provides more security for the levy’s financial plan and the future of the city’s food\ninvestments.\n### Quote ID: q6\nThe initial proposal for universal school meals funded school meals using funding from the\nFEPP levy’s cost and risk reserve. By using the city’s general fund instead, this will better\nprotect the city’s other levy investments in programs for children and families’ inflation and\ncost increases.\n### Quote ID: q7\nThis is a priority\nof my office and we did the work to find a fiscally\nresponsible path to fund universal school meals within\nthe FEPP levy, which didn’t require cutting services or\neliminating jobs.\n### Quote ID: q8\nYesterday, the Council voted 6-3 to\nwalk away from it.\n### Quote ID: q9\nNow Council is proposing to pull this funding from our\ngeneral fund, which is already facing a $175 million\ndeficit.\n</quotes>"
+      }
+    ],
+    "reasoning": null,
+    "output": "{\"claims\": [{\"text\": \"The general-fund proposal to fund universal free school meals was rejected by the City Council via a 6-3 vote.\", \"quote_ids\": [\"q8\"]}, {\"text\": \"The proposal to use the general fund instead of the FEPP levy's cost and risk reserve was put forward by Councilmembers Strauss, Hollingsworth, and Foster.\", \"quote_ids\": []}]}"
+  }
+]

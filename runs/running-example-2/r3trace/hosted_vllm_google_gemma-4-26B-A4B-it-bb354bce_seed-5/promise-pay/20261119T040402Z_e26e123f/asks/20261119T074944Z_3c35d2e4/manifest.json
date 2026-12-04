@@ -1,0 +1,63 @@
+{
+  "r3con_version": "0.6.37",
+  "litellm_version": "1.108.0",
+  "task": "Why didn’t the general-fund proposal go through, and who was behind it?",
+  "n_docs": 449,
+  "context_chars": null,
+  "run_folder": "20261119T074944Z_3c35d2e4",
+  "config": {
+    "name": "default",
+    "model": "gemma-4-26B-A4B-it",
+    "relevance_rounds": 2,
+    "reasoning": "direct",
+    "evidence_level": "sentence",
+    "claims": true,
+    "prompts": {
+      "relevance/first-round": "v3",
+      "relevance/later-rounds": "v4",
+      "structuring/schema": "v2",
+      "structuring/parsing": "v4",
+      "reasoning/direct": "v5",
+      "reasoning/coding": "v4",
+      "claims": "v1"
+    },
+    "params": {
+      "max_tokens": 8192
+    },
+    "overrides": {
+      "model": "gemma-4-26B-A4B-it",
+      "params": {
+        "max_tokens": 8192
+      }
+    }
+  },
+  "litellm_model": "hosted_vllm/google/gemma-4-26B-A4B-it",
+  "sources": {
+    "config": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/configs/default.yaml",
+    "prompts": {
+      "relevance/first-round": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/prompts/relevance/first-round/v3.yaml",
+      "relevance/later-rounds": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/prompts/relevance/later-rounds/v4.yaml",
+      "structuring/schema": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/prompts/structuring/schema/v2.yaml",
+      "structuring/parsing": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/prompts/structuring/parsing/v4.yaml",
+      "reasoning/direct": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/prompts/reasoning/direct/v5.yaml",
+      "reasoning/coding": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/prompts/reasoning/coding/v4.yaml",
+      "claims": "/Users/michaeltheologitis/Code/r3con-demo-evals/.venv/lib/python3.13/site-packages/r3con/prompts/claims/v1.yaml"
+    }
+  },
+  "settings": {
+    "doc_workers": 16,
+    "reasoning_max_turns": 30,
+    "relevance_max_attempts": 3,
+    "schema_max_attempts": 5,
+    "parsing_max_attempts": 5,
+    "reasoning_max_attempts": 3,
+    "llm_temporary_error_retries": 10,
+    "llm_retry_max_wait_seconds": 60,
+    "llm_retry_max_total_seconds": 300,
+    "llm_empty_content_retries": 3,
+    "reasoning_parse_max_toks": 16000,
+    "window_margin_percent": 15
+  },
+  "created": "2026-11-19T07:49:44+00:00",
+  "ask_of": "20261119T040402Z_e26e123f"
+}

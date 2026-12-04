@@ -1,0 +1,20 @@
+{
+  "schema_code": "from pydantic import BaseModel, Field\n\nclass SchoolMealProgram(BaseModel):\n    \"\"\"Information regarding a program providing free meals to Seattle public school students.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals Program', 'New School Meals Program')\")\n    implementation_status: str | None = Field(description=\"The status of the program: e.g., proposed, delayed, implemented, restored\")\n    start_date: str | None = Field(description=\"The planned or actual start date or school year (e.g., 'Fall 2026', '2027-2028 school year')\")\n    scope: str | None = Field(description=\"Who the program covers and where (e.g., 'all students at 53 SPS sites', 'every student in every school')\")\n    funding_sources: list[str] = Field(description=\"The specific funds or taxes used to pay for the program (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax', 'General Fund', 'Millionaire's Tax')\")\n    allocation_amount: str | None = Field(description=\"The specific dollar amount allocated to the program if mentioned\")\n    notes: str | None = Field(description=\"Any other relevant details, such as reasons for delays or specific conditions of funding\")\n\nclass Parse(BaseModel):\n    school_meal_programs: list[SchoolMealProgram]",
+  "thought": "The task asks about the status of a specific promise (free food for students) and the funding mechanisms used. Since different documents report different timelines (original promise, delayed start, restored start) and various funding sources (FEPP Levy, JumpStart tax, General Fund, Millionaires Tax), the schema must capture any mention of a school meal program, its implementation status/timeline, and the specific financial sources associated with it.",
+  "attempts": [
+    {
+      "schema_code": "from pydantic import BaseModel, Field\n\nclass SchoolMealProgram(BaseModel):\n    \"\"\"Information regarding a program providing free meals to Seattle public school students.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals Program', 'New School Meals Program')\")\n    implementation_status: str | None = Field(description=\"The status of the program: e.g., proposed, delayed, implemented, restored\")\n    start_date: str | None = Field(description=\"The planned or actual start date or school year (e.g., 'Fall 2026', '2027-2028 school year')\")\n    scope: str | None = Field(description=\"Who the program covers and where (e.g., 'all students at 53 SPS sites', 'every student in every school')\")\n    funding_sources: list[str] = Field(description=\"The specific funds or taxes used to pay for the program (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax', 'General Fund', 'Millionaire's Tax')\")\n    allocation_amount: str | None = Field(description=\"The specific dollar amount allocated to the program if mentioned\")\n    notes: str | None = Field(description=\"Any other relevant details, such as reasons for delays or specific conditions of funding\")\n\nclass Parse(BaseModel):\n    school_meal_programs: list[SchoolMealProgram]",
+      "error": null,
+      "thought": "The task asks about the status of a specific promise (free food for students) and the funding mechanisms used. Since different documents report different timelines (original promise, delayed start, restored start) and various funding sources (FEPP Levy, JumpStart tax, General Fund, Millionaires Tax), the schema must capture any mention of a school meal program, its implementation status/timeline, and the specific financial sources associated with it."
+    }
+  ],
+  "totals": {
+    "n_steps": 1,
+    "tokens": {
+      "prompt": 16738,
+      "completion": 421,
+      "total": 17159
+    },
+    "usd": null
+  }
+}

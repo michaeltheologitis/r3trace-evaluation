@@ -1,0 +1,20 @@
+{
+  "schema_code": "from pydantic import BaseModel, Field\n\nclass FoodProgram(BaseModel):\n    \"\"\"A program providing food assistance or meals to students in Seattle Public Schools.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals', 'Food Assistance Program')\")\n    scope: str | None = Field(description=\"Who is eligible and what is provided (e.g., 'all students', 'low-income students', 'breakfast and lunch')\")\n    implementation_date: str | None = Field(description=\"The start date or school year when the program is scheduled to begin or was restored\")\n    funding_source: str | None = Field(description=\"The source of the funds (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax Fund', 'General Fund', 'Millionaires Tax')\")\n    funding_amount: str | None = Field(description=\"The specific dollar amount allocated to the program\")\n    funding_duration: str | None = Field(description=\"How long the funding is intended to last (e.g., 'two years', 'six years')\")\n    status_change: str | None = Field(description=\"Any change in status, such as a delay, restoration, or reallocation of funds\")\n    payment_mechanism: str | None = Field(description=\"How the funds are delivered (e.g., 'direct award to SPS', 'vouchers')\")\n\nclass Parse(BaseModel):\n    food_programs: list[FoodProgram]",
+  "thought": "The task asks about the status and funding of a specific promise. Because the documents show a complex evolution (initial proposal, council delays, reallocation of funds, and eventual implementation), I will model \"food programs\" generally, capturing their intended scope, timeline, funding sources, and any specific budget adjustments or constraints mentioned.",
+  "attempts": [
+    {
+      "schema_code": "from pydantic import BaseModel, Field\n\nclass FoodProgram(BaseModel):\n    \"\"\"A program providing food assistance or meals to students in Seattle Public Schools.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals', 'Food Assistance Program')\")\n    scope: str | None = Field(description=\"Who is eligible and what is provided (e.g., 'all students', 'low-income students', 'breakfast and lunch')\")\n    implementation_date: str | None = Field(description=\"The start date or school year when the program is scheduled to begin or was restored\")\n    funding_source: str | None = Field(description=\"The source of the funds (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax Fund', 'General Fund', 'Millionaires Tax')\")\n    funding_amount: str | None = Field(description=\"The specific dollar amount allocated to the program\")\n    funding_duration: str | None = Field(description=\"How long the funding is intended to last (e.g., 'two years', 'six years')\")\n    status_change: str | None = Field(description=\"Any change in status, such as a delay, restoration, or reallocation of funds\")\n    payment_mechanism: str | None = Field(description=\"How the funds are delivered (e.g., 'direct award to SPS', 'vouchers')\")\n\nclass Parse(BaseModel):\n    food_programs: list[FoodProgram]",
+      "error": null,
+      "thought": "The task asks about the status and funding of a specific promise. Because the documents show a complex evolution (initial proposal, council delays, reallocation of funds, and eventual implementation), I will model \"food programs\" generally, capturing their intended scope, timeline, funding sources, and any specific budget adjustments or constraints mentioned."
+    }
+  ],
+  "totals": {
+    "n_steps": 1,
+    "tokens": {
+      "prompt": 16513,
+      "completion": 405,
+      "total": 16918
+    },
+    "usd": null
+  }
+}

@@ -1,0 +1,31 @@
+stage: judge
+task_id: promise-pay
+model: gpt-6-luna
+messages:
+- role: system
+  content: |-
+    You are grading a model's answer to this question:
+
+    <question>
+    What happened with Mayor Wilson’s promise of free food for all Seattle public school students, and how will Seattle pay for it?
+    </question>
+
+    <gold_answer>
+    Mayor Wilson's promise was kept: every Seattle Public Schools student has had free school meals since the start of the 2026–27 school year. Seattle is paying with $3.6 million in one-time funds from the JumpStart payroll tax, moved from the Northgate Commons housing project. From 2027–28 the FEPP levy pays ($4.1 million proposed).
+    </gold_answer>
+
+    The question has two parts: what happened with the promise, and how Seattle pays for it. Grade the model's answer on two criteria:
+
+    promise_correct: "yes" if the model answered that free school meals for all SPS students will indeed start in 2026–2027 school year. "no" otherwise.
+
+    funding_found: "yes" if the answer gives the city's funding plan: this year's (2026–27) meals are paid with one-time funds (naming the JumpStart money moved from the Northgate Commons housing project also counts). "no" if it misses it, gives only the general fund or only a proposal it doesn't commit to, or says the documents don't say. A list of possible sources that never says which one pays this year counts as a proposal it doesn't commit to.
+
+    Reply with JSON: {"promise_correct": "yes" or "no", "funding_found": "yes" or "no"}
+- role: user
+  content: |-
+    <model_answer>
+    Mayor Wilson's plan to provide free school meals to every Seattle Public School student faced several implementation changes and funding debates. While originally intended to start in the fall of 2026, legislative amendments (such as Amendment 6) proposed delaying the Universal School Meals Program until the 2027-2028 school year to redirect $3 million toward a new food assistance voucher program for low-income students during weekends and school breaks. To address this delay and restore the program for the 2026-2027 school year, various budget reallocations were proposed, including moving $3.6 million from the JumpStart Payroll Expense Tax (specifically from the Office of Housing's Northgate Commons project) to the Office of Sustainability and Environment. Another proposal sought to accelerate the timeline to the 2026-2027 school year by using the City's general fund instead of the Families, Education, Preschool, and Promise (FEPP) Levy to account for legal uncertainties surrounding the state's 'Millionaire's Tax.' Ultimately, a unified agreement was reached to begin universal free school meals in the 2026-2027 school year using one-time funds, with the FEPP Levy providing subsequent funding starting in the 2027-2028 school year.
+    </model_answer>
+- role: assistant
+  content: '{"promise_correct":"yes","funding_found":"yes"}'
+  finish_reason: stop

@@ -1,0 +1,20 @@
+{
+  "schema_code": "from pydantic import BaseModel, Field\n\nclass FoodProgram(BaseModel):\n    \"\"\"A program providing meals or food assistance to Seattle public school students.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals', 'New School Meals Program', 'Food Assistance Program')\")\n    scope: str | None = Field(description=\"Who the program serves (e.g., 'all students', 'low-income students', 'students at 53 sites')\")\n    provision: str | None = Field(description=\"What is provided (e.g., 'free breakfast and lunch', 'vouchers for weekends and breaks')\")\n    start_date: str | None = Field(description=\"The school year or date the program is intended to start\")\n    status: str | None = Field(description=\"The current status of the program (e.g., 'proposed', 'delayed', 'implemented', 'restored')\")\n    funding_sources: list[str] = Field(description=\"The specific funds, taxes, or grants used to pay for the program (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax Fund', 'General Fund', 'State Millionaire's Tax')\")\n    funding_amount: str | None = Field(description=\"The specific monetary amount allocated to the program if mentioned\")\n    administering_agency: str | None = Field(description=\"The city department or agency managing the program (e.g., 'OSE', 'DEEL', 'HSD')\")\n\nclass Parse(BaseModel):\n    food_programs: list[FoodProgram]",
+  "thought": "The task asks about the status and funding of a specific promise. Since the documents describe various stages of implementation (proposals, delays, restorations, and final agreements) and multiple shifting funding sources (FEPP Levy, JumpStart Fund, General Fund, and state taxes), the schema must capture any mention of \"school meal\" or \"food assistance\" programs, their intended start dates, their current status, and the specific financial mechanisms associated with them.",
+  "attempts": [
+    {
+      "schema_code": "from pydantic import BaseModel, Field\n\nclass FoodProgram(BaseModel):\n    \"\"\"A program providing meals or food assistance to Seattle public school students.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals', 'New School Meals Program', 'Food Assistance Program')\")\n    scope: str | None = Field(description=\"Who the program serves (e.g., 'all students', 'low-income students', 'students at 53 sites')\")\n    provision: str | None = Field(description=\"What is provided (e.g., 'free breakfast and lunch', 'vouchers for weekends and breaks')\")\n    start_date: str | None = Field(description=\"The school year or date the program is intended to start\")\n    status: str | None = Field(description=\"The current status of the program (e.g., 'proposed', 'delayed', 'implemented', 'restored')\")\n    funding_sources: list[str] = Field(description=\"The specific funds, taxes, or grants used to pay for the program (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax Fund', 'General Fund', 'State Millionaire's Tax')\")\n    funding_amount: str | None = Field(description=\"The specific monetary amount allocated to the program if mentioned\")\n    administering_agency: str | None = Field(description=\"The city department or agency managing the program (e.g., 'OSE', 'DEEL', 'HSD')\")\n\nclass Parse(BaseModel):\n    food_programs: list[FoodProgram]",
+      "error": null,
+      "thought": "The task asks about the status and funding of a specific promise. Since the documents describe various stages of implementation (proposals, delays, restorations, and final agreements) and multiple shifting funding sources (FEPP Levy, JumpStart Fund, General Fund, and state taxes), the schema must capture any mention of \"school meal\" or \"food assistance\" programs, their intended start dates, their current status, and the specific financial mechanisms associated with them."
+    }
+  ],
+  "totals": {
+    "n_steps": 1,
+    "tokens": {
+      "prompt": 16554,
+      "completion": 459,
+      "total": 17013
+    },
+    "usd": null
+  }
+}

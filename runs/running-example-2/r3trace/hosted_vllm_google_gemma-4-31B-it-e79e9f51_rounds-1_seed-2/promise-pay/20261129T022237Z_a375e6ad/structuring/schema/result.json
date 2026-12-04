@@ -1,0 +1,20 @@
+{
+  "schema_code": "from pydantic import BaseModel, Field\n\nclass SchoolMealProgram(BaseModel):\n    \"\"\"Information regarding a program providing free meals or food assistance to Seattle public school students.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals Program', 'Food Assistance Program')\")\n    target_population: str | None = Field(description=\"Who is eligible for the meals (e.g., 'all students', 'low-income students')\")\n    status: str | None = Field(description=\"The current status or fate of the program (e.g., 'proposed', 'delayed', 'implemented', 'restored')\")\n    implementation_date: str | None = Field(description=\"The intended or actual start date/school year (e.g., '2026-2027', 'September 2026')\")\n    funding_source: str | None = Field(description=\"The specific source of funding (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax Fund', 'General Fund', 'Millionaire's Tax')\")\n    funding_amount: str | None = Field(description=\"The amount of money allocated or reallocated for the program\")\n    funding_details: str | None = Field(description=\"Additional details on how the payment is handled, such as specific budget line reductions or offsets\")\n\nclass Parse(BaseModel):\n    school_meal_programs: list[SchoolMealProgram]",
+  "thought": "The task asks about the status (what happened) and the funding (how it's paid for) of a specific promise. The summaries reveal a complex timeline involving delays, budget reallocations, different funding sources (FEPP Levy, JumpStart Fund, General Fund, Millionaire's Tax), and different program variations (Universal School Meals vs. Food Assistance vouchers). I will model this by capturing any mention of a \"free food\" or \"school meals\" program, its intended start date, its status, and the specific funding sources associated with it.",
+  "attempts": [
+    {
+      "schema_code": "from pydantic import BaseModel, Field\n\nclass SchoolMealProgram(BaseModel):\n    \"\"\"Information regarding a program providing free meals or food assistance to Seattle public school students.\"\"\"\n    program_name: str | None = Field(description=\"The name of the program (e.g., 'Universal School Meals Program', 'Food Assistance Program')\")\n    target_population: str | None = Field(description=\"Who is eligible for the meals (e.g., 'all students', 'low-income students')\")\n    status: str | None = Field(description=\"The current status or fate of the program (e.g., 'proposed', 'delayed', 'implemented', 'restored')\")\n    implementation_date: str | None = Field(description=\"The intended or actual start date/school year (e.g., '2026-2027', 'September 2026')\")\n    funding_source: str | None = Field(description=\"The specific source of funding (e.g., 'FEPP Levy', 'JumpStart Payroll Expense Tax Fund', 'General Fund', 'Millionaire's Tax')\")\n    funding_amount: str | None = Field(description=\"The amount of money allocated or reallocated for the program\")\n    funding_details: str | None = Field(description=\"Additional details on how the payment is handled, such as specific budget line reductions or offsets\")\n\nclass Parse(BaseModel):\n    school_meal_programs: list[SchoolMealProgram]",
+      "error": null,
+      "thought": "The task asks about the status (what happened) and the funding (how it's paid for) of a specific promise. The summaries reveal a complex timeline involving delays, budget reallocations, different funding sources (FEPP Levy, JumpStart Fund, General Fund, Millionaire's Tax), and different program variations (Universal School Meals vs. Food Assistance vouchers). I will model this by capturing any mention of a \"free food\" or \"school meals\" program, its intended start date, its status, and the specific funding sources associated with it."
+    }
+  ],
+  "totals": {
+    "n_steps": 1,
+    "tokens": {
+      "prompt": 16892,
+      "completion": 450,
+      "total": 17342
+    },
+    "usd": null
+  }
+}

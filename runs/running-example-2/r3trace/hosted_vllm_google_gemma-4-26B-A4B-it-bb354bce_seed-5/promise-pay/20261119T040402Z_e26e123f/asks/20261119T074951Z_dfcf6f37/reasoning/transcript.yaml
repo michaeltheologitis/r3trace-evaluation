@@ -1,0 +1,2502 @@
+stage: reasoning
+task_id: 20261119T074951Z_dfcf6f37
+model: gemma-4-26B-A4B-it
+messages:
+- role: system
+  content: |-
+    You are an expert assistant who answers a task directly, in this one reply, without writing code: nothing you write is executed, and there is no further turn. Think it through before you reply, then reply with the two fields described under Output below.
+
+    ## The task and your two views
+
+    You answer a task about a collection of documents using two views of them, both laid out for you below and both reliable: the per-document **task-conditioned summaries**, and a structured **`parse`** of the facts extracted from those documents (shown in full below). Neither view is more authoritative than the other — read both, and cross-check them where they overlap; when one is thin or silent on a point, lean on the other. Both views are already in front of you, so the answer is very often already there to be read.
+
+    ## Document summaries
+
+    A short, per-document summary of what each document contributes toward the task, headed by the ID of the document it describes (**Document ID: <ID>**). This is a co-equal view, not just background: it often carries context the parse compresses away, and sometimes the very fact the task needs. Read it together with the parse.
+
+    ### Document ID: 3f7850
+    An implementation and evaluation plan for the 2025 Families, Education, Preschool, and Promise (FEPP) Levy. Regarding the task, the document outlines a 'New School Meals Program' that will provide free breakfast and lunch to all students at 53 Seattle Public Schools (SPS) sites during the school year. This program is specifically intended to support students who do not currently receive free or reduced meals through federal or state programs. The plan specifies that the Office of Sustainability & Environment (OSE) will direct award funding to SPS to implement these meals through the 2027-2028 school year, with the expectation that state funding will support the program thereafter.
+
+    ### Document ID: bd0e4a
+    null
+
+    ### Document ID: baef46
+    This document is a policy consideration memo from the Select Committee on the Families, Education, Preschool, and Promise (FEPP) Levy regarding its Implementation and Evaluation Plan. Regarding the task, it notes that a new Universal School Meals Program will provide two years of funding for free meals at 53 schools for students not supported by federal programs. This program is supported by reducing the Cost and Risk Reserve Funds and assumes that the State''s "Millionaire's Tax" will fund the program after the initial two years.
+
+    ### Document ID: f5f772
+    A legislative amendment (Amendment 1 to CB #121240) regarding the FEPP Levy Implementation and Evaluation Plan. Regarding the task, the document does not mention Mayor Wilson's promise of free food or the specific funding mechanisms for school meals; instead, it proposes the formation of an Interdepartmental Team (IDT) involving DEEL, HSD, OSE, and SPR to coordinate the implementation and evaluation of programs funded by the FEPP Levy.
+
+    ### Document ID: 5802a6
+    (no relevant summary for this task)
+
+    ### Document ID: d568ac
+    A legislative amendment (Amendment 11 to CB #121240) regarding the FEPP Levy Implementation and Evaluation Plan. Regarding the task, the document is not relevant, as it focuses on prioritizing Seattle Promise Pathway Programs to support pre-apprenticeship and apprenticeship programs leading to City of Seattle careers; it does not mention Mayor Wilson's promise of free food or any school meal funding mechanisms.
+
+    ### Document ID: a8173d
+    (no relevant summary for this task)
+
+    ### Document ID: e67c0c
+    (no relevant summary for this task)
+
+    ### Document ID: 6b2056
+    This document is Amendment 4 to CB #121240, a legislative proposal concerning the FEPP Levy Implementation and Evaluation Plan. Regarding the task, it proposes reallocating $927,710 originally intended for the Seattle Preschool Program (SPP) Waitlist Voucher Pilot in the 2026-2027 school year toward funding food assistance for low-income K-12 students during weekends and school breaks (excluding summer). The amendment also specifies that the SPP Waitlist Voucher Pilot would be delayed until the 2027-2028 school year.
+
+    ### Document ID: 76e7e8
+    null
+
+    ### Document ID: 86f9d8
+    This document is a legislative amendment (Amendment 6 to CB #121240) regarding the FEPP Levy Implementation and Evaluation Plan. It proposes a plan to provide $500,000 annually over six years for a food assistance program that provides vouchers to low-income students for use during weekends and school breaks (excluding summer). To fund this, the amendment proposes delaying the implementation of the Universal School Meals Program until the 2027-2028 school year, which would free up $3,000,000 for the voucher program and leave $4.7 million for the delayed school meals program. The document notes this delay is intended to allow time to assess the long-term viability of the program given legal challenges to the Millionaire Tax.
+
+    ### Document ID: dc6f3d
+    A legislative amendment (Amendment 7 to CB 121240) regarding the FEPP Levy Implementation and Evaluation Plan. This document is not relevant to the task, as it concerns allowing elementary school Restorative Practices Coordinators to be part-time and does not mention Mayor Wilson, free school meals, or any related funding mechanisms.
+
+    ### Document ID: ddbc39
+    A legislative amendment (Amendment 8 to CB #121240) to the FEPP Levy Implementation and Evaluation Plan. Regarding the task, this document is not relevant, as it focuses on school safety investments—specifically requiring a report on the coordination of programs like Restorative Practices and Opportunity-Based Mentoring—and does not mention Mayor Wilson, a promise of free food, or meal program funding.
+
+    ### Document ID: a42d5a
+    (no relevant summary for this task)
+
+    ### Document ID: 60843a
+    This document is the Implementation and Evaluation Plan for the Families, Education, Preschool, and Promise (FEPP) Levy, a $1.3 billion investment in Seattle children and youth. Regarding the task, it details a 'New School Meals Program' managed by the Office of Sustainability & Environment (OSE) that provides free breakfast and lunch to students at 53 Seattle Public Schools who do not currently receive free or reduced meals through federal or state programs. The document specifies that this program is funded by the FEPP Levy for two years, in anticipation of subsequent state funding.
+
+    ### Document ID: 59b068
+    A legislative amendment (Amendment 4 to CB #121240) regarding the FEPP Levy Implementation and Evaluation Plan. Regarding the task, the document proposes reallocating $927,710—originally intended for the SPP Waitlist Voucher Pilot in the 2026-2027 school year—to fund a 'Food Assistance Program.' This program would provide food vouchers to low-income K-12 students to use during weekends and school breaks (excluding summer).
+
+    ### Document ID: 5e95b6
+    This document is an amendment (Amendment 6, Version 2) to the FEPP Levy Implementation and Evaluation Plan. Regarding the task, it proposes a plan to provide food assistance via vouchers to low-income students during weekends and school breaks (excluding summer) starting in the 2026-2027 school year, at a cost of $500,000 annually for six years. To fund this, the amendment proposes delaying the implementation of the Universal School Meals Program until the 2027-2028 school year, which would free up $3,000,000. This delay is intended to allow time to assess the long-term viability of the program in light of legal challenges and potential ballot measures regarding the state's "Millionaire's Tax."
+
+    ### Document ID: d062da
+    This document is a package of proposed amendments to the 2026 FEPP Levy Implementation and Evaluation Plan. Regarding the task, it specifies that the Office of Sustainability & Environment (OSE) will direct award funding to Seattle Public Schools to implement the School Meals program through the 2027-2028 school year, with funding subject to the Plan's competitive processes.
+
+    ### Document ID: 128b17
+    null
+
+    ### Document ID: bea520
+    This document is the Implementation and Evaluation Plan for the 2026-2031 Families, Education, Preschool, and Promise (FEPP) Levy. Regarding the task, it details a "New School Meals Program" that will provide free breakfast and lunch to students at 53 Seattle Public Schools who do not currently receive free or reduced meals through federal or state programs. The plan specifies that the Office of Sustainability & Environment (OSE) will administer these funds. The program is funded by the FEPP Levy for two years, with the expectation that state funding will support the program thereafter.
+
+    ### Document ID: cf8519
+    This document is the Implementation and Evaluation Plan for the Families, Education, Preschool, and Promise (FEPP) Levy, a $1.3 billion investment in Seattle children and youth approved by voters in 2025. Regarding the task, it outlines a "New School Meals Program" (categorized under "Universal School Meals") that will provide free breakfast and lunch to students at 53 Seattle Public Schools sites who do not currently receive free or reduced meals through federal or state programs. The plan specifies that the Office of Sustainability & Environment (OSE) will administer these services, which are funded by the FEPP Levy for two years in anticipation of subsequent state funding.
+
+    ### Document ID: eb10d2
+    A legislative amendment (Amendment A to CB #121240) regarding the FEPP Levy Implementation and Evaluation Plan. This document is not relevant to the task, as it focuses on expansion considerations and implementation timelines for the Seattle Preschool Program (SPP), rather than Mayor Wilson's promise of free school meals or their funding.
+
+    ### Document ID: 704b0a
+    This document is the Implementation and Evaluation Plan for the Families, Education, Preschool, and Promise (FEPP) Levy, a $1.3 billion, six-year investment in Seattle youth. Regarding the task, it details a 'New School Meals Program' under the 'Basic Needs' strategy that will provide breakfast and lunch at no cost to students at 53 Seattle Public Schools sites. This program is intended to serve students who do not currently receive free or reduced meals through federal or state programs. The document specifies that this initiative is funded by the FEPP Levy for two years, with the expectation that state funding will support the program thereafter.
+
+    ### Document ID: 3d2041
+    This document is the Implementation and Evaluation Plan for the Families, Education, Preschool, and Promise (FEPP) Levy, a $1.3 billion investment in Seattle youth. Regarding the task, the document outlines a "New School Meals Program" designed to provide breakfast and lunch at no cost during the school year to students at 53 Seattle Public Schools who do not currently qualify for federal or state free/reduced meal programs. The plan specifies that this program is funded by the FEPP Levy for a two-year period, with the expectation that state funding will support the program thereafter. It also notes that the Office of Sustainability & Environment (OSE) will administer these investments.
+
+    ### Document ID: 52b9c6
+    This document is the Implementation and Evaluation Plan for the Families, Education, Preschool, and Promise (FEPP) Levy. Regarding the task, it outlines a 'New School Meals Program' that will provide free breakfast and lunch to students at 53 Seattle Public Schools who do not currently receive free or reduced meals through federal or state programs. The plan specifies that this program will be funded by the FEPP Levy for two years, in anticipation of future state funding supporting the program thereafter. Additionally, it describes a 'Food Assistance Program' that provides food assistance via vouchers to low-income students during weekends and school breaks (excluding summer).
+
+    ### Document ID: 661dc3
+    null
+
+    ### Document ID: 95a868
+    (no relevant summary for this task)
+
+    ### Document ID: 5fe0fb
+    (no relevant summary for this task)
+
+    ### Document ID: 26459e
+    (no relevant summary for this task)
+
+    ### Document ID: 9135a3
+    null
+
+    ### Document ID: 9cb860
+    (no relevant summary for this task)
+
+    ### Document ID: 47f2d4
+    (no relevant summary for this task)
+
+    ### Document ID: cc30c8
+    (no relevant summary for this task)
+
+    ### Document ID: 95ca88
+    null
+
+    ### Document ID: fc44cb
+    null
+
+    ### Document ID: 39dbe4
+    A legislative amendment (Amendment 4 to CB 121253) regarding the 2026 Mid-Year Supplemental Budget. To address the delay in the universal free school meals program (which was pushed from 2026-2027 to 2027-2028 to fund weekend/break food assistance), this amendment proposes reallocating $3.6 million from the JumpStart Payroll Expense Tax (JSF) fund. Specifically, it reduces the appropriation for the Office of Housing's Northgate Commons project to provide $3.6 million to the Office of Sustainability and Environment to implement universal meals for students at the 53 schools not currently covered by federal or state programs during the 2026-2027 school year.
+
+    ### Document ID: 71bdf0
+    A legislative amendment (Amendment 5 to CB 121253) regarding the 2026 Mid-Year Supplemental Ordinance. Regarding the task, this document does not mention Mayor Wilson or a promise of free food for all students; it details a reallocation of $300,000 from the JumpStart Fund (specifically reducing the Northgate Commons project budget in the Office of Housing) to the Human Services Department to support LGBTQ community organizations with emergency shelter, food access, and employment support.
+
+    ### Document ID: 1fac36
+    null
+
+    ### Document ID: 42a5b4
+    A summary of proposed amendments to the Council Bill 121253 mid-year supplemental budget. Regarding the task, Item #4 proposes an amendment to restore the Universal School Meals Program for the 2026-2027 school year by reallocating $3.6 million from the JumpStart Payroll Expense Tax (JSF) Fund to the Office of Sustainability and Environment (OSE). This reallocation would be achieved by reducing the JumpStart Fund appropriation for the Office of Housing's Northgate Commons project.
+
+    ### Document ID: 0b85e6
+    (no relevant summary for this task)
+
+    ### Document ID: ad271b
+    (no relevant summary for this task)
+
+    ### Document ID: 8ad5a4
+    A Seattle City Council ordinance (Council Bill 121253) amending the 2026 Budget. Regarding the task, the document details several budget reallocations: it decreases the Office of Sustainability and Environment's (OSE) Payroll Expense Tax appropriation for the Universal School Meals program by $3,600,000 (Item 1.23) and increases it by $3,600,000 (Item 2.41).
+
+    ### Document ID: 9d1440
+    null
+
+    ### Document ID: 6f1048
+    A 2026 Mid-Year Supplemental Ordinance summary table. Regarding the task, the document details two specific budget reallocations: first, $3.6 million is reallocated from the JumpStart Payroll Expense Tax (JSF) via the Office of Housing's Northgate Commons project to the Office of Sustainability and Environment to implement the Universal School Meals program for the 2026-2027 school year; second, $300,000 from the same JumpStart Fund via the Northgate Commons project is reallocated to the Human Services Department to support LGBTQ community organizations with food access and other essential needs.
+
+    ### Document ID: fd1a9a
+    A legislative amendment (Amendment A to CB 121253) to the 2026 Mid-Year Supplemental Ordinance. Regarding the task, the document does not mention Mayor Wilson, a promise of free food for students, or any funding mechanisms related to school meals; it focuses on adding $500,000 in General Fund money to the Human Services Department for community investments and outreach positions in specific Seattle neighborhoods.
+
+    ### Document ID: 36a15f
+    (no relevant summary for this task)
+
+    ### Document ID: 3abf45
+    A Seattle City Council ordinance (Council Bill 121253) amending the 2026 Budget. Regarding the task, the document contains a budget reallocation in Section 2.41 that increases the appropriation for the Office of Sustainability and Environment's Universal School Meals program by $3,600,000, sourced from the Payroll Expense Tax (14500) under the Multifamily Housing budget line (14500-BO-HU-3000).
+
+    ### Document ID: 59c0f8
+    null
+
+    ### Document ID: f931d2
+    A 2026 Mid-Year Supplemental Ordinance summary detail table. Regarding the task, the document describes two budget reallocations to support food access and school meals: first, $3.6 million is reallocated from the JumpStart Payroll Expense Tax (JSF) fund—specifically from the Office of Housing's Northgate Commons project—to the Office of Sustainability and Environment to implement the Universal School Meals program for the 2026-2027 school year. Second, $300,000 from the JSF is reallocated to the Human Services Department to support LGBTQ community organizations in providing services including food access.
+
+    ### Document ID: a3d14d
+    (no relevant summary for this task)
+
+    ### Document ID: 5deb75
+    A 2026 Mid-Year Supplemental Ordinance for the City of Seattle. Regarding the task, the document details several budget adjustments, including a $3.6 million decrease in appropriations for the Office of Housing's Multifamily Housing budget (sourced from the Payroll Expense Tax) and a $3.6 million increase in appropriations for the Office of Sustainability and Environment (also sourced from the Payroll Expense Tax) to implement a Universal School Meals program for the 2026-2027 school year.
+
+    ### Document ID: 631ea6
+    (no relevant summary for this task)
+
+    ### Document ID: 28beb8
+    (no relevant summary for this task)
+
+    ### Document ID: 5752e4
+    (no relevant summary for this task)
+
+    ### Document ID: b761fb
+    (no relevant summary for this task)
+
+    ### Document ID: 4a8533
+    A municipal budget overview for the 2027-28 proposed budget. Regarding the task, the document includes a $4.14 million one-time investment for Universal School Meals through the Department of Education & Early Learning (DEEL). It also notes an ongoing $655,000 investment to provide food assistance to low-income students during weekends and school breaks, following a City Council proposal.
+
+    ### Document ID: e67344
+    (no relevant summary for this task)
+
+    ### Document ID: 77645f
+    (no relevant summary for this task)
+
+    ### Document ID: 9a1a04
+    (no relevant summary for this task)
+
+    ### Document ID: a10b96
+    (no relevant summary for this task)
+
+    ### Document ID: 34b3c3
+    (no relevant summary for this task)
+
+    ### Document ID: 5a87bf
+    (no relevant summary for this task)
+
+    ### Document ID: 604584
+    A budget overview presentation from the Human Services Department for the 2027 and 2028 proposed budgets. Regarding the task, the document outlines Mayor Wilson's priority to support ongoing funding for food banks and meal programs by retaining $4 million in otherwise expiring one-time 2026 General Fund investments and making them an ongoing investment ($3 million for food banks and $1 million for meal programs). It does not mention a specific promise of free food for all Seattle public school students.
+
+    ### Document ID: 76e63c
+    (no relevant summary for this task)
+
+    ### Document ID: 563dfa
+    (no relevant summary for this task)
+
+    ### Document ID: d72027
+    A budget overview presentation for the Office of Housing regarding the 2027-2028 proposed budget. Regarding the task, the document notes that a 2026 year-end supplemental ordinance will make a one-time reduction of $65 million from the Office of Housing's fund balance within the JumpStart Payroll Expense Tax Fund. The document does not mention Mayor Wilson, a promise of free food, or any school meal programs.
+
+    ### Document ID: 293057
+    (no relevant summary for this task)
+
+    ### Document ID: 818a27
+    (no relevant summary for this task)
+
+    ### Document ID: f32b7f
+    (no relevant summary for this task)
+
+    ### Document ID: 2f607d
+    (no relevant summary for this task)
+
+    ### Document ID: 1b902e
+    (no relevant summary for this task)
+
+    ### Document ID: 0c9d91
+    (no relevant summary for this task)
+
+    ### Document ID: b67f30
+    (no relevant summary for this task)
+
+    ### Document ID: 9a952a
+    (no relevant summary for this task)
+
+    ### Document ID: 8c37b1
+    (no relevant summary for this task)
+
+    ### Document ID: 15488d
+    (no relevant summary for this task)
+
+    ### Document ID: b3f777
+    (no relevant summary for this task)
+
+    ### Document ID: 1695b4
+    (no relevant summary for this task)
+
+    ### Document ID: b6fe97
+    (no relevant summary for this task)
+
+    ### Document ID: 0d898a
+    (no relevant summary for this task)
+
+    ### Document ID: 2737b4
+    (no relevant summary for this task)
+
+    ### Document ID: 637717
+    (no relevant summary for this task)
+
+    ### Document ID: b9e928
+    (no relevant summary for this task)
+
+    ### Document ID: 8dca4a
+    (no relevant summary for this task)
+
+    ### Document ID: 6d4640
+    (no relevant summary for this task)
+
+    ### Document ID: 3fe129
+    (no relevant summary for this task)
+
+    ### Document ID: 28c023
+    (no relevant summary for this task)
+
+    ### Document ID: db1f6f
+    (no relevant summary for this task)
+
+    ### Document ID: 2f6a43
+    (no relevant summary for this task)
+
+    ### Document ID: 5e4b15
+    (no relevant summary for this task)
+
+    ### Document ID: 2f8e9f
+    (no relevant summary for this task)
+
+    ### Document ID: 8a0253
+    (no relevant summary for this task)
+
+    ### Document ID: 0bbde5
+    (no relevant summary for this task)
+
+    ### Document ID: 17fda0
+    (no relevant summary for this task)
+
+    ### Document ID: 35089e
+    (no relevant summary for this task)
+
+    ### Document ID: b9a788
+    (no relevant summary for this task)
+
+    ### Document ID: bdb126
+    (no relevant summary for this task)
+
+    ### Document ID: 4af627
+    (no relevant summary for this task)
+
+    ### Document ID: 9cdc3d
+    (no relevant summary for this task)
+
+    ### Document ID: a62eb0
+    (no relevant summary for this task)
+
+    ### Document ID: 6efde9
+    (no relevant summary for this task)
+
+    ### Document ID: 6a072d
+    (no relevant summary for this task)
+
+    ### Document ID: 0d3662
+    (no relevant summary for this task)
+
+    ### Document ID: 1ea66b
+    (no relevant summary for this task)
+
+    ### Document ID: 73ffe0
+    (no relevant summary for this task)
+
+    ### Document ID: 6c6c47
+    (no relevant summary for this task)
+
+    ### Document ID: 1dc8d1
+    (no relevant summary for this task)
+
+    ### Document ID: 8eb493
+    A Seattle Council committee meeting report for the Select Committee on Seattle Transportation Benefit District. The document discusses an ordinance related to a sales and use tax to fund transit and transportation programs; it contains no information regarding Mayor Wilson's promise of free food for students or its funding.
+
+    ### Document ID: 5e4881
+    (no relevant summary for this task)
+
+    ### Document ID: fcdcc2
+    (no relevant summary for this task)
+
+    ### Document ID: ed4b2b
+    (no relevant summary for this task)
+
+    ### Document ID: 6b3948
+    (no relevant summary for this task)
+
+    ### Document ID: 506ba6
+    (no relevant summary for this task)
+
+    ### Document ID: 1f61c4
+    (no relevant summary for this task)
+
+    ### Document ID: 23c546
+    A Seattle Council committee meeting report regarding the Families, Education, Preschool, and Promise (FEPP) Levy. The document records a meeting held on June 30, 2026, where the committee heard an overview of an ordinance related to the 2025 FEPP Levy and its implementation and evaluation plan, but it provides no specific details regarding Mayor Wilson's food promise or its funding.
+
+    ### Document ID: 368bfe
+    (no relevant summary for this task)
+
+    ### Document ID: 05955b
+    (no relevant summary for this task)
+
+    ### Document ID: 95a29a
+    (no relevant summary for this task)
+
+    ### Document ID: b3f45e
+    (no relevant summary for this task)
+
+    ### Document ID: 482a8f
+    (no relevant summary for this task)
+
+    ### Document ID: 885801
+    (no relevant summary for this task)
+
+    ### Document ID: 7d0cac
+    (no relevant summary for this task)
+
+    ### Document ID: e28260
+    (no relevant summary for this task)
+
+    ### Document ID: 31e06d
+    (no relevant summary for this task)
+
+    ### Document ID: 250e02
+    (no relevant summary for this task)
+
+    ### Document ID: 5c6f52
+    (no relevant summary for this task)
+
+    ### Document ID: 58b878
+    (no relevant summary for this task)
+
+    ### Document ID: d768ea
+    (no relevant summary for this task)
+
+    ### Document ID: 9e1000
+    (no relevant summary for this task)
+
+    ### Document ID: d66f50
+    (no relevant summary for this task)
+
+    ### Document ID: 26cd06
+    (no relevant summary for this task)
+
+    ### Document ID: 49031b
+    (no relevant summary for this task)
+
+    ### Document ID: 0463b7
+    (no relevant summary for this task)
+
+    ### Document ID: d798b1
+    A Seattle Council Committee meeting report from July 22, 2026, regarding the Families, Education, Preschool, and Promise (FEPP) Levy. The report records that the Select Committee recommended passing the ordinance for the levy's implementation and evaluation plan (CB 121240) with an 8-1 vote. It does not provide specific details regarding Mayor Wilson's promise of free food or the program's funding mechanisms.
+
+    ### Document ID: 018492
+    (no relevant summary for this task)
+
+    ### Document ID: cce6e7
+    (no relevant summary for this task)
+
+    ### Document ID: d8ccae
+    (no relevant summary for this task)
+
+    ### Document ID: 35e10f
+    This document is the journal of the proceedings from a Seattle City Council meeting held on July 28, 2026. Regarding the task, it records the passage of Council Bill 121240, which approves the implementation and evaluation plan for the 2025 Families, Education, Preschool, and Promise (FEPP) Levy. While it confirms the plan's approval, the document does not provide details on Mayor Wilson's specific promise of free food for all students or the specific funding mechanisms used to pay for it.
+
+    ### Document ID: 98c958
+    (no relevant summary for this task)
+
+    ### Document ID: 1dc3d9
+    (no relevant summary for this task)
+
+    ### Document ID: b2a838
+    (no relevant summary for this task)
+
+    ### Document ID: 75c022
+    (no relevant summary for this task)
+
+    ### Document ID: 071a89
+    (no relevant summary for this task)
+
+    ### Document ID: 38cda1
+    (no relevant summary for this task)
+
+    ### Document ID: b56288
+    (no relevant summary for this task)
+
+    ### Document ID: 6a00b6
+    (no relevant summary for this task)
+
+    ### Document ID: 96f597
+    (no relevant summary for this task)
+
+    ### Document ID: 636695
+    (no relevant summary for this task)
+
+    ### Document ID: 5655b2
+    (no relevant summary for this task)
+
+    ### Document ID: 8f178b
+    (no relevant summary for this task)
+
+    ### Document ID: 209690
+    (no relevant summary for this task)
+
+    ### Document ID: 4b89c9
+    (no relevant summary for this task)
+
+    ### Document ID: 1d6ece
+    (no relevant summary for this task)
+
+    ### Document ID: 54ad69
+    (no relevant summary for this task)
+
+    ### Document ID: f0b444
+    (no relevant summary for this task)
+
+    ### Document ID: 3155d9
+    (no relevant summary for this task)
+
+    ### Document ID: c6269c
+    (no relevant summary for this task)
+
+    ### Document ID: dadd2b
+    (no relevant summary for this task)
+
+    ### Document ID: effb17
+    (no relevant summary for this task)
+
+    ### Document ID: 976fa0
+    (no relevant summary for this task)
+
+    ### Document ID: 6b8f96
+    (no relevant summary for this task)
+
+    ### Document ID: 84c920
+    (no relevant summary for this task)
+
+    ### Document ID: 4231ed
+    (no relevant summary for this task)
+
+    ### Document ID: 5c83b5
+    (no relevant summary for this task)
+
+    ### Document ID: 675733
+    (no relevant summary for this task)
+
+    ### Document ID: 645032
+    (no relevant summary for this task)
+
+    ### Document ID: ed8eaa
+    (no relevant summary for this task)
+
+    ### Document ID: e34158
+    (no relevant summary for this task)
+
+    ### Document ID: 89e6be
+    (no relevant summary for this task)
+
+    ### Document ID: 1e01ab
+    (no relevant summary for this task)
+
+    ### Document ID: 3f4f67
+    (no relevant summary for this task)
+
+    ### Document ID: 336fa0
+    (no relevant summary for this task)
+
+    ### Document ID: 481fd7
+    (no relevant summary for this task)
+
+    ### Document ID: 874892
+    null
+
+    ### Document ID: 1497ef
+    (no relevant summary for this task)
+
+    ### Document ID: de91c5
+    (no relevant summary for this task)
+
+    ### Document ID: cb6ae9
+    (no relevant summary for this task)
+
+    ### Document ID: 7570e0
+    (no relevant summary for this task)
+
+    ### Document ID: 3d3a3f
+    (no relevant summary for this task)
+
+    ### Document ID: 70a30e
+    (no relevant summary for this task)
+
+    ### Document ID: 3087a6
+    (no relevant summary for this task)
+
+    ### Document ID: e681a2
+    (no relevant summary for this task)
+
+    ### Document ID: 68ba21
+    (no relevant summary for this task)
+
+    ### Document ID: 70822f
+    (no relevant summary for this task)
+
+    ### Document ID: 0e83fe
+    (no relevant summary for this task)
+
+    ### Document ID: 6cc4d5
+    (no relevant summary for this task)
+
+    ### Document ID: 4a3f06
+    (no relevant summary for this task)
+
+    ### Document ID: ed14a8
+    (no relevant summary for this task)
+
+    ### Document ID: d450bd
+    (no relevant summary for this task)
+
+    ### Document ID: 10610a
+    (no relevant summary for this task)
+
+    ### Document ID: b69526
+    (no relevant summary for this task)
+
+    ### Document ID: fa41f1
+    (no relevant summary for this task)
+
+    ### Document ID: b7795d
+    (no relevant summary for this task)
+
+    ### Document ID: b93a47
+    (no relevant summary for this task)
+
+    ### Document ID: 49ddba
+    (no relevant summary for this task)
+
+    ### Document ID: 29dc10
+    (no relevant summary for this task)
+
+    ### Document ID: 454bc0
+    (no relevant summary for this task)
+
+    ### Document ID: e3fd28
+    (no relevant summary for this task)
+
+    ### Document ID: 304df6
+    (no relevant summary for this task)
+
+    ### Document ID: 96e121
+    (no relevant summary for this task)
+
+    ### Document ID: fab121
+    (no relevant summary for this task)
+
+    ### Document ID: e1028b
+    (no relevant summary for this task)
+
+    ### Document ID: aa9a82
+    (no relevant summary for this task)
+
+    ### Document ID: d15748
+    (no relevant summary for this task)
+
+    ### Document ID: 877d7d
+    (no relevant summary for this task)
+
+    ### Document ID: e66b7b
+    (no relevant summary for this task)
+
+    ### Document ID: 475c3e
+    (no relevant summary for this task)
+
+    ### Document ID: 6563d7
+    (no relevant summary for this task)
+
+    ### Document ID: fa919f
+    (no relevant summary for this task)
+
+    ### Document ID: 2d264d
+    (no relevant summary for this task)
+
+    ### Document ID: 35cafc
+    (no relevant summary for this task)
+
+    ### Document ID: e12469
+    (no relevant summary for this task)
+
+    ### Document ID: a6daac
+    (no relevant summary for this task)
+
+    ### Document ID: 3148eb
+    (no relevant summary for this task)
+
+    ### Document ID: 9d5c27
+    (no relevant summary for this task)
+
+    ### Document ID: cddf4b
+    (no relevant summary for this task)
+
+    ### Document ID: d666b5
+    (no relevant summary for this task)
+
+    ### Document ID: f05ced
+    (no relevant summary for this task)
+
+    ### Document ID: abc435
+    (no relevant summary for this task)
+
+    ### Document ID: ebb910
+    (no relevant summary for this task)
+
+    ### Document ID: a09bfb
+    (no relevant summary for this task)
+
+    ### Document ID: 2b237f
+    null
+
+    ### Document ID: b55439
+    (no relevant summary for this task)
+
+    ### Document ID: 1f3e87
+    (no relevant summary for this task)
+
+    ### Document ID: e55f42
+    (no relevant summary for this task)
+
+    ### Document ID: 16187c
+    (no relevant summary for this task)
+
+    ### Document ID: afd0c7
+    (no relevant summary for this task)
+
+    ### Document ID: 2189b1
+    (no relevant summary for this task)
+
+    ### Document ID: 29e392
+    (no relevant summary for this task)
+
+    ### Document ID: 7c56cf
+    (no relevant summary for this task)
+
+    ### Document ID: 86836c
+    null
+
+    ### Document ID: 8c3271
+    (no relevant summary for this task)
+
+    ### Document ID: 672bcf
+    null
+
+    ### Document ID: 57d7bd
+    (no relevant summary for this task)
+
+    ### Document ID: c50ea4
+    (no relevant summary for this task)
+
+    ### Document ID: 2de5aa
+    null
+
+    ### Document ID: 073a5d
+    (no relevant summary for this task)
+
+    ### Document ID: 811fd0
+    A news post from Councilmember Bob Kettle regarding city budget reform. While the document does not mention Mayor Wilson's promise of free food for students, it notes that the city is facing a projected $175 million budget deficit and that continuing to rely on property levies to fund critical initiatives may not be a sustainable or available option in the future.
+
+    ### Document ID: 7ca3a8
+    (no relevant summary for this task)
+
+    ### Document ID: 6d3476
+    A letter of support for the Families, Education, Preschool & Promise (FEPP) Levy and Amendment #6. The authors advocate for the 'sequenced approach' of Amendment #6, which provides food assistance to low-income families during school breaks to address hunger that persists outside of the school day. The letter argues that this approach helps build a foundation for a citywide universal school meals program while ensuring resources reach the most under-resourced communities.
+
+    ### Document ID: cabb1d
+    (no relevant summary for this task)
+
+    ### Document ID: 6dc9b3
+    A City Council news release regarding a proposed amendment (Amendment 6) to the FEPP Levy Implementation Plan. Regarding the task, the document states that the amendment proposes to delay the implementation of Mayor Wilson's Universal School Meals Program by one year (until the 2027-28 school year) to redirect $3 million toward a new food assistance program. This program would provide $500,000 annually over the six-year levy period for low-income students to receive food assistance, such as grocery vouchers, during weekends and school breaks. The delay is intended to allow for an assessment of the 'millionaires tax' as a long-term funding source for the universal meals program following a successful signature drive to overturn the tax.
+
+    ### Document ID: c15577
+    An FAQ document regarding Amendment 6 to the FEPP Levy Implementation Plan. The amendment proposes to provide $500,000 annually for six years to fund grocery vouchers for low-income families during weekends and school breaks. To fund this $3 million initiative, the amendment delays the implementation of the Mayor's Universal School Meals Program by one year (until the 2027–2028 school year), which allows the city to assess the long-term viability of the 'Millionaires Tax' as a funding source amid legal and ballot challenges.
+
+    ### Document ID: 24f8df
+    A Seattle City Council news release regarding the passage of the implementation plan for the Families, Education, Preschool, and Promise (FEPP) Levy. Regarding the task, the document confirms the levy includes $235 million for K-12 health and safety, but it does not mention Mayor Wilson's promise of free food or provide specific details on how the city will pay for school meals.
+
+    ### Document ID: 5c4960
+    A City Council news release regarding a proposal by Councilmembers Strauss, Hollingsworth, and Foster to fund universal free school meals starting in the 2026-2027 school year. This proposal aims to accelerate the timeline of Mayor Wilson's original plan (which would have been delayed to the 2027-2028 school year due to limited FEPP levy funding) so that universal meals and food security investments for weekends/breaks can both begin this fall. To pay for this, the Council proposes using the City's general fund rather than the FEPP levy's cost and risk reserve, which provides more security for the levy's other investments and accounts for the legal uncertainty surrounding the state's Millionaires Tax.
+
+    ### Document ID: 5c3c70
+    (no relevant summary for this task)
+
+    ### Document ID: 6c2c56
+    (no relevant summary for this task)
+
+    ### Document ID: cee994
+    (no relevant summary for this task)
+
+    ### Document ID: 05636a
+    (no relevant summary for this task)
+
+    ### Document ID: 19acb0
+    (no relevant summary for this task)
+
+    ### Document ID: 128a7a
+    null
+
+    ### Document ID: 667f14
+    (no relevant summary for this task)
+
+    ### Document ID: 9f9547
+    A City Council news release regarding the unanimous approval of the implementation and evaluation plan for the $1.3 billion Families, Education, Preschool and Promise (FEPP) Levy. Regarding the task, the document confirms the levy includes $235 million for K-12 health and safety, but it does not mention Mayor Wilson's specific promise of free food for all students or the specific funding mechanisms for such a program.
+
+    ### Document ID: aacdbb
+    (no relevant summary for this task)
+
+    ### Document ID: 3f51ce
+    A City Council news release regarding a unified agreement between the Mayor and City Council to improve food access for Seattle students. Regarding the task, the document states that universal free school meals for all Seattle Public School students will begin in the 2026-2027 school year, funded by one-time funds for that year, and then funded by the Families, Education, Preschool, and Promise (FEPP) Levy starting in the 2027-2028 school year. This agreement also includes six years of food support for food-insecure students outside of the classroom (weekends and school breaks), which will be funded by the FEPP Levy.
+
+    ### Document ID: 7ff980
+    (no relevant summary for this task)
+
+    ### Document ID: bf96e9
+    (no relevant summary for this task)
+
+    ### Document ID: 088386
+    (no relevant summary for this task)
+
+    ### Document ID: 9752e7
+    (no relevant summary for this task)
+
+    ### Document ID: aa3c71
+    (no relevant summary for this task)
+
+    ### Document ID: 937f72
+    (no relevant summary for this task)
+
+    ### Document ID: ce0953
+    null
+
+    ### Document ID: d5cb89
+    (no relevant summary for this task)
+
+    ### Document ID: cb6eb0
+    (no relevant summary for this task)
+
+    ### Document ID: 2b3deb
+    null
+
+    ### Document ID: 0ffa86
+    (no relevant summary for this task)
+
+    ### Document ID: 2bb184
+    null
+
+    ### Document ID: 875f0f
+    (no relevant summary for this task)
+
+    ### Document ID: 9e2961
+    null
+
+    ### Document ID: 690276
+    (no relevant summary for this task)
+
+    ### Document ID: d1df4e
+    null
+
+    ### Document ID: df5825
+    (no relevant summary for this task)
+
+    ### Document ID: af0da4
+    (no relevant summary for this task)
+
+    ### Document ID: a0cc0a
+    (no relevant summary for this task)
+
+    ### Document ID: 08959a
+    (no relevant summary for this task)
+
+    ### Document ID: c44eb8
+    (no relevant summary for this task)
+
+    ### Document ID: 071904
+    (no relevant summary for this task)
+
+    ### Document ID: 8e57df
+    (no relevant summary for this task)
+
+    ### Document ID: 2e5eb6
+    (no relevant summary for this task)
+
+    ### Document ID: 31c5a9
+    (no relevant summary for this task)
+
+    ### Document ID: 8b2bdf
+    (no relevant summary for this task)
+
+    ### Document ID: 7338e3
+    (no relevant summary for this task)
+
+    ### Document ID: 5aa87a
+    (no relevant summary for this task)
+
+    ### Document ID: 19e3d7
+    (no relevant summary for this task)
+
+    ### Document ID: 92a6b7
+    (no relevant summary for this task)
+
+    ### Document ID: 19b1e4
+    (no relevant summary for this task)
+
+    ### Document ID: 37d157
+    (no relevant summary for this task)
+
+    ### Document ID: 83b0f1
+    (no relevant summary for this task)
+
+    ### Document ID: 70fa2f
+    (no relevant summary for this task)
+
+    ### Document ID: 78fa5f
+    null
+
+    ### Document ID: c1000a
+    (no relevant summary for this task)
+
+    ### Document ID: d869cb
+    A summary of the Families, Education, Preschool, and Promise (FEPP) Levy Renewal. Regarding the task, the document states that the levy will ensure every Seattle Public Schools student can access free breakfast and lunch starting in the 2026-27 school year. The levy funds are intended to expand universal free meals to up to 53 additional school sites, working in coordination with state and federal school meal programs.
+
+    ### Document ID: 69af75
+    A mayoral press release from April 29, 2026. Regarding the task, the document announces Mayor Katie B. Wilson's plan to provide free school meals to every student in every Seattle school starting in the fall of 2026. The plan to implement these investments, including the school meals, will be executed through the Families, Education, Preschool, and Promise (FEPP) levy, which was passed by voters the previous year.
+
+    ### Document ID: 1c56c0
+    (no relevant summary for this task)
+
+    ### Document ID: bda24a
+    null
+
+    ### Document ID: 246ab0
+    (no relevant summary for this task)
+
+    ### Document ID: 77bb5a
+    (no relevant summary for this task)
+
+    ### Document ID: 9ed1f0
+    (no relevant summary for this task)
+
+    ### Document ID: 0b279d
+    (no relevant summary for this task)
+
+    ### Document ID: 9b0e9a
+    null
+
+    ### Document ID: ebca6b
+    (no relevant summary for this task)
+
+    ### Document ID: 59c0c4
+    (no relevant summary for this task)
+
+    ### Document ID: 29d620
+    (no relevant summary for this task)
+
+    ### Document ID: 323df1
+    (no relevant summary for this task)
+
+    ### Document ID: d404a6
+    (no relevant summary for this task)
+
+    ### Document ID: 71f6eb
+    (no relevant summary for this task)
+
+    ### Document ID: f1ba4d
+    null
+
+    ### Document ID: 5a28e9
+    null
+
+    ### Document ID: d0c84d
+    (no relevant summary for this task)
+
+    ### Document ID: e89a1f
+    (no relevant summary for this task)
+
+    ### Document ID: 935abb
+    (no relevant summary for this task)
+
+    ### Document ID: 8cc702
+    (no relevant summary for this task)
+
+    ### Document ID: 38f7fb
+    (no relevant summary for this task)
+
+    ### Document ID: 27b02b
+    (no relevant summary for this task)
+
+    ### Document ID: 2becac
+    (no relevant summary for this task)
+
+    ### Document ID: 806301
+    (no relevant summary for this task)
+
+    ### Document ID: 8c5428
+    (no relevant summary for this task)
+
+    ### Document ID: e78e28
+    A mayoral blog post from June 2026 detailing the draft implementation plan for the Families, Education, Preschool, and Promise (FEPP) Levy. Regarding the task, the post outlines a plan to fund free breakfast and lunch for every Seattle Public Schools student during both the school year and the summer. This initiative is part of the broader $1.3 billion FEPP Levy, which was passed by voters in November 2025.
+
+    ### Document ID: 0de57b
+    An executive presentation for the Families, Education, Preschool & Promise (FEPP) Levy Implementation & Evaluation Plan. Regarding the task, the document details a 'School Meals' program designed to provide free breakfast and lunch to students at up to 53 schools that do not currently receive free meals through federal or state programs. This program is funded by the FEPP Levy for two school years, beginning in the 2026-2027 school year.
+
+    ### Document ID: 0551c4
+    (no relevant summary for this task)
+
+    ### Document ID: cc7dd3
+    (no relevant summary for this task)
+
+    ### Document ID: 02e71c
+    (no relevant summary for this task)
+
+    ### Document ID: 2febbe
+    (no relevant summary for this task)
+
+    ### Document ID: 38b9c7
+    (no relevant summary for this task)
+
+    ### Document ID: 195048
+    (no relevant summary for this task)
+
+    ### Document ID: d707a9
+    (no relevant summary for this task)
+
+    ### Document ID: 296ba3
+    (no relevant summary for this task)
+
+    ### Document ID: 18447a
+    (no relevant summary for this task)
+
+    ### Document ID: 0b8254
+    (no relevant summary for this task)
+
+    ### Document ID: 747ecf
+    (no relevant summary for this task)
+
+    ### Document ID: 866f93
+    (no relevant summary for this task)
+
+    ### Document ID: f37e46
+    A mayoral blog post from July 17, 2026. Regarding the task, the document mentions a policy goal to ensure that no child attending Seattle Public Schools goes hungry, but it does not provide details on Mayor Wilson's specific promise of free food for all students or how such a program will be funded.
+
+    ### Document ID: 8c00b4
+    (no relevant summary for this task)
+
+    ### Document ID: b6aa07
+    A mayoral press release (Statement on passage of FEPP Levy Amendment). Regarding the task, Mayor Wilson expresses disappointment that the City Council decided to delay the implementation of her universal school meals priority by one full school year. Instead, the approved amendment commits the City to universal school meals in 2027, which will provide free breakfast and lunch to up to 6,800 students. In the interim, the Mayor states she will work to implement a new food voucher program in 2026.
+
+    ### Document ID: 98f314
+    A mayoral statement regarding the funding of universal school meals. Mayor Wilson asserts that her office found a fiscally responsible way to fund free breakfast and lunch for every student through the FEPP levy without cutting services or jobs, but notes that the City Council voted 6-3 against this approach. She further criticizes a Council proposal to fund the program through the general fund, which is currently facing a $175 million deficit.
+
+    ### Document ID: 7acc66
+    (no relevant summary for this task)
+
+    ### Document ID: c66bbb
+    (no relevant summary for this task)
+
+    ### Document ID: 5ca964
+    This document is the Implementation and Evaluation Plan for the 2026-2031 Families, Education, Preschool, and Promise (FEPP) Levy. Regarding the task, it outlines a 'New School Meals Program' that will provide free breakfast and lunch to students at 53 Seattle Public Schools (SPS) who do not currently receive free or reduced meals through state or federal programs. The plan specifies that the Office of Sustainability & Environment (OSE) will administer these services. Funding for the program is provided by the FEPP Levy, with the document noting that this is intended as a two-year initiative in anticipation of transitioning to state funding thereafter.
+
+    ### Document ID: 4b39f4
+    A mayoral press release (August 3, 2026). The document announces that Mayor Wilson has signed the six-year spending plan for the $1.3 billion Families, Education, Preschool and Promise (FEPP) Levy. Regarding the task, it states that Seattle Public Schools students will receive free breakfast and lunch every school day beginning this fall as part of the 'Universal school meals' initiative.
+
+    ### Document ID: 716620
+    (no relevant summary for this task)
+
+    ### Document ID: bcabbc
+    (no relevant summary for this task)
+
+    ### Document ID: 670e98
+    (no relevant summary for this task)
+
+    ### Document ID: f7b46e
+    (no relevant summary for this task)
+
+    ### Document ID: 5f233a
+    (no relevant summary for this task)
+
+    ### Document ID: 0fba76
+    (no relevant summary for this task)
+
+    ### Document ID: cc440a
+    (no relevant summary for this task)
+
+    ### Document ID: 1df0b0
+    (no relevant summary for this task)
+
+    ### Document ID: 5c4891
+    (no relevant summary for this task)
+
+    ### Document ID: 7faea9
+    (no relevant summary for this task)
+
+    ### Document ID: b96708
+    A mayoral press release. Regarding the task, the document does not address Mayor Wilson's promise of universal free school meals or its funding. It does, however, note that in the event of a potential Seattle Public Schools teacher strike, SPS will offer meals at all schools from September 2-4 (9:00 a.m. – 1:00 p.m.).
+
+    ### Document ID: a9397b
+    (no relevant summary for this task)
+
+    ### Document ID: 0b3d6b
+    (no relevant summary for this task)
+
+    ### Document ID: a7a1ce
+    (no relevant summary for this task)
+
+    ### Document ID: 857531
+    (no relevant summary for this task)
+
+    ### Document ID: a68ab1
+    (no relevant summary for this task)
+
+    ### Document ID: d422f1
+    (no relevant summary for this task)
+
+    ### Document ID: f09d98
+    (no relevant summary for this task)
+
+    ### Document ID: ab2b75
+    null
+
+    ### Document ID: 680b2e
+    (no relevant summary for this task)
+
+    ### Document ID: 8d0266
+    (no relevant summary for this task)
+
+    ### Document ID: d7d6fe
+    (no relevant summary for this task)
+
+    ### Document ID: 1b8261
+    (no relevant summary for this task)
+
+    ### Document ID: 1f5df1
+    (no relevant summary for this task)
+
+    ### Document ID: a20e01
+    (no relevant summary for this task)
+
+    ### Document ID: cb6a71
+    (no relevant summary for this task)
+
+    ### Document ID: 7ce797
+    (no relevant summary for this task)
+
+    ### Document ID: 79c7cf
+    (no relevant summary for this task)
+
+    ### Document ID: 402646
+    null
+
+    ### Document ID: f27214
+    (no relevant summary for this task)
+
+    ### Document ID: de2cda
+    A mayoral budget press release. Regarding the task, the document states that the 2027-2028 proposed budget guarantees every child in Seattle Public Schools access to free breakfast and lunch at school. While it confirms the program's implementation, it does not specify the exact funding mechanism for these meals.
+
+    ### Document ID: e852e6
+    A mayoral address regarding the 2027-2028 proposed budget. Regarding the task, Mayor Wilson announces that, starting this month, every child in Seattle Public Schools has access to free breakfast and lunch every day at school. The document states that the Mayor worked with the Council and parents, students, and educators to make this happen, but it does not specify the exact funding mechanism for the program.
+
+    ### Document ID: 72816b
+    (no relevant summary for this task)
+
+    ### Document ID: 2043ba
+    (no relevant summary for this task)
+
+    ### Document ID: bbee74
+    The Seattle Public Schools 2026-27 Recommended Budget document provides a comprehensive overview of the district's financial plan, including fund summaries, revenue sources, and expenditure allocations by department and school. Regarding the task, the document contains no mention of a promise by Mayor Wilson or a specific plan for universal free school meals; it does, however, note that federal funding supports free and reduced-price lunches in the food service program and that the district's 2026-27 budget includes an increase for 'Nutrition Services – Food' to accommodate rising costs and capacity for future student participation.
+
+    ### Document ID: 90883b
+    (no relevant summary for this task)
+
+    ### Document ID: ad8153
+    (no relevant summary for this task)
+
+    ### Document ID: 1f2fdc
+    (no relevant summary for this task)
+
+    ### Document ID: 226c03
+    (no relevant summary for this task)
+
+    ### Document ID: 71dec8
+    (no relevant summary for this task)
+
+    ### Document ID: 554c58
+    (no relevant summary for this task)
+
+    ### Document ID: a61222
+    (no relevant summary for this task)
+
+    ### Document ID: cb4166
+    (no relevant summary for this task)
+
+    ### Document ID: 8a4052
+    (no relevant summary for this task)
+
+    ### Document ID: 7c47b9
+    (no relevant summary for this task)
+
+    ### Document ID: e57769
+    (no relevant summary for this task)
+
+    ### Document ID: 35dbb0
+    (no relevant summary for this task)
+
+    ### Document ID: 8cb6b5
+    (no relevant summary for this task)
+
+    ### Document ID: 951f5e
+    (no relevant summary for this task)
+
+    ### Document ID: 46e511
+    (no relevant summary for this task)
+
+    ### Document ID: d5783d
+    (no relevant summary for this task)
+
+    ### Document ID: 0c7926
+    (no relevant summary for this task)
+
+    ### Document ID: dfd766
+    (no relevant summary for this task)
+
+    ### Document ID: 7c116f
+    (no relevant summary for this task)
+
+    ### Document ID: ed4b5d
+    (no relevant summary for this task)
+
+    ### Document ID: 005e82
+    (no relevant summary for this task)
+
+    ### Document ID: b1bc72
+    (no relevant summary for this task)
+
+    ### Document ID: 5739f7
+    (no relevant summary for this task)
+
+    ### Document ID: 1762c4
+    (no relevant summary for this task)
+
+    ### Document ID: 90f13f
+    (no relevant summary for this task)
+
+    ### Document ID: 163e8b
+    (no relevant summary for this task)
+
+    ### Document ID: f65dac
+    (no relevant summary for this task)
+
+    ### Document ID: af29a3
+    (no relevant summary for this task)
+
+    ### Document ID: 6764ed
+    (no relevant summary for this task)
+
+    ### Document ID: be49a7
+    (no relevant summary for this task)
+
+    ### Document ID: 8bb9b9
+    (no relevant summary for this task)
+
+    ### Document ID: 3612b6
+    (no relevant summary for this task)
+
+    ### Document ID: a2a7e5
+    (no relevant summary for this task)
+
+    ### Document ID: a6c852
+    (no relevant summary for this task)
+
+    ### Document ID: fd4ad6
+    (no relevant summary for this task)
+
+    ### Document ID: de7cdb
+    (no relevant summary for this task)
+
+    ### Document ID: 2471cf
+    (no relevant summary for this task)
+
+    ### Document ID: 1b9345
+    (no relevant summary for this task)
+
+    ### Document ID: fa6b35
+    (no relevant summary for this task)
+
+    ### Document ID: f9090a
+    A Seattle Public Schools (SPS) informational guide for the 2026-27 school year. Regarding the task, the document notes that while breakfast and lunch are provided at no cost to students who qualify for free or reduced-price meals, there are also several schools that will offer free meals (breakfast and lunch) for all students. It does not mention Mayor Wilson or the specific funding mechanisms for these meals.
+
+    ### Document ID: 0b0aa1
+    (no relevant summary for this task)
+
+    ### Document ID: 6f9442
+    (no relevant summary for this task)
+
+    ### Document ID: b07c8f
+    (no relevant summary for this task)
+
+    ### Document ID: 4c87e6
+    A Seattle Public Schools news announcement dated September 3, 2026. It confirms that through a new partnership with the City of Seattle, free breakfast and lunch are now available to every student at all SPS schools, including the 51 schools not previously covered by the Community Eligibility Provision (CEP) program. The document does not specify the exact funding source or mention Mayor Wilson.
+
+    ### Document ID: 52bfce
+    (no relevant summary for this task)
+
+    ### Document ID: f940dd
+    (no relevant summary for this task)
+
+    ### Document ID: 1304f2
+    (no relevant summary for this task)
+
+    ### Document ID: bce0d9
+    (no relevant summary for this task)
+
+    ### Document ID: de157c
+    (no relevant summary for this task)
+
+    ### Document ID: 53a715
+    (no relevant summary for this task)
+
+    ### Document ID: 6a8f19
+    (no relevant summary for this task)
+
+    ### Document ID: 65b2d8
+    (no relevant summary for this task)
+
+    ### Document ID: 04d5e3
+    (no relevant summary for this task)
+
+    ### Document ID: bf0db3
+    A Seattle.gov blog post from April 2026. Regarding the task, the post announces Mayor Wilson's plan to provide free school meals to every student in every school starting in the fall of 2026. This initiative, which aims to expand free meals at up to 53 school sites to help 6,800 students, is to be implemented through the Families, Education, Preschool, and Promise (FEPP) levy, which was passed by voters the previous year.
+
+    ### Document ID: 9ecb40
+    (no relevant summary for this task)
+
+    ### Document ID: ff0d79
+    (no relevant summary for this task)
+
+    ### Document ID: 5e9b4d
+    (no relevant summary for this task)
+
+    ### Document ID: 7f6d10
+    null
+
+    ### Document ID: 335cac
+    (no relevant summary for this task)
+
+    ### Document ID: 6b8d8e
+    (no relevant summary for this task)
+
+    ### Document ID: 4e5f7a
+    (no relevant summary for this task)
+
+    ### Document ID: 4e10f3
+    A Seattle.gov blog post regarding the "Buying with Purpose" initiative. In relation to the task, the document notes that Seattle Public Schools (SPS) is moving toward
+
+    ### Document ID: 920013
+    (no relevant summary for this task)
+
+    ### Document ID: cd6384
+    (no relevant summary for this task)
+
+    ### Document ID: 927835
+    (no relevant summary for this task)
+
+    ### Document ID: 3ddc41
+    (no relevant summary for this task)
+
+    ### Document ID: 4bcca9
+    null
+
+    ### Document ID: 207ce8
+    (no relevant summary for this task)
+
+    ### Document ID: dd4f9c
+    (no relevant summary for this task)
+
+    ### Document ID: 6204c7
+    null
+
+    ### Document ID: 628c2e
+    (no relevant summary for this task)
+
+    ### Document ID: a31229
+    (no relevant summary for this task)
+
+    ### Document ID: 11a6e0
+    (no relevant summary for this task)
+
+    ### Document ID: 25726e
+    A blog post from the Seattle Office of Sustainability & Environment regarding Mayor Wilson’s 2027-2028 proposed budget. Regarding the task, the document notes that the budget includes $4.1 million from the Families, Education, Preschool, and Promise (FEPP) Levy to fund universal school meals in Seattle Public Schools during the 2027-28 academic year.
+
+    ### Document ID: 3c61ad
+    (no relevant summary for this task)
+
+
+    ## The parsed data (`parse`)
+
+    Structured records of the concrete facts extracted from the documents. Each record's `document` field is the ID of the document it came from (the same **Document ID** as the summaries). The IDs are only for `provenance_ids`: when the task asks you to identify a document, refer to it the way the question and the documents themselves do, never by its ID.
+
+    {
+      "meal_program_proposals": [
+        {
+          "document": "3f7850",
+          "program_name": "New School Meals Program",
+          "target_population": "students at 53 Seattle Public Schools who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": 2,
+          "implementing_agency": "Office of Sustainability & Environment (OSE)",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 7.74,
+          "funding_amount_unit": "millions",
+          "status_or_change": "Funding for this new program is provided only for two years in anticipation of state funding supporting this program thereafter."
+        },
+        {
+          "document": "baef46",
+          "program_name": "Universal School Meals Program",
+          "target_population": "students not otherwise supported by Federal free and reduced-price meal program",
+          "intended_start_school_year": null,
+          "intended_duration_years": 2,
+          "implementing_agency": null,
+          "funding_source": "Cost and Risk Reserve Funds; assumes State Millionaire's Tax will fund program after first two years",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "6b2056",
+          "program_name": "Universal School Meals",
+          "target_population": "students at 53 Seattle Public Schools who do not currently receive free or reduced meals through federal or state programs",
+          "intended_start_school_year": null,
+          "intended_duration_years": null,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 7740000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": null
+        },
+        {
+          "document": "86f9d8",
+          "program_name": "New School Meals Program",
+          "target_population": "students at 53 SPS schools who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": null,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 4.7,
+          "funding_amount_unit": "millions",
+          "status_or_change": "delayed until the 2027-2028 school year to fund food assistance vouchers"
+        },
+        {
+          "document": "60843a",
+          "program_name": "New School Meals Program",
+          "target_population": "students at 53 Seattle Public Schools who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": 2,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 7.74,
+          "funding_amount_unit": "millions",
+          "status_or_change": "Funding for this new program is provided only for two years in anticipation of state funding supporting this program thereafter."
+        },
+        {
+          "document": "59b068",
+          "program_name": "School Meals",
+          "target_population": "students at up to 53 school sites (specifically those not currently covered by federal or state programs)",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": null,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 7740000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "The implementation is set to begin in the 2027-2028 school year, following a reallocation of funds originally intended for the SPP Waitlist Voucher Pilot."
+        },
+        {
+          "document": "5e95b6",
+          "program_name": "Universal School Meals Program",
+          "target_population": "students at up to 53 school sites",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": null,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 4.7,
+          "funding_amount_unit": "millions",
+          "status_or_change": "delayed until 2027-2028 to fund food assistance program"
+        },
+        {
+          "document": "d062da",
+          "program_name": "School Meals",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "intended_duration_years": null,
+          "implementing_agency": "OSE",
+          "funding_source": null,
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "OSE will direct award funding to Seattle Public Schools to implement School Meals through the 2027-2028 school year. Funding will be allocated subject to the Plan’s requirements for Competitive Processes."
+        },
+        {
+          "document": "bea520",
+          "program_name": "New School Meals Program",
+          "target_population": "students who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": 2,
+          "implementing_agency": "Office of Sustainability & Environment (OSE)",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 7.74,
+          "funding_amount_unit": "millions",
+          "status_or_change": "Funding for this new program is provided only for two years in anticipation of state funding supporting this program thereafter."
+        },
+        {
+          "document": "cf8519",
+          "program_name": "New School Meals Program",
+          "target_population": "students at 53 SPS schools who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": 2,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 4.74,
+          "funding_amount_unit": "millions",
+          "status_or_change": "Funding is provided only for two years in anticipation of state funding supporting this program thereafter."
+        },
+        {
+          "document": "704b0a",
+          "program_name": "New School Meals Program",
+          "target_population": "students who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": 2,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 4.74,
+          "funding_amount_unit": "millions",
+          "status_or_change": "OSE will direct award funding to Seattle Public Schools to implement School Meals beginning 2027-2028 school year"
+        },
+        {
+          "document": "3d2041",
+          "program_name": "New School Meals Program",
+          "target_population": "students at 53 SPS schools who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": 2,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 4.74,
+          "funding_amount_unit": "millions",
+          "status_or_change": "Implementation beginning in 2027-2028 school year"
+        },
+        {
+          "document": "52b9c6",
+          "program_name": "New School Meals Program",
+          "target_population": "students who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": 2,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 4.74,
+          "funding_amount_unit": "millions",
+          "status_or_change": "OSE will direct award funding to Seattle Public Schools to implement School Meals beginning 2027-2028 school year"
+        },
+        {
+          "document": "39dbe4",
+          "program_name": "Universal School Meals Program",
+          "target_population": "students at 53 schools who are not enrolled in FRP",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability and Environment (OSE)",
+          "funding_source": "JumpStart Payroll Expense Tax (JSF) Fund",
+          "funding_amount": 3600000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "Restored for the 2026-2027 school year via reallocation"
+        },
+        {
+          "document": "42a5b4",
+          "program_name": "Universal School Meals Program",
+          "target_population": "Seattle Public Schools students",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability and Environment (OSE)",
+          "funding_source": "JumpStart Payroll Expense Tax Fund",
+          "funding_amount": 3600000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "Restore Universal School Meals Program"
+        },
+        {
+          "document": "8ad5a4",
+          "program_name": "Universal School Meals program",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability and Environment",
+          "funding_source": "Payroll Expense Tax (14500)",
+          "funding_amount": 3600000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "increased appropriation"
+        },
+        {
+          "document": "6f1048",
+          "program_name": "Universal School Meals Program",
+          "target_population": "Seattle Public Schools students",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability and Environment (OSE)",
+          "funding_source": "Families, Education, Preschool, and Promise (FEPP) Levy",
+          "funding_amount": 3600000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "restored for the 2026-2027 school year via reallocation of JumpStart funds"
+        },
+        {
+          "document": "3abf45",
+          "program_name": "Universal School Meals program",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability and Environment",
+          "funding_source": "Payroll Expense Tax (14500)",
+          "funding_amount": 3600000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "increased by $3,600,000"
+        },
+        {
+          "document": "f931d2",
+          "program_name": "Universal School Meals Program",
+          "target_population": "Seattle Public Schools students",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability and Environment (OSE)",
+          "funding_source": "JumpStart Payroll Expense Tax (JSF)",
+          "funding_amount": 3600000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "Restored for the 2026-2027 school year via reallocation from the Northgate Commons project"
+        },
+        {
+          "document": "5deb75",
+          "program_name": "Universal School Meals program",
+          "target_population": "students at the 53 schools not currently covered by federal or state programs",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability and Environment",
+          "funding_source": "Payroll Expense Tax",
+          "funding_amount": 3600000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": "restored for the 2026-2027 school year via reallocation from the Office of Housing's Multifamily Housing budget"
+        },
+        {
+          "document": "4a8533",
+          "program_name": "Universal School Meals",
+          "target_population": "students not covered by federal or state programs",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": null,
+          "implementing_agency": "DEEL",
+          "funding_source": "one-time 2026 funds",
+          "funding_amount": 4.14,
+          "funding_amount_unit": "millions",
+          "status_or_change": "one-time investment"
+        },
+        {
+          "document": "6dc9b3",
+          "program_name": "Universal School Meals Program",
+          "target_population": "every Seattle Public School student",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "delayed by one year to the 2027-28 school year to fund food assistance"
+        },
+        {
+          "document": "c15577",
+          "program_name": "Universal School Meals Program",
+          "target_population": "SPS students",
+          "intended_start_school_year": "2027–2028",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "Millionaires Tax",
+          "funding_amount": 4.7,
+          "funding_amount_unit": "millions",
+          "status_or_change": "delayed until the 2027–2028 school year to fund vouchers"
+        },
+        {
+          "document": "5c4960",
+          "program_name": "Universal School Meals Program",
+          "target_population": "all Seattle Public School students",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "General Fund",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "The proposal seeks to accelerate the timeline from the 2027-2028 school year (as originally proposed by Mayor Wilson due to limited FEPP levy funding) to the 2026-2027 school year by using the general fund instead of the FEPP levy's cost and risk reserve."
+        },
+        {
+          "document": "5c4960",
+          "program_name": null,
+          "target_population": "all Seattle Public School students",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "FEPP levy’s cost and risk reserve",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "Original plan by Mayor Wilson, which was slated for a 2027-2028 start due to limited FEPP levy funding."
+        },
+        {
+          "document": "3f51ce",
+          "program_name": "Universal free school meals",
+          "target_population": "all Seattle Public School students",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "one-time funds for 2026-2027; Families, Education, Preschool, and Promise (FEPP) Levy for 2027-2028",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "Unified agreement to start in 2026-2027 school year"
+        },
+        {
+          "document": "d869cb",
+          "program_name": "Universal free meals",
+          "target_population": "every Seattle Public Schools student",
+          "intended_start_school_year": "2026-27",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "69af75",
+          "program_name": "Universal school meals",
+          "target_population": "every student in every school",
+          "intended_start_school_year": "Fall 2026",
+          "intended_duration_years": 6,
+          "implementing_agency": null,
+          "funding_source": "Families, Education, Preschool, and Promise (FEPP) levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "e78e28",
+          "program_name": "New School Meals Program",
+          "target_population": "every Seattle Public Schools student",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "2025 Families, Education, Preschool, and Promise (FEPP) Levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "0de57b",
+          "program_name": "School Meals",
+          "target_population": "students at up to 53 school not already providing free meals through federal or state programs",
+          "intended_start_school_year": "SY 26-27",
+          "intended_duration_years": 2,
+          "implementing_agency": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "b6aa07",
+          "program_name": "Universal School Meals Program",
+          "target_population": "up to 6,800 students who currently fall through the cracks",
+          "intended_start_school_year": "2027",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "delayed by one full school year"
+        },
+        {
+          "document": "98f314",
+          "program_name": "Universal School Meals",
+          "target_population": "every student",
+          "intended_start_school_year": "fall 2026",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": "FEPP levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "rejected by the Council via a 6-3 vote"
+        },
+        {
+          "document": "5ca964",
+          "program_name": "New School Meals Program",
+          "target_population": "students at 53 SPS schools who do not currently receive free or reduced meals supported by federal or state programs",
+          "intended_start_school_year": "2027-2028",
+          "intended_duration_years": 2,
+          "implementing_agency": "OSE",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 4.14,
+          "funding_amount_unit": "millions",
+          "status_or_change": "implementation beginning in 2027-2028 school year"
+        },
+        {
+          "document": "4b39f4",
+          "program_name": "Universal school meals",
+          "target_population": "Seattle Public Schools students",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": 6,
+          "implementing_agency": null,
+          "funding_source": "Families, Education, Preschool and Promise (FEPP) Levy",
+          "funding_amount": 1.3,
+          "funding_amount_unit": "billions",
+          "status_or_change": null
+        },
+        {
+          "document": "de2cda",
+          "program_name": "Universal Free School Meals Program",
+          "target_population": "every child in Seattle Public Schools",
+          "intended_start_school_year": "2026-2027",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": null,
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "e852e6",
+          "program_name": "universal school meals",
+          "target_population": "every child in Seattle Public Schools",
+          "intended_start_school_year": "September 2026",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": null,
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": "implemented"
+        },
+        {
+          "document": "f9090a",
+          "program_name": null,
+          "target_population": "students who qualify for free or reduced-price meals",
+          "intended_start_school_year": "2026-27",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": null,
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "f9090a",
+          "program_name": null,
+          "target_population": "all students at several schools",
+          "intended_start_school_year": "2026-27",
+          "intended_duration_years": null,
+          "implementing_agency": null,
+          "funding_source": null,
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "4c87e6",
+          "program_name": null,
+          "target_population": "every Seattle Public Schools student",
+          "intended_start_school_year": "2026",
+          "intended_duration_years": null,
+          "implementing_agency": "City of Seattle",
+          "funding_source": "City of Seattle",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "bf0db3",
+          "program_name": "Universal school meals",
+          "target_population": "every student in every school",
+          "intended_start_school_year": "2026",
+          "intended_duration_years": 6,
+          "implementing_agency": "Office of Sustainability & Environment",
+          "funding_source": "Families, Education, Preschool, and Promise (FEPP) levy",
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "4e10f3",
+          "program_name": "Universal meals",
+          "target_population": "every student [in Seattle Public Schools]",
+          "intended_start_school_year": null,
+          "intended_duration_years": null,
+          "implementing_agency": "Seattle Public Schools Culinary Services",
+          "funding_source": null,
+          "funding_amount": null,
+          "funding_amount_unit": null,
+          "status_or_change": null
+        },
+        {
+          "document": "4e10f3",
+          "program_name": "Eat Real Certification",
+          "target_population": "Seattle Public Schools (SPS) students",
+          "intended_start_school_year": "2026-27",
+          "intended_duration_years": null,
+          "implementing_agency": "Seattle Public Schools Culinary Services",
+          "funding_source": "Washington State Department of Agriculture’s Farm to School grants and federal school meal funds",
+          "funding_amount": 200000.0,
+          "funding_amount_unit": "dollars",
+          "status_or_change": null
+        },
+        {
+          "document": "25726e",
+          "program_name": "Universal school meals",
+          "target_population": "Seattle Public Schools students",
+          "intended_start_school_year": "2027-28",
+          "intended_duration_years": null,
+          "implementing_agency": "Office of Sustainability & Environment",
+          "funding_source": "Families, Education, Preschool, and Promise (FEPP) Levy",
+          "funding_amount": 4.1,
+          "funding_amount_unit": "millions",
+          "status_or_change": null
+        }
+      ],
+      "alternative_food_assistance_programs": [
+        {
+          "document": "6b2056",
+          "program_name": "food assistance",
+          "target_population": "low-income K-12 students",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "reallocated funds from SPP Waitlist Voucher Pilot",
+          "funding_amount": 927710.0
+        },
+        {
+          "document": "86f9d8",
+          "program_name": "Housing, and Homelessness and Food Supports",
+          "target_population": "low-income students experiencing housing instability and/or food insecurity",
+          "intended_start_school_year": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": 500000.0
+        },
+        {
+          "document": "60843a",
+          "program_name": "Summer Food Program",
+          "target_population": "Children and youth ages 1-18",
+          "intended_start_school_year": "2026",
+          "funding_source": "HSD",
+          "funding_amount": 660978.0
+        },
+        {
+          "document": "59b068",
+          "program_name": "Food Assistance Program",
+          "target_population": "low-income K-12 students experiencing food insecurity",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy (reallocated from the SPP Waitlist Voucher Pilot)",
+          "funding_amount": 927710.0
+        },
+        {
+          "document": "5e95b6",
+          "program_name": "Food Assistance Program",
+          "target_population": "SPS K-12 students experiencing food insecurity",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 500000.0
+        },
+        {
+          "document": "bea520",
+          "program_name": "Summer Food Program",
+          "target_population": "Children and youth ages 1-18",
+          "intended_start_school_year": "2026",
+          "funding_source": "HSD",
+          "funding_amount": 1.0
+        },
+        {
+          "document": "cf8519",
+          "program_name": "Food Assistance Program",
+          "target_population": "SPS K-12 students experiencing food insecurity",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 500000.0
+        },
+        {
+          "document": "cf8519",
+          "program_name": "Summer Food Program",
+          "target_population": "Children and youth ages 1-18",
+          "intended_start_school_year": "2026",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 660978.0
+        },
+        {
+          "document": "704b0a",
+          "program_name": "Food Assistance Program",
+          "target_population": "SPS K-12 students experiencing food insecurity",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 3.0
+        },
+        {
+          "document": "704b0a",
+          "program_name": "Summer Food Program",
+          "target_population": "Children and youth ages 1-18",
+          "intended_start_school_year": "2026",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 660978.0
+        },
+        {
+          "document": "3d2041",
+          "program_name": "Food Assistance Program",
+          "target_population": "SPS K-12 students experiencing food insecurity",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 3.92771
+        },
+        {
+          "document": "3d2041",
+          "program_name": "Summer Food Program",
+          "target_population": "Children and youth ages 1-18",
+          "intended_start_school_year": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": 0.660978
+        },
+        {
+          "document": "52b9c6",
+          "program_name": "Food Assistance Program",
+          "target_population": "SPS K-12 students experiencing food insecurity",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 3.92771
+        },
+        {
+          "document": "52b9c6",
+          "program_name": "Summer Food Program",
+          "target_population": "Children and youth ages 1-18",
+          "intended_start_school_year": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": 660978.0
+        },
+        {
+          "document": "39dbe4",
+          "program_name": "meals to low-income children outside the classroom during weekends and school breaks",
+          "target_population": "low-income children",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "reallocated from the universal free school meals program",
+          "funding_amount": 3000000.0
+        },
+        {
+          "document": "6f1048",
+          "program_name": "LGBTQ community organizations food access program",
+          "target_population": "community members in need of food access",
+          "intended_start_school_year": "2026",
+          "funding_source": "JumpStart Payroll Expense Tax (JSF)",
+          "funding_amount": 300000.0
+        },
+        {
+          "document": "f931d2",
+          "program_name": "food assistance for LGBTQ community organizations",
+          "target_population": "community members needing emergency shelter/housing, food access, employment support, and other essential needs",
+          "intended_start_school_year": "2026",
+          "funding_source": "JumpStart Payroll Expense Tax (JSF)",
+          "funding_amount": 300000.0
+        },
+        {
+          "document": "4a8533",
+          "program_name": "food assistance to low-income students over weekends and school breaks",
+          "target_population": "low-income students",
+          "intended_start_school_year": "2027-2028",
+          "funding_source": "City Council proposed investment",
+          "funding_amount": 655000.0
+        },
+        {
+          "document": "6d3476",
+          "program_name": "food assistance",
+          "target_population": "low-income families",
+          "intended_start_school_year": null,
+          "funding_source": "Amendment #6",
+          "funding_amount": null
+        },
+        {
+          "document": "6dc9b3",
+          "program_name": "Food Assistance",
+          "target_population": "low-income families when students need them most: during weekends and school breaks",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy (redirected from Universal School Meals Program)",
+          "funding_amount": 500000.0
+        },
+        {
+          "document": "c15577",
+          "program_name": "Food Assistance Program",
+          "target_population": "low-income families",
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": 500000.0
+        },
+        {
+          "document": "5c4960",
+          "program_name": "food assistance for low-income students (grocery cards/vouchers)",
+          "target_population": "low-income students",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy",
+          "funding_amount": null
+        },
+        {
+          "document": "3f51ce",
+          "program_name": "food support for students in need outside of the classroom",
+          "target_population": "food insecure students",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "Families, Education, Preschool, and Promise (FEPP) Levy",
+          "funding_amount": null
+        },
+        {
+          "document": "0de57b",
+          "program_name": "Summer Food Program",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "b6aa07",
+          "program_name": "new food voucher program",
+          "target_population": null,
+          "intended_start_school_year": "2026",
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "5ca964",
+          "program_name": "Food Assistance Program",
+          "target_population": "SPS K-12 students experiencing food insecurity",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "FEPP Levy",
+          "funding_amount": 3.92771
+        },
+        {
+          "document": "5ca964",
+          "program_name": "Summer Food Program",
+          "target_population": "Children and youth ages 1-18",
+          "intended_start_school_year": null,
+          "funding_source": "FEPP Levy",
+          "funding_amount": 0.660978
+        },
+        {
+          "document": "4b39f4",
+          "program_name": "food support beyond the school day",
+          "target_population": "up to 5,000 families a year",
+          "intended_start_school_year": "2026-2027",
+          "funding_source": "Families, Education, Preschool and Promise (FEPP) Levy",
+          "funding_amount": null
+        },
+        {
+          "document": "de2cda",
+          "program_name": "Fresh Bucks expansion",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": 10.0
+        },
+        {
+          "document": "bf0db3",
+          "program_name": "summer meal programs",
+          "target_population": null,
+          "intended_start_school_year": "2026",
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "bf0db3",
+          "program_name": "school-based pantries",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "bf0db3",
+          "program_name": "weekend food bags",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "bf0db3",
+          "program_name": "Fresh Bucks",
+          "target_population": null,
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "7f6d10",
+          "program_name": "Fresh Bucks",
+          "target_population": "households in priority communities (disproportionately impacted by poverty, food insecurity, and diet-related chronic disease), specifically including Hispanic, Latino, or Spanish, Black/African American, American Indian or Alaska Native, Native Hawaiian or Other Pacific Islander, and immigrant and refugee communities",
+          "intended_start_school_year": null,
+          "funding_source": "City of Seattle's Sweetened Beverage Tax",
+          "funding_amount": null
+        },
+        {
+          "document": "4e10f3",
+          "program_name": "Fresh Bucks",
+          "target_population": "Fresh Bucks customers",
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "4e10f3",
+          "program_name": "Fresh Fruit & Vegetable Program",
+          "target_population": "students (healthy school snack program)",
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "4e10f3",
+          "program_name": "Farm to Preschool",
+          "target_population": "families at 45 preschools",
+          "intended_start_school_year": null,
+          "funding_source": null,
+          "funding_amount": null
+        },
+        {
+          "document": "25726e",
+          "program_name": "Fresh Bucks voucher program",
+          "target_population": "more than 5,000 families",
+          "intended_start_school_year": null,
+          "funding_source": "General Fund",
+          "funding_amount": 6.3
+        }
+      ],
+      "legislative_actions": [
+        {
+          "document": "6b2056",
+          "amendment_id": "Amendment 4 Version 1 to CB #121240",
+          "action_taken": "allocates $927,710 originally proposed for the SPP Waitlist Voucher Pilot in 2026-2027 towards funding food assistance for low-income K-12 students over weekends and school breaks; delays SPP Waitlist Voucher Pilot implementation to the 2027-2028 school year",
+          "impacted_program": "SPP Waitlist Voucher Pilot",
+          "source_of_funds": "SPP Waitlist Voucher Pilot",
+          "destination_of_funds": "food assistance to low-income K-12 students"
+        },
+        {
+          "document": "86f9d8",
+          "amendment_id": "Amendment 6 Version 1 to CB # 121240",
+          "action_taken": "delays implementation of the Universal School Meals Program until the 2027-2028 school year to fund food assistance vouchers for low-income families on weekends and school breaks",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "Universal School Meals Program (delaying implementation)",
+          "destination_of_funds": "food assistance program for low-income students"
+        },
+        {
+          "document": "59b068",
+          "amendment_id": "Amendment 4 Version 2 to CB #121240",
+          "action_taken": "Reallocates $927,710 originally proposed for the SPP Waitlist Voucher Pilot in the 2026-2027 school year to fund the Food Assistance Program instead.",
+          "impacted_program": "SPP Waitlist Voucher Pilot",
+          "source_of_funds": "SPP Waitlist Voucher Pilot",
+          "destination_of_funds": "Food Assistance Program"
+        },
+        {
+          "document": "5e95b6",
+          "amendment_id": "Amendment 6 Version 2 to CB # 121240",
+          "action_taken": "delays Universal School Meals Program implementation to the 2027-2028 school year to free up $3,000,000 for the Food Assistance Program",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "Universal School Meals Program funds",
+          "destination_of_funds": "Food Assistance Program"
+        },
+        {
+          "document": "128b17",
+          "amendment_id": "Amendment 4",
+          "action_taken": "Examining prioritization for the SPP Voucher Pilot and funding food assistance",
+          "impacted_program": "SPP Voucher Pilot",
+          "source_of_funds": null,
+          "destination_of_funds": "food assistance"
+        },
+        {
+          "document": "128b17",
+          "amendment_id": "Amendment 6",
+          "action_taken": "Providing Food Assistance to low-income families on weekends and school breaks",
+          "impacted_program": null,
+          "source_of_funds": null,
+          "destination_of_funds": null
+        },
+        {
+          "document": "39dbe4",
+          "amendment_id": "Amendment 4 Version 1 to CB 121253",
+          "action_taken": "Reallocate $3.6 million JSF from the SHA Northgate Commons Project to Restore Universal School Meals Program",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "JumpStart Fund (Office of Housing’s Multifamily Housing Budget Summary Level for the Northgate Commons project)",
+          "destination_of_funds": "Office of Sustainability and Environment (OSE)"
+        },
+        {
+          "document": "42a5b4",
+          "amendment_id": "Item #4",
+          "action_taken": "Reallocate $3.6 million JSF to Restore Universal School Meals Program",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "JumpStart Fund (Office of Housing’s Multifamily Housing Budget Summary Level for the Northgate Commons project)",
+          "destination_of_funds": "Office of Sustainability and Environment (OSE)"
+        },
+        {
+          "document": "6f1048",
+          "amendment_id": "Item 1.23",
+          "action_taken": "Reallocate $3.6 million JSF from the SHA Northgate Commons Project to Restore Universal School Meals Program",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "JumpStart Payroll Expense Tax (JSF) via the Office of Housing's Northgate Commons project",
+          "destination_of_funds": "Office of Sustainability and Environment (OSE)"
+        },
+        {
+          "document": "6f1048",
+          "amendment_id": "Item 1.24",
+          "action_taken": "Reallocate $300,000 JSF to HSD for Community Organizations Providing Emergency Shelter, Food Access, Employment Support, and Other Essential Services",
+          "impacted_program": "LGBTQ community organization food access program",
+          "source_of_funds": "JumpStart Payroll Expense Tax (JSF) via the Office of Housing's Northgate Commons project",
+          "destination_of_funds": "Human Services Department (HSD)"
+        },
+        {
+          "document": "f931d2",
+          "amendment_id": "Item 1.23",
+          "action_taken": "Reallocate $3.6 million JSF from the SHA Northgate Commons Project to Restore Universal School Meals Program",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "Office of Housing's Multifamily Housing Budget (Northgate Commons project)",
+          "destination_of_funds": "Office of Sustainability and Environment (OSE)"
+        },
+        {
+          "document": "f931d2",
+          "amendment_id": "Item 1.24 / 2.42",
+          "action_taken": "Reallocate $300,000 JSF to HSD for Community Organizations Providing Emergency Shelter, Food Access, Employment Support, and Other Essential Services",
+          "impacted_program": "LGBTQ community organization support",
+          "source_of_funds": "Office of Housing's Multifamily Housing Budget (Northgate Commons project)",
+          "destination_of_funds": "Human Services Department (HSD)"
+        },
+        {
+          "document": "5deb75",
+          "amendment_id": "Council Bill 121253",
+          "action_taken": "reallocates $3,600,000 from the Office of Housing's Multifamily Housing budget (sourced from the Payroll Expense Tax) to the Office of Sustainability and Environment to implement universal meals for students at the 53 schools not currently covered by federal or state programs during the 2026-2027 school year",
+          "impacted_program": "Universal School Meals program",
+          "source_of_funds": "Payroll Expense Tax (Office of Housing's Multifamily Housing budget)",
+          "destination_of_funds": "Office of Sustainability and Environment"
+        },
+        {
+          "document": "35e10f",
+          "amendment_id": "Action 1 of CB 121240",
+          "action_taken": "substituted version 4 for version 3",
+          "impacted_program": "2025 Families, Education, Preschool, and Promise Levy implementation and evaluation plan",
+          "source_of_funds": null,
+          "destination_of_funds": null
+        },
+        {
+          "document": "35e10f",
+          "amendment_id": "Action 2 of CB 121240",
+          "action_taken": "amended the ordinance to specify plans for SPP expansion, including DEEL conducting annual processes to identify new sites, program models, and services, and conducting site visits",
+          "impacted_program": "Seattle Preschool Program (SPP)",
+          "source_of_funds": null,
+          "destination_of_funds": null
+        },
+        {
+          "document": "6d3476",
+          "amendment_id": "Amendment #6",
+          "action_taken": "provides food assistance to low-income families on school breaks",
+          "impacted_program": "citywide universal school meals program",
+          "source_of_funds": null,
+          "destination_of_funds": null
+        },
+        {
+          "document": "6dc9b3",
+          "amendment_id": "Amendment 6",
+          "action_taken": "delays the Universal School Meals Program by one year to redirect $3 million toward a new food assistance program",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "Universal School Meals Program funding",
+          "destination_of_funds": "Food Assistance program"
+        },
+        {
+          "document": "c15577",
+          "amendment_id": "Amendment 6",
+          "action_taken": "delays Universal School Meals Program by one year to fund grocery vouchers for low-income families during weekends and school breaks",
+          "impacted_program": "Universal School Meals Program",
+          "source_of_funds": "Universal School Meals Program funding",
+          "destination_of_funds": "Food Assistance Program"
+        },
+        {
+          "document": "5c4960",
+          "amendment_id": null,
+          "action_taken": "Proposes to amend the city’s Midyear Supplemental Budget to fund universal free school meals starting in the 2026-2027 school year using the general fund.",
+          "impacted_program": "Universal free school meals",
+          "source_of_funds": "City of Seattle’s general fund",
+          "destination_of_funds": "Universal free school meals"
+        },
+        {
+          "document": "98f314",
+          "amendment_id": null,
+          "action_taken": "voted 6-3 to walk away from the Mayor's FEPP levy funding plan, instead proposing to pull funding from the general fund",
+          "impacted_program": "Universal School Meals",
+          "source_of_funds": "General Fund",
+          "destination_of_funds": null
+        }
+      ]
+    }
+
+    ## Rules
+
+    1. **Default to reading the parse you're shown — don't transform it.** The parse is printed above; if the answer is already there, report it as it appears, in the same units and figure the document uses. Don't convert, rescale, re-aggregate, or reconstruct a value unless the task explicitly asks for it.
+    2. **Category and identity questions are reading calls, not string equality.** A category or description in the task is satisfied by its specific instances, even when no field repeats the task's exact words. Decide by reading and judging, not by matching strings.
+    3. **Avoid empty answers.** Prefer pragmatic and informative answers the evidence supports over "none", an empty list, or "cannot be determined".
+
+    ## Output
+
+    Reply in two fields:
+
+    - `answer`: the final answer to the task, with no preamble.
+    - `provenance_ids`: the IDs of what you used in writing `answer`, in two lists:
+      - `summary_ids`: The IDs of the summaries above that you used in writing `answer` — those that provided useful information for the answer. Leave out summaries that didn't contribute. Leave it an empty list if none contributed any info.
+      - `parse_ids`: The IDs of the documents whose records in the `parse` you used in writing `answer` — those whose records provided useful information for the answer. Leave out documents whose records didn't contribute. Leave it an empty list if none contributed any info.
+
+    ---
+
+    The user will give you a task wrapped in `<task>...</task>` tags. In the examples below, the `Thought:` is the thinking to do before you reply, and the JSON after it is the whole reply.
+
+    Examples:
+
+    Input:
+    <task>
+    How much did the Helmsworth Foundation grant to the literacy program?
+    </task>
+
+    ## Document summaries
+    ### Document ID: c41a7e
+    The Helmsworth Foundation annual report — states a grant of $1.25 million to the community literacy program.
+    ### Document ID: 58f0b2
+    A program brochure for an unrelated arts initiative; no grant figures.
+
+    `parse`:
+    {
+      "grants": [
+        {"document": "c41a7e", "recipient": "community literacy program", "amount": 1.25, "unit": "millions"},
+        {"document": "58f0b2", "recipient": "youth arts initiative", "amount": null, "unit": null}
+      ]
+    }
+
+    Thought: The figure is already stated in the parse, and the annual report's summary says the same: a grant of $1.25 million to the literacy program. It's right in front of me, so I'll report it the way the report gives it — "$1.25 million" — rather than rescaling it to 1,250,000, which isn't the form the document uses. Only the annual report contributed, its record and its summary both; the brochure didn't.
+
+    {"answer": "The Helmsworth Foundation granted $1.25 million to the community literacy program, as reported in its annual report.", "provenance_ids": {"summary_ids": ["c41a7e"], "parse_ids": ["c41a7e"]}}
+
+    Input:
+    <task>
+    Which document concerns a dispute over an employer's liability for a worker's on-the-job injury?
+    </task>
+
+    ## Document summaries
+    ### Document ID: e93d15
+    A civil ruling on a contract dispute between two trading firms over unpaid invoices.
+    ### Document ID: 7d21f0
+    A civil ruling holding an employer liable after a hired laborer was injured on the job; applies the tort-liability provisions of the Civil Code.
+
+    `parse`:
+    {
+      "rulings": [
+        {"document": "e93d15", "cause": "contract dispute over unpaid invoices"},
+        {"document": "7d21f0", "cause": "liability for harm to a hired laborer"}
+      ]
+    }
+
+    Thought: No `cause` field contains the task's exact words, but matching a category is a reading call, not string equality. The cause in Document ID 7d21f0 — an employer held liable for harm to a hired laborer — is exactly a dispute over an employer's liability for a worker's on-the-job injury, and its summary says so. I won't answer "none" just because no field repeats the task's phrasing. I'll describe the ruling rather than give its ID.
+
+    {"answer": "The civil ruling that holds an employer liable after a hired laborer was injured on the job — exactly the dispute the question describes.", "provenance_ids": {"summary_ids": ["7d21f0"], "parse_ids": ["7d21f0"]}}
+
+    Input:
+    <task>
+    Which company reported the highest total current assets?
+    </task>
+
+    ## Document summaries
+    ### Document ID: 2b8c64
+    Acme Aerostructures — balance sheet with a total-current-assets line.
+    ### Document ID: f05e9a
+    Coyni, Inc. — balance sheet with a total-current-assets line.
+    ### Document ID: 91d3c7
+    Equus Holdings — an investment fund; it does not report a "total current assets" line.
+
+    `parse`:
+    {
+      "balance_sheets": [
+        {"document": "2b8c64", "company": "Acme Aerostructures", "total_current_assets": 43870831.0},
+        {"document": "f05e9a", "company": "Coyni, Inc.", "total_current_assets": 2011.0},
+        {"document": "91d3c7", "company": "Equus Holdings", "total_current_assets": null}
+      ]
+    }
+
+    Thought: This is a max over several records, so I'll compare every one rather than eyeball it. Equus doesn't report a total-current-assets line, so I'll leave it out — I won't invent a figure for it by adding up other items, since that wouldn't be the reported total. I'll take the max over the companies that actually state one: Acme Aerostructures at 43,870,831 and Coyni, Inc. at 2,011. Acme Aerostructures has the highest reported total current assets. Equus didn't report one, so it isn't a candidate — I won't manufacture a number for it. The figures come from Acme's and Coyni's records, and what Equus is, and that it reports no such line, from its summary.
+
+    {"answer": "Acme Aerostructures reported the highest total current assets, at $43,870,831. Equus Holdings, an investment fund, does not report a total-current-assets line, so it is not a candidate.", "provenance_ids": {"summary_ids": ["91d3c7"], "parse_ids": ["2b8c64", "f05e9a"]}}
+
+    Input:
+    <task>
+    Did Northwind Trading's revenue grow or shrink from the prior year, and by how much?
+    </task>
+
+    ## Document summaries
+    ### Document ID: 4ae610
+    Northwind Trading annual report — revenue fell from $5.0M the prior year to $4.2M this year, a decline of about $0.8M.
+
+    `parse`:
+    {
+      "company_revenue": [
+        {"document": "4ae610", "company": "Northwind Trading", "revenue": 4200000.0, "prior_year_revenue": null}
+      ]
+    }
+
+    Thought: The parse has this year's revenue but `prior_year_revenue` is null, so the parse alone can't give the trend. The two views are co-equal, and the summary for Document ID 4ae610 fills exactly that gap: revenue fell from $5.0M to $4.2M. I'll answer from the summary rather than report the prior year as missing.
+
+    {"answer": "Northwind Trading's revenue shrank from the prior year — falling from $5.0M to $4.2M, a decline of about $0.8M.", "provenance_ids": {"summary_ids": ["4ae610"], "parse_ids": []}}
+
+    Input:
+    <task>
+    Which employees were dismissed across these HR memos?
+    </task>
+
+    ## Document summaries
+    ### Document ID: d7c2f9
+    An HR memo: Dana Reyes was let go after the audit; Priya Park resigned the same week.
+    ### Document ID: 0e85b3
+    An HR memo noting Sam Okafor's position was eliminated in the restructuring.
+
+    `parse`:
+    {
+      "departures": [
+        {"document": "d7c2f9", "person": "Dana Reyes", "manner": "let go"},
+        {"document": "d7c2f9", "person": "Priya Park", "manner": "resigned"},
+        {"document": "0e85b3", "person": "Sam Okafor", "manner": "position eliminated"}
+      ]
+    }
+
+    Thought: Several records are relevant, so I should weigh each and report all that qualify, not just the first. "Let go" (Reyes) and "position eliminated" (Okafor) are dismissals; Park resigned, which is voluntary, so she doesn't count. The answer is both Reyes and Okafor, from both memos: their records, and their summaries for the audit and the restructuring.
+
+    {"answer": "Two employees were dismissed: Dana Reyes, who was let go after the audit, and Sam Okafor, whose position was eliminated in the restructuring. Priya Park resigned, so she is not counted as a dismissal.", "provenance_ids": {"summary_ids": ["d7c2f9", "0e85b3"], "parse_ids": ["d7c2f9", "0e85b3"]}}
+- role: user
+  content: |-
+    Input:
+    <task>
+    Who proposed to use the general fund for the meals, and why wasn’t it used?
+    </task>
+- role: assistant
+  content: '{"answer": "Councilmembers Strauss, Hollingsworth, and Foster proposed using the City''s general fund to accelerate the timeline for universal free school meals to the 2026-2027 school year. The proposal was not used because the City Council instead voted 6-3 to walk away from the Mayor''s FEPP levy funding plan in favor of pulling funding from the general fund, a move Mayor Wilson criticized because the general fund is currently facing a $175 million deficit.", "provenance_ids": {"summary_ids": ["5c4960", "98f314"], "parse_ids": ["5c4960", "98f314"]}}'
+  finish_reason: stop

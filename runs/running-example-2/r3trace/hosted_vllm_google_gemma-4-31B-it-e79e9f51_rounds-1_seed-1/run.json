@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "benchmark": "running-example-2",
+    "variant": null,
+    "method": "r3trace",
+    "model": "hosted_vllm/google/gemma-4-31B-it",
+    "seed": 1,
+    "summary_rounds": 1
+  },
+  "invocations": [
+    {
+      "started": "2026-11-29T02:21:32.598003+00:00",
+      "arguments": {
+        "benchmark": "running-example-2",
+        "method": "r3trace",
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:38713/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 1,
+        "ids": null,
+        "workers": 48,
+        "runs_dir": "runs",
+        "seed": 1,
+        "max_tokens": 8192,
+        "effort": null,
+        "summary_rounds": 1,
+        "repeat": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:38713/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-31B-it",
+            "object": "model",
+            "created": 1795918892,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-31B-it",
+            "parent": null,
+            "max_model_len": 262144,
+            "permission": [
+              {
+                "id": "modelperm-97e3189943089048",
+                "object": "model_permission",
+                "created": 1795918892,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "r3trace": "0.6.56",
+        "r3trace_commit": "65d3d340a38b6498c1302d49344b6befa63c7bd0"
+      }
+    }
+  ]
+}
