@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Secrets: never commit
+.env
+*.token
+
+# Run artifacts (r3trace writes ./logs/<run>/ by default)
+logs/
+
+# Downloaded benchmark data and model outputs
+data/
+runs/*
+# Of every run, what scoring and the report read is kept: each task's answer.json and
+# verdict.json, and each run's run.json; the call logs and the rest stay out.
+!runs/*/
+runs/*/**
+!runs/*/**/
+!runs/*/**/answer.json
+!runs/*/**/verdict.json
+!runs/*/**/run.json
+# Of the running example's runs (runs/running-example-2/<method>/) only the answers, their
+# verdicts and each run's run.json are kept, with r3trace's asks and representation (its
+# relevance, schema and parsing results) and claude-code's streams, not its transcript (it
+# holds the host's account details).
+!runs/running-example-2/
+runs/running-example-2/*
+!runs/running-example-2/r3trace/
+!runs/running-example-2/llm/
+!runs/running-example-2/claude-code/
+runs/running-example-2/r3trace/**
+runs/running-example-2/llm/**
+runs/running-example-2/claude-code/**
+!runs/running-example-2/r3trace/**/
+!runs/running-example-2/llm/**/
+!runs/running-example-2/claude-code/**/
+!runs/running-example-2/r3trace/*/*/answer.json
+!runs/running-example-2/r3trace/*/*/asks-*.json
+!runs/running-example-2/r3trace/*/*/*/relevance/result.json
+!runs/running-example-2/r3trace/*/*/*/structuring/schema/result.json
+!runs/running-example-2/r3trace/*/*/*/structuring/parsing/result.json
+!runs/running-example-2/llm/*/*/answer.json
+!runs/running-example-2/claude-code/*/*/answer.json
+!runs/running-example-2/claude-code/*/*/claude-code/*/stream.jsonl
+!runs/running-example-2/*/*/run.json
+!runs/running-example-2/*/*/*/verdict.json
+# The answer we use (Gemma 4 26B-A4B, seed 5) is kept whole: its run.json, the run folder
+# with every call log, and every ask over it.
+!runs/running-example-2/r3trace/hosted_vllm_google_gemma-4-26B-A4B-it-bb354bce_seed-5/**
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

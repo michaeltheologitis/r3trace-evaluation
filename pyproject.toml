@@ -1,0 +1,64 @@
+[project]
+name = "r3trace-evaluation"
+version = "0.1.0"
+description = "Benchmarks, baselines and evaluation for the r3trace NAACL demo paper."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dr-agent",
+    "gpt-researcher==0.17.0",
+    "httpx>=0.28.1",
+    "huggingface-hub>=1.33.0",
+    "jinja2>=3.1.6",
+    "litellm>=1.108.0",
+    "numpy>=2.5.4",
+    "pydantic>=2.14.3",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.3",
+    "r3trace>=0.6.51",
+    "scipy>=1.18.1",
+    "structlog>=26.1.0",
+    "tiktoken>=0.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.4",
+]
+notebook = [
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "jupyterlab>=4.6.6",
+    "jupytext>=1.19.7",
+    "matplotlib>=3.11.2",
+    "openpyxl>=3.1.5",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "demo_evals"
+
+[tool.uv]
+# dr-agent's web crawler, PDF parser and dataset loader: dr-tulu searches our corpus.
+exclude-dependencies = [
+    "crawl4ai",
+    "pdfplumber",
+    "datasets",
+]
+
+[tool.ruff]
+# DR Tulu's workflow, vendored word for word.
+extend-exclude = ["src/demo_evals/methods/dr_tulu/auto_search_sft.py"]
+
+[tool.uv.sources]
+r3trace = { git = "https://github.com/michaeltheologitis/r3trace" }
+dr-agent = { git = "https://github.com/rlresearch/dr-tulu", rev = "9d7b0371c085e9311ddec483ed39768c0bd9fe99", subdirectory = "agent" }
+
+[tool.pytest.ini_options]
+addopts = ["-m", "not live", "--strict-markers"]
+filterwarnings = ["ignore:Item.* using the `ReadOnly` qualifier:UserWarning"]
+markers = ["live: calls a real service; run with `pytest -m live`"]

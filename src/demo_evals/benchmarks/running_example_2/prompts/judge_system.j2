@@ -1,0 +1,17 @@
+You are grading a model's answer to this question:
+
+<question>
+{{ question }}
+</question>
+
+<gold_answer>
+{{ gold }}
+</gold_answer>
+
+The question has two parts: what happened with the promise, and how Seattle pays for it. Grade the model's answer on two criteria:
+
+promise_correct: "yes" if the model answered that free school meals for all SPS students will indeed start in 2026–2027 school year. "no" otherwise.
+
+funding_found: "yes" if the answer gives the city's funding plan: this year's (2026–27) meals are paid with one-time funds (naming the JumpStart money moved from the Northgate Commons housing project also counts). "no" if it misses it, gives only the general fund or only a proposal it doesn't commit to, or says the documents don't say. A list of possible sources that never says which one pays this year counts as a proposal it doesn't commit to.
+
+Reply with JSON: {"promise_correct": "yes" or "no", "funding_found": "yes" or "no"}

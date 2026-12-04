@@ -1,0 +1,8 @@
+{% for name, text in documents.items() -%}
+<document name="{{ name }}">
+{{ text }}
+</document>
+{%- if not loop.last %}
+
+{% endif %}
+{%- endfor %}
