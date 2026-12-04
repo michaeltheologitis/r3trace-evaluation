@@ -1,0 +1,54 @@
+{
+  "task_id": "293",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 141.6804317929782,
+  "text": "The individual is Sam Bankman-Fried (also referred to as SBF), who:\n\n*   Instructed Caroline Ellison to take $14 billion from customers to repay debts to lenders (40185, 44224).\n*   Is the subject of a criminal trial for seven counts of fraud and conspiracy according to TechCrunch (55388).\n*   Is alleged by the prosecution to have committed these acts to achieve \"great wealth, power and influence\" (55051) and \"bought himself wealth, power and influence\" (40192).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 39784,
+        "completion": 261,
+        "total": 40045
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Legal & Crime Analyst Agent",
+    "sub_queries": [
+      "Who did Caroline Ellison take 14 billion dollars from customers for?",
+      "Sam Bankman-Fried seven counts of fraud and conspiracy TechCrunch",
+      "prosecution allegations Sam Bankman-Fried wealth power and influence"
+    ],
+    "searches": [
+      {
+        "query": "Who is the individual that Caroline Ellison took $14 billion from customers for, who is also the subject of a criminal trial on seven counts of fraud and conspiracy according to TechCrunch, and is alleged by the prosecution to have committed these acts for wealth, power, and influence?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 94406,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried (also referred to as SBF), who:\\n\\n*   Instructed Caroline Ellison to take $14 billion from customers to repay debts to lenders (40185, 44224).\\n*   Is the subject of a criminal trial for seven counts of fraud and conspiracy according to TechCrunch (55388).\\n*   Is alleged by the prosecution to have committed these acts to achieve \\\"great wealth, power and influence\\\" (55051) and \\\"bought himself wealth, power and influence\\\" (40192).\",\"lines\":[40185,40192,44224,55051,55388]}"
+}

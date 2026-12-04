@@ -1,0 +1,111 @@
+{
+  "task_id": "2271",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 313.91029208595864,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 102304,
+        "completion": 4087,
+        "total": 106391
+      },
+      "usd": null,
+      "calls": 11
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+      "text": "r. According to Valve, these changes combined result in a 30-50 percent increase in longevity between the two generations — the official battery life claim is \"three to 12 hours.\" In our review, we measured a playtime increase of 62 percent when playing H",
+      "start": 2189,
+      "end": 2444,
+      "document_text": "r.\nAccording to Valve, these changes combined result in a 30-50 percent increase in longevity between the two generations — the official battery life claim is \"three to 12 hours.\" In our review, we measured a playtime increase of 62 percent when playing H"
+    },
+    {
+      "document": "Steam Deck OLED review: It's just better",
+      "text": "to ship that same day. The company has lowered the price of its LCD lineup and will sell through its backstock of 64GB and 512GB models until they’re all gone. It’ll continue selling the 256GB LCD model at a reduced price of $400, while the 5",
+      "start": 7357,
+      "end": 7599,
+      "document_text": "to ship that same day.\nThe company has lowered the price of its LCD lineup and will sell through its backstock of 64GB and 512GB models until they’re all gone.\nIt’ll continue selling the 256GB LCD model at a reduced price of $400, while the 5"
+    }
+  ],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"1e19aeb9-0\">",
+      "<cite id=\"9def19ec-3\">"
+    ],
+    "cited_ids": [
+      "1e19aeb9-0",
+      "9def19ec-3"
+    ],
+    "lenient_cited_ids": [
+      "1e19aeb9-0",
+      "9def19ec-3"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "text": "r. According to Valve, these changes combined result in a 30-50 percent increase in longevity between the two generations — the official battery life claim is \"three to 12 hours.\" In our review, we measured a playtime increase of 62 percent when playing H",
+        "start": 2189,
+        "end": 2444,
+        "document_text": "r.\nAccording to Valve, these changes combined result in a 30-50 percent increase in longevity between the two generations — the official battery life claim is \"three to 12 hours.\" In our review, we measured a playtime increase of 62 percent when playing H"
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "text": "to ship that same day. The company has lowered the price of its LCD lineup and will sell through its backstock of 64GB and 512GB models until they’re all gone. It’ll continue selling the 256GB LCD model at a reduced price of $400, while the 5",
+        "start": 7357,
+        "end": 7599,
+        "document_text": "to ship that same day.\nThe company has lowered the price of its LCD lineup and will sell through its backstock of 64GB and 512GB models until they’re all gone.\nIt’ll continue selling the 256GB LCD model at a reduced price of $400, while the 5"
+      }
+    ],
+    "cited": [
+      {
+        "id": "1e19aeb9-0",
+        "tool": "google_search",
+        "docid": "5399",
+        "title": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "url": "https://corpus.local/chunks/5399"
+      },
+      {
+        "id": "9def19ec-3",
+        "tool": "google_search",
+        "docid": "1986",
+        "title": "Steam Deck OLED review: It's just better",
+        "url": "https://corpus.local/chunks/1986"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "1e19aeb9-0",
+      "1e19aeb9-1",
+      "1e19aeb9-2",
+      "1e19aeb9-3",
+      "1e19aeb9-4",
+      "1e19aeb9-5",
+      "1e19aeb9-6",
+      "1e19aeb9-7",
+      "1e19aeb9-8",
+      "1e19aeb9-9",
+      "9def19ec-3"
+    ],
+    "model_calls": 11,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

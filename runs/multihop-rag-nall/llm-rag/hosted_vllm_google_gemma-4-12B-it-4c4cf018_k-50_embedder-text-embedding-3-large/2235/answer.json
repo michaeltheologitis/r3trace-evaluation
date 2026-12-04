@@ -1,0 +1,31 @@
+{
+  "task_id": "2235",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 268.2223335450981,
+  "text": "Sam Bankman-Fried is the individual facing seven counts of fraud and conspiracy charges (24, 28, 47, 126, 194). The prosecution claimed his success was built on lies (3, 107, 110). During his testimony, he admitted he found out about the fiat@ftx account (which tracked how much Alameda owed FTX) in June 2022, but only discovered what the account was for until October (116, 117). The prosecution’s account of the crimes featured him \"lying and stealing\" (112, 164, 165) to facilitate a \"jet-setting lifestyle\" (3), and he was accused of stealing billions of dollars from thousands of victims (59, 173). The information regarding his handling of these issues was reported by TechCrunch (475, 576).\n\nReference:\n24, 28, 3, 107, 110, 112, 116, 117, 164, 165, 173, 475, 576",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 16738,
+        "completion": 264,
+        "total": 17002
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 16738,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried is the individual facing seven counts of fraud and conspiracy charges (24, 28, 47, 126, 194). The prosecution claimed his success was built on lies (3, 107, 110). During his testimony, he admitted he found out about the fiat@ftx account (which tracked how much Alameda owed FTX) in June 2022, but only discovered what the account was for until October (116, 117). The prosecution’s account of the crimes featured him \\\"lying and stealing\\\" (112, 164, 165) to facilitate a \\\"jet-setting lifestyle\\\" (3), and he was accused of stealing billions of dollars from thousands of victims (59, 173). The information regarding his handling of these issues was reported by TechCrunch (475, 576).\\n\\nReference:\\n24, 28, 3, 107, 110, 112, 116, 117, 164, 165, 173, 475, 576\",\"lines\":[246,16304,19927,26801,29820,29824,41294,41300,43002,43003,43012,58407,58410,58412,58413,58421],\"rag_lines\":[3,24,28,47,59,107,110,112,116,117,126,164,165,173,194,475,576]}"
+}

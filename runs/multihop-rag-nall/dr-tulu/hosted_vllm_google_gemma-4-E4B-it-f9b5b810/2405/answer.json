@@ -1,0 +1,89 @@
+{
+  "task_id": "2405",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 41.87987411895301,
+  "text": "The rugby team described, which was reportedly aiming to end its leaders' careers positively and was involved in dramatic finals featuring defensive challenges, is the Springboks <cite id=\"cfc50db9-7\">, <cite id=\"cfc50db9-1\">.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 29282,
+        "completion": 1901,
+        "total": 31183
+      },
+      "usd": null,
+      "calls": 6
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 5
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"cfc50db9-7\">",
+      "<cite id=\"cfc50db9-1\">"
+    ],
+    "cited_ids": [],
+    "lenient_cited_ids": [
+      "cfc50db9-7",
+      "cfc50db9-1"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "THE GREATEST! Boks beat All Blacks in instant classic to claim record FOURTH RWC in controversial, dramatic final",
+        "text": "including Dane Coles, Sam Whitelock, Brodie Retallick and Aaron Smith to call time on their international careers. Others like Ardie Savea, Mo’unga, Beauden Barrett and Shannon Frizell",
+        "start": 4264,
+        "end": 4448,
+        "document_text": "including Dane Coles, Sam Whitelock, Brodie Retallick and Aaron Smith to call time on their international careers.\nOthers like Ardie Savea, Mo’unga, Beauden Barrett and Shannon Frizell"
+      },
+      {
+        "document": "THE GREATEST! Boks beat All Blacks in instant classic to claim record FOURTH RWC in controversial, dramatic final",
+        "text": "soon after as Savea was pinged for not releasing. Barnes later apologised, with the No.8 having a split-second separation.\n\nThe Springboks’ rush defence caused the All Blacks problems all evening, as Damian de",
+        "start": 6293,
+        "end": 6501,
+        "document_text": "soon after as Savea was pinged for not releasing.\nBarnes later apologised, with the No.8 having a split-second separation.\nThe Springboks’ rush defence caused the All Blacks problems all evening, as Damian de"
+      }
+    ],
+    "cited": [
+      {
+        "id": "cfc50db9-7",
+        "tool": "google_search",
+        "docid": "189",
+        "title": "THE GREATEST! Boks beat All Blacks in instant classic to claim record FOURTH RWC in controversial, dramatic final",
+        "url": "https://corpus.local/chunks/189"
+      },
+      {
+        "id": "cfc50db9-1",
+        "tool": "google_search",
+        "docid": "191",
+        "title": "THE GREATEST! Boks beat All Blacks in instant classic to claim record FOURTH RWC in controversial, dramatic final",
+        "url": "https://corpus.local/chunks/191"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "699401b1-5",
+      "699401b1-6",
+      "699401b1-9",
+      "cfc50db9-1",
+      "cfc50db9-6",
+      "cfc50db9-7",
+      "cfc50db9-9",
+      "fab31f8b-1",
+      "fab31f8b-5"
+    ],
+    "model_calls": 6,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"The rugby team described, which was reportedly aiming to end its leaders' careers positively and was involved in dramatic finals featuring defensive challenges, is the Springboks <cite id=\\\"cfc50db9-7\\\">, <cite id=\\\"cfc50db9-1\\\">.\",\"lines\":[]}"
+}

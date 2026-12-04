@@ -1,0 +1,31 @@
+{
+  "task_id": "2373",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 158.0980174059514,
+  "text": "The individual at the center of this legal case is **Sam Bankman-Fried**.\n\nThe jury must decide between two contrasting narratives: the prosecution's account, which alleges he was a \"man\" who \"stole billions of dollars from thousands of victims\" (Line 21, 93) and used a front (Caroline Ellison) to have \"secret access\" to customer money (Line 6), versus the defense's claim that he was a \"nerdy startup founder who acted in 'good faith'\" (Line 24) and \"got in over his head\" (Line 1353) while \"building the plane as they were flying it\" (Line 550). Additionally, the text notes that media outlets like Fortune have written about him as a \"crypto 'boy' genius\" (Line 9).\n\n**Reference:**\nLines 6, 9, 21, 24, 93, 1353, 550",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 66728,
+        "completion": 210,
+        "total": 66938
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 66728,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual at the center of this legal case is **Sam Bankman-Fried**.\\n\\nThe jury must decide between two contrasting narratives: the prosecution's account, which alleges he was a \\\"man\\\" who \\\"stole billions of dollars from thousands of victims\\\" (Line 21, 93) and used a front (Caroline Ellison) to have \\\"secret access\\\" to customer money (Line 6), versus the defense's claim that he was a \\\"nerdy startup founder who acted in 'good faith'\\\" (Line 24) and \\\"got in over his head\\\" (Line 1353) while \\\"building the plane as they were flying it\\\" (Line 550). Additionally, the text notes that media outlets like Fortune have written about him as a \\\"crypto 'boy' genius\\\" (Line 9).\\n\\n**Reference:**\\nLines 6, 9, 21, 24, 93, 1353, 550\",\"lines\":[9154,9313,14543,14546,14549,54229],\"rag_lines\":[6,9,21,24,93,550,1353]}"
+}

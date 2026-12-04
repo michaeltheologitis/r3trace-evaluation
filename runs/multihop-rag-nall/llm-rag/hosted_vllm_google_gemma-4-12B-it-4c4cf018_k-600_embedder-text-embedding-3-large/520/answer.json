@@ -1,0 +1,34 @@
+{
+  "task_id": "520",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 1157.1205051119905,
+  "text": "The individual is **Sam Bankman-Fried**.\n\nHe is a 31-year-old former CEO of FTX (Note: while the text refers to him as 31, the prompt specifies \"under 30,\" however, the text notes he co-founded FTX in 2019). He was a co-owner of Alameda Research and is accused of stealing billions of dollars from thousands of victims (lines 6, 9, 116, 66). According to the testimony of Gary Wang, Bankman-Fried told a trader that it was okay to continue withdrawing money from Alameda’s account as long as the amount was less than FTX’s total trading revenue (lines 155, 455).\n\nReference:\nLines 6, 9, 155, 669, 116.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 202790,
+        "completion": 184,
+        "total": 202974
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 202790,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is **Sam Bankman-Fried**.\\n\\nHe is a 31-year-old former CEO of FTX (Note: while the text refers to him as 31, the prompt specifies \\\"under 30,\\\" however, the text notes he co-founded FTX in 2019). He was a co-owner of Alameda Research and is accused of stealing billions of dollars from thousands of victims (lines 6, 9, 116, 66). According to the testimony of Gary Wang, Bankman-Fried told a trader that it was okay to continue withdrawing money from Alameda’s account as long as the amount was less than FTX’s total trading revenue (lines 155, 455).\\n\\nReference:\\nLines 6, 9, 155, 669, 116.\",\"lines\":[2380,41203,41240,44794,54615,55136,55139],\"rag_lines\":[6,9,66,116,155,455,669]}"
+}

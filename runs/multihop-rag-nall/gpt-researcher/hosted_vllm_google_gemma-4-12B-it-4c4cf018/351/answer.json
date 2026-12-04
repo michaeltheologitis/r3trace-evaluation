@@ -1,0 +1,50 @@
+{
+  "task_id": "351",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 34.9401439250214,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 41746,
+        "completion": 126,
+        "total": 41872
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Journalism Analyst",
+    "sub_queries": [
+      "Sporting News A.J. Dillon Packers vs Chiefs reporting"
+    ],
+    "searches": [
+      {
+        "query": "Did the Sporting News article on the Chiefs vs. Packers game fail to report a successful first down completion involving A.J. Dillon in a similar manner to how the Sporting News describes The Saints' achievement of a first down in the Jaguars vs. Saints game?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.005
+      }
+    ],
+    "context_characters": 52918,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

@@ -1,0 +1,135 @@
+{
+  "identity": {
+    "benchmark": "multihop-rag",
+    "variant": "nall",
+    "method": "dr-tulu",
+    "model": "hosted_vllm/rl-research/DR-Tulu-8B",
+    "seed": null
+  },
+  "invocations": [
+    {
+      "started": "2026-11-22T21:29:19.211128+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "dr-tulu",
+        "model": "hosted_vllm/rl-research/DR-Tulu-8B",
+        "base_url": "http://g002.hyak.local:31900/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 5,
+        "ids": null,
+        "workers": 5,
+        "runs_dir": "/gpfs/projects/dbagents/mthe/r3con-demo-evals/runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/rl-research/DR-Tulu-8B",
+        "base_url": "http://g002.hyak.local:31900/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "rl-research/DR-Tulu-8B",
+            "object": "model",
+            "created": 1795382959,
+            "owned_by": "vllm",
+            "root": "rl-research/DR-Tulu-8B",
+            "parent": null,
+            "max_model_len": 40960,
+            "permission": [
+              {
+                "id": "modelperm-9339e9a5a353bc39",
+                "object": "model_permission",
+                "created": 1795382959,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "dr-agent": "0.1.2.post1",
+        "fastmcp": "2.11.3",
+        "litellm": "1.108.0",
+        "transformers": "5.24.0",
+        "nltk": "3.10.4"
+      }
+    },
+    {
+      "started": "2026-11-22T21:32:53.310125+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "dr-tulu",
+        "model": "hosted_vllm/rl-research/DR-Tulu-8B",
+        "base_url": "http://g002.hyak.local:31900/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "/gpfs/projects/dbagents/mthe/r3con-demo-evals/runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/rl-research/DR-Tulu-8B",
+        "base_url": "http://g002.hyak.local:31900/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "rl-research/DR-Tulu-8B",
+            "object": "model",
+            "created": 1795383173,
+            "owned_by": "vllm",
+            "root": "rl-research/DR-Tulu-8B",
+            "parent": null,
+            "max_model_len": 40960,
+            "permission": [
+              {
+                "id": "modelperm-ab1d356a677b6a5b",
+                "object": "model_permission",
+                "created": 1795383173,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "dr-agent": "0.1.2.post1",
+        "fastmcp": "2.11.3",
+        "litellm": "1.108.0",
+        "transformers": "5.24.0",
+        "nltk": "3.10.4"
+      }
+    }
+  ]
+}

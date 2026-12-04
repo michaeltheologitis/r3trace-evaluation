@@ -1,0 +1,75 @@
+{
+  "task_id": "2189",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 101.17661075794604,
+  "text": "Yes, the reporting style remained consistent.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 161515,
+        "completion": 4980,
+        "total": 166495
+      },
+      "usd": null,
+      "calls": 15
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "text": "first loss in five weeks.\n\nIf you missed any of the \"Sunday Night Football\" action, The Sporting News had you covered with live updates, highlights and more throughout the game.\n\nVikings vs. Broncos final score\n\n1 2 3 4 F Vikings 0 1",
+      "start": 1251,
+      "end": 1481,
+      "document_text": "first loss in five weeks.\nIf you missed any of the \"Sunday Night Football\" action, The Sporting News had you covered with live updates, highlights and more throughout the game.\nVikings vs.\nBroncos final score\n1 2 3 4 F Vikings 0 1"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 4,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"f9ffdb01-2\">"
+    ],
+    "cited_ids": [
+      "f9ffdb01-2"
+    ],
+    "lenient_cited_ids": [
+      "f9ffdb01-2"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "text": "first loss in five weeks.\n\nIf you missed any of the \"Sunday Night Football\" action, The Sporting News had you covered with live updates, highlights and more throughout the game.\n\nVikings vs. Broncos final score\n\n1 2 3 4 F Vikings 0 1",
+        "start": 1251,
+        "end": 1481,
+        "document_text": "first loss in five weeks.\nIf you missed any of the \"Sunday Night Football\" action, The Sporting News had you covered with live updates, highlights and more throughout the game.\nVikings vs.\nBroncos final score\n1 2 3 4 F Vikings 0 1"
+      }
+    ],
+    "cited": [
+      {
+        "id": "f9ffdb01-2",
+        "tool": "google_search",
+        "docid": "336",
+        "title": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "url": "https://corpus.local/chunks/336"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "f9ffdb01-2"
+    ],
+    "model_calls": 15,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes, the reporting style remained consistent.\",\"lines\":[]}"
+}

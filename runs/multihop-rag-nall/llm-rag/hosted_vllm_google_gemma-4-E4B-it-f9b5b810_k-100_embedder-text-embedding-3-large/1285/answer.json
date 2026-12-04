@@ -1,0 +1,31 @@
+{
+  "task_id": "1285",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 112.2696785290027,
+  "text": "The individual is Sam Bankman-Fried.\n\nThe context supports this with the following details:\n*   He is facing criminal charges for fraud and conspiracy [111, 122, 126, 161, 197, 230, 237].\n*   He is accused of using Caroline Ellison, the CEO of Alameda, as a \"front\" to gain \"secret access\" to customer money [6].\n*   Regarding a financial discrepancy, \"It was not until Judge Lewis Kaplan intervened to ask if Bankman-Fried had ever been told by Yedidia about that money, in words or in substance, that Bankman-Fried admitted he’d been told\" [1007].\n*   The prosecution alleges Bankman-Fried used \"billions of dollars in misappropriated FTX customer deposits\" to fund personal ventures, which aligns with being alleged to have committed fraud for personal gain [35].\n\nReferences: [6, 35, 1007, 126]",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 33028,
+        "completion": 755,
+        "total": 33783
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 33028,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried.\\n\\nThe context supports this with the following details:\\n*   He is facing criminal charges for fraud and conspiracy [111, 122, 126, 161, 197, 230, 237].\\n*   He is accused of using Caroline Ellison, the CEO of Alameda, as a \\\"front\\\" to gain \\\"secret access\\\" to customer money [6].\\n*   Regarding a financial discrepancy, \\\"It was not until Judge Lewis Kaplan intervened to ask if Bankman-Fried had ever been told by Yedidia about that money, in words or in substance, that Bankman-Fried admitted he’d been told\\\" [1007].\\n*   The prosecution alleges Bankman-Fried used \\\"billions of dollars in misappropriated FTX customer deposits\\\" to fund personal ventures, which aligns with being alleged to have committed fraud for personal gain [35].\\n\\nReferences: [6, 35, 1007, 126]\",\"lines\":[6568,7965,7969,7981,34489,44806,51194,55463,57860,57873],\"rag_lines\":[6,35,111,122,126,161,197,230,237,1007]}"
+}

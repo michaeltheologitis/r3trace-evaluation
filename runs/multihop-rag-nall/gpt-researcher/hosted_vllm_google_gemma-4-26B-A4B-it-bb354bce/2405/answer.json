@@ -1,0 +1,50 @@
+{
+  "task_id": "2405",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 28.959265031968243,
+  "text": "The rugby team is the All Blacks (New Zealand). They were aiming to send their leaders out on a high at the end of their international careers (23890, 23891), and they suffered historic home defeats to Ireland, South Africa, and Argentina (23898). They faced the Springboks in a \"controversial, dramatic final\" (3884, 3887) where the Springboks prevailed (3887).\n\nLines the answer is based on:\n23890, 23891, 23898, 3884, 3887",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 26032,
+        "completion": 277,
+        "total": 26309
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏉 Sports Analyst Agent",
+    "sub_queries": [
+      "All Blacks leaders ending careers positively The Independent Sports"
+    ],
+    "searches": [
+      {
+        "query": "Which rugby team, recently aiming to end their leaders' careers positively, suffered home defeats to Ireland, South Africa, and Argentina, and had their consistent safe handling challenged by the blitz defence of a team they faced in a controversial and dramatic final, according to reports from 'The Independent - Sports' and multiple articles from 'The Roar | Sports Writers Blog'?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.011
+      }
+    ],
+    "context_characters": 52269,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The rugby team is the All Blacks (New Zealand). They were aiming to send their leaders out on a high at the end of their international careers (23890, 23891), and they suffered historic home defeats to Ireland, South Africa, and Argentina (23898). They faced the Springboks in a \\\"controversial, dramatic final\\\" (3884, 3887) where the Springboks prevailed (3887).\\n\\nLines the answer is based on:\\n23890, 23891, 23898, 3884, 3887\",\"lines\":[3884,3887,23890,23891,23898]}"
+}

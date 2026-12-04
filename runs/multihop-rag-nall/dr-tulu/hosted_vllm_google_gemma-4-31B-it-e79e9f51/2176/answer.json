@@ -1,0 +1,85 @@
+{
+  "task_id": "2176",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 176.86611880501732,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 14114,
+        "completion": 1662,
+        "total": 15776
+      },
+      "usd": null,
+      "calls": 4
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 3
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"b1536b83-8\">",
+      "<cite id=\"a03774f2-6\">"
+    ],
+    "cited_ids": [],
+    "lenient_cited_ids": [
+      "b1536b83-8",
+      "a03774f2-6"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "ASX to rise after interest rate hopes boost US shares",
+        "text": "last week, when it hit its highest level since 2007. In the US, traders are moving up expectations for when the first cut to interest rates by the Fed could happen, potentially by the summer, according to data from CME Group. Such cuts can act like steroids for financial markets. For",
+        "start": 4155,
+        "end": 4439,
+        "document_text": "last week, when it hit its highest level since 2007.\nIn the US, traders are moving up expectations for when the first cut to interest rates by the Fed could happen, potentially by the summer, according to data from CME Group.\nSuch cuts can act like steroids for financial markets.\nFor"
+      },
+      {
+        "document": "Buckle up for more ‘turbulence’ in the housing market, BofA says—it’s a housing recession, 1980s style",
+        "text": "14% in 1980 before then–Fed Chair Paul Volcker’s hawkish policies sent mortgage rates to 18% in a year’s time, cooling inflation, but sparking a recession. This",
+        "start": 3262,
+        "end": 3422,
+        "document_text": "14% in 1980 before then–Fed Chair Paul Volcker’s hawkish policies sent mortgage rates to 18% in a year’s time, cooling inflation, but sparking a recession.\nThis"
+      }
+    ],
+    "cited": [
+      {
+        "id": "b1536b83-8",
+        "tool": "google_search",
+        "docid": "3878",
+        "title": "ASX to rise after interest rate hopes boost US shares",
+        "url": "https://corpus.local/chunks/3878"
+      },
+      {
+        "id": "a03774f2-6",
+        "tool": "google_search",
+        "docid": "1283",
+        "title": "Buckle up for more ‘turbulence’ in the housing market, BofA says—it’s a housing recession, 1980s style",
+        "url": "https://corpus.local/chunks/1283"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "8c820d0f-8",
+      "a03774f2-6",
+      "b1536b83-8"
+    ],
+    "model_calls": 4,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

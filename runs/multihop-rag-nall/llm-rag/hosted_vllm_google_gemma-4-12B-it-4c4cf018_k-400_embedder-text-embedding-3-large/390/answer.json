@@ -1,0 +1,34 @@
+{
+  "task_id": "390",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 1248.6914257139433,
+  "text": "The company is **Epic Games**.\n\nAccording to the context:\n*   **Legal defeat as reported by TechCrunch:** Epic Games is described as having \"lost its antitrust battle with Apple\" (Line 1280).\n*   **Period of intense labor as described by Polygon:** Polygon reports that for the game *Jedi: Survivor*, the developers felt it was a \"luminous heart\" because of the \"memorable characters\" and \"kinetic set-pieces\" that reminded players of the serials Star Wars was originally inspired by (Lines 4314-4318). \n*   **Reducing its workforce by 16% according to another report by TechCrunch:** Epic Games announced it was \"laying off 16% of its workforce, amounting to 870 people\" (Line 35).\n*   **Casting itself as the underdog in a separate legal confrontation covered by The Verge:** In a report by The Verge, Epic Games' CEO Tim Sweeney is described as painting a \"black-and-white picture of good and evil with itself as the clear underdog\" in its lawsuit against Google (Lines 1283-1285).\n\n**Reference:**\nLines: 35, 1280, 1283-1285, 4314-4318.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 137171,
+        "completion": 289,
+        "total": 137460
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 137171,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The company is **Epic Games**.\\n\\nAccording to the context:\\n*   **Legal defeat as reported by TechCrunch:** Epic Games is described as having \\\"lost its antitrust battle with Apple\\\" (Line 1280).\\n*   **Period of intense labor as described by Polygon:** Polygon reports that for the game *Jedi: Survivor*, the developers felt it was a \\\"luminous heart\\\" because of the \\\"memorable characters\\\" and \\\"kinetic set-pieces\\\" that reminded players of the serials Star Wars was originally inspired by (Lines 4314-4318). \\n*   **Reducing its workforce by 16% according to another report by TechCrunch:** Epic Games announced it was \\\"laying off 16% of its workforce, amounting to 870 people\\\" (Line 35).\\n*   **Casting itself as the underdog in a separate legal confrontation covered by The Verge:** In a report by The Verge, Epic Games' CEO Tim Sweeney is described as painting a \\\"black-and-white picture of good and evil with itself as the clear underdog\\\" in its lawsuit against Google (Lines 1283-1285).\\n\\n**Reference:**\\nLines: 35, 1280, 1283-1285, 4314-4318.\",\"lines\":[10850,10851,10852,10853,10854,26191,26194,26195,26196,56124],\"rag_lines\":[35,1280,1283,1284,1285,4314,4315,4316,4317,4318]}"
+}

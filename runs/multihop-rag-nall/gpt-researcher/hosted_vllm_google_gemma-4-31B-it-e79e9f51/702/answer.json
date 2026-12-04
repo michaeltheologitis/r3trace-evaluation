@@ -1,0 +1,54 @@
+{
+  "task_id": "702",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 180.2878212700598,
+  "text": "The Minnesota Vikings are the NFL team that matches these criteria. They have recently adjusted their offensive strategy by decreasing their passing play percentage, as Week 4 was the first time all year they did not throw the ball on at least 69% of their snaps. Additionally, their new quarterback, Josh Dobbs, has produced similar offensive results as the previous quarterback, Kirk Cousins, due to contributions from the defense and the running game. The team is featured in articles from CBSSports.com (mentioned in the context of general NFL injury roundups and mock drafts) and Sporting News (specifically covering their games against the Bears and Broncos).\n\nReferences:\n- Decreasing passing percentage: Line 4094\n- Similar results with new QB (Josh Dobbs) vs. previous QB (Kirk Cousins) due to running game and defense: Line 26964\n- Featured in Sporting News: Lines 7160, 51374",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 57214,
+        "completion": 322,
+        "total": 57536
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Analyst Agent",
+    "sub_queries": [
+      "NFL team new quarterback similar offensive results running game and defense",
+      "Minnesota Vikings offensive strategy passing percentage Josh Dobbs vs Kirk Cousins",
+      "NFL team decreased passing play percentage similar results with new quarterback CBSSports Sporting News"
+    ],
+    "searches": [
+      {
+        "query": "Which NFL team, featured in both CBSSports.com and Sporting News articles, has recently adjusted their offensive strategy by decreasing their passing play percentage and has seen similar offensive results with a new quarterback as they did with their previous one, thanks to contributions from their running game and defense?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.007
+      }
+    ],
+    "context_characters": 105929,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The Minnesota Vikings are the NFL team that matches these criteria. They have recently adjusted their offensive strategy by decreasing their passing play percentage, as Week 4 was the first time all year they did not throw the ball on at least 69% of their snaps. Additionally, their new quarterback, Josh Dobbs, has produced similar offensive results as the previous quarterback, Kirk Cousins, due to contributions from the defense and the running game. The team is featured in articles from CBSSports.com (mentioned in the context of general NFL injury roundups and mock drafts) and Sporting News (specifically covering their games against the Bears and Broncos).\\n\\nReferences:\\n- Decreasing passing percentage: Line 4094\\n- Similar results with new QB (Josh Dobbs) vs. previous QB (Kirk Cousins) due to running game and defense: Line 26964\\n- Featured in Sporting News: Lines 7160, 51374\",\"lines\":[4094,7160,26964,51374]}"
+}

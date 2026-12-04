@@ -1,0 +1,34 @@
+{
+  "task_id": "1171",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 1356.7723290391732,
+  "text": "The individual is Sam Bankman-Fried. He was once depicted as the \"Good Boy of crypto\" (100) and a \"trustworthy face of a sometimes-shady industry\" (100), and was even compared to Warren Buffett (630). However, TechCrunch (the source of the context) describes him as a \"disgraced cryptocurrency entrepreneur\" (41) who is currently on trial for seven counts of fraud and conspiracy (60, 28) involving allegations of orchestrating \"one of the biggest financial frauds in American history\" (41, 123) and stealing billions of dollars from customers (11, 223).\n\nReference:\n100: Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry.\n41: Come Tuesday, our eyes will be trained on the Manhattan Federal Court for the trial of Sam Bankman-Fried, the disgraced cryptocurrency entrepreneur accused of orchestrating “one of the biggest financial frauds in American history”: the multibillion-dollar collapse of FTX, the crypto exchange he founded and led.\n60: The highly anticipated criminal trial for Sam Bankman-Fried, former CEO of bankrupt crypto exchange FTX, started Tuesday to determine whether he’s guilty of seven counts of fraud and conspiracy.\n123: U.S. Attorney Damian Williams called Bankman-Fried’s alleged crimes “one of the biggest financial frauds in American history,” in a press conference.\n630: Bankman-Fried was even compared to Warren Buffet and many called him the white horse of crypto (TechCrunch never did, for what it’s worth).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 134202,
+        "completion": 361,
+        "total": 134563
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 134202,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried. He was once depicted as the \\\"Good Boy of crypto\\\" (100) and a \\\"trustworthy face of a sometimes-shady industry\\\" (100), and was even compared to Warren Buffett (630). However, TechCrunch (the source of the context) describes him as a \\\"disgraced cryptocurrency entrepreneur\\\" (41) who is currently on trial for seven counts of fraud and conspiracy (60, 28) involving allegations of orchestrating \\\"one of the biggest financial frauds in American history\\\" (41, 123) and stealing billions of dollars from customers (11, 223).\\n\\nReference:\\n100: Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry.\\n41: Come Tuesday, our eyes will be trained on the Manhattan Federal Court for the trial of Sam Bankman-Fried, the disgraced cryptocurrency entrepreneur accused of orchestrating “one of the biggest financial frauds in American history”: the multibillion-dollar collapse of FTX, the crypto exchange he founded and led.\\n60: The highly anticipated criminal trial for Sam Bankman-Fried, former CEO of bankrupt crypto exchange FTX, started Tuesday to determine whether he’s guilty of seven counts of fraud and conspiracy.\\n123: U.S. Attorney Damian Williams called Bankman-Fried’s alleged crimes “one of the biggest financial frauds in American history,” in a press conference.\\n630: Bankman-Fried was even compared to Warren Buffet and many called him the white horse of crypto (TechCrunch never did, for what it’s worth).\",\"lines\":[19547,19561,24164,31597,34573,34587,34608,36367],\"rag_lines\":[11,28,41,60,100,123,223,630]}"
+}

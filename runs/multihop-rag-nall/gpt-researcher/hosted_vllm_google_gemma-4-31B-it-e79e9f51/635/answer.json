@@ -1,0 +1,54 @@
+{
+  "task_id": "635",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 184.25644850288518,
+  "text": "Based on the provided text, sportsbooks (specifically online sportsbooks) are the platforms that meet these criteria:\n\n*   **Highlighted by Sporting News:** Sporting News provides promo codes for sportsbooks to help users get the best bonuses available (Lines 41611, 41612).\n*   **Welcome Bonuses with Specific Requirements:** Sportsbooks provide welcome bonuses that are attached to specific requirements, such as wagering requirements (Lines 41550, 41553), playthrough requirements (Lines 41543, 24150), and the need to meet specific wagering requirements to receive the bonus (Line 41601).\n*   **Adjusting NBA Rookie of the Year Betting Lines:** Sportsbooks gather information on how rookies are performing once the season starts and \"begin to tighten the NBA Rookie of the Year lines in response\" (Line 58193).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 49580,
+        "completion": 318,
+        "total": 49898
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🎰 Sports Betting Agent",
+    "sub_queries": [
+      "Sporting News online sportsbooks welcome bonus requirements",
+      "online sportsbooks adjusting NBA Rookie of the Year betting lines",
+      "type of platforms highlighted by Sporting News for NBA futures and bonuses"
+    ],
+    "searches": [
+      {
+        "query": "Which type of platforms, frequently highlighted by Sporting News, are known for providing welcome bonuses with specific requirements and also for adjusting NBA Rookie of the Year betting lines based on new information?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.006
+      }
+    ],
+    "context_characters": 102715,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided text, sportsbooks (specifically online sportsbooks) are the platforms that meet these criteria:\\n\\n*   **Highlighted by Sporting News:** Sporting News provides promo codes for sportsbooks to help users get the best bonuses available (Lines 41611, 41612).\\n*   **Welcome Bonuses with Specific Requirements:** Sportsbooks provide welcome bonuses that are attached to specific requirements, such as wagering requirements (Lines 41550, 41553), playthrough requirements (Lines 41543, 24150), and the need to meet specific wagering requirements to receive the bonus (Line 41601).\\n*   **Adjusting NBA Rookie of the Year Betting Lines:** Sportsbooks gather information on how rookies are performing once the season starts and \\\"begin to tighten the NBA Rookie of the Year lines in response\\\" (Line 58193).\",\"lines\":[24150,41543,41550,41553,41601,41611,41612,58193]}"
+}

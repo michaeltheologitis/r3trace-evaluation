@@ -1,0 +1,31 @@
+{
+  "task_id": "820",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 269.0117972160224,
+  "text": "The individual is Sam Bankman-Fried.\n\nAccording to the context:\n*   **Trial scrutiny:** He is the defendant in a trial where a jury was selected to determine if he is a liar and a fraud or a well-meaning founder (4).\n*   **Fortune comparison:** He was described as a \"boy\" genius by some in the media, including Fortune (11).\n*   **Warren Buffet comparison:** He was compared to Warren Buffet (182), but the text explicitly notes that TechCrunch did not make this comparison (\"TechCrunch never did\") (182).\n*   **Prosecution allegations:** The prosecution alleged that he \"stole billions of dollars from thousands of people\" (11, 108) and \"defrauded sophisticated investors and lenders, and he emptied the accounts of ordinary customers, too\" to buy \"wealth, power and influence\" (250).\n\nReference: 4, 11, 108, 182, 250",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 66518,
+        "completion": 217,
+        "total": 66735
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 66518,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried.\\n\\nAccording to the context:\\n*   **Trial scrutiny:** He is the defendant in a trial where a jury was selected to determine if he is a liar and a fraud or a well-meaning founder (4).\\n*   **Fortune comparison:** He was described as a \\\"boy\\\" genius by some in the media, including Fortune (11).\\n*   **Warren Buffet comparison:** He was compared to Warren Buffet (182), but the text explicitly notes that TechCrunch did not make this comparison (\\\"TechCrunch never did\\\") (182).\\n*   **Prosecution allegations:** The prosecution alleged that he \\\"stole billions of dollars from thousands of people\\\" (11, 108) and \\\"defrauded sophisticated investors and lenders, and he emptied the accounts of ordinary customers, too\\\" to buy \\\"wealth, power and influence\\\" (250).\\n\\nReference: 4, 11, 108, 182, 250\",\"lines\":[437,450,2807,7861,50098],\"rag_lines\":[4,11,108,182,250]}"
+}

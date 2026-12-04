@@ -1,0 +1,50 @@
+{
+  "task_id": "1356",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 28.31931816507131,
+  "text": "Sam Bankman-Fried (also known as SBF) is the individual described; he was reported to be the richest person in the world under 30 and intended to spend his wealth to \"save humanity from extinction\" (55408). He is currently facing a criminal trial, having been found guilty on seven counts including wire fraud (50487), or is on trial for seven counts of wire fraud and conspiracy (5737, 29486, 39874, 43825, 25203). Allegations include that he orchestrated \"one of the biggest financial frauds in American history\" involving the collapse of the FTX crypto exchange (55394) and that he knowingly committed fraud to achieve great wealth, power, and influence (47146).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 25102,
+        "completion": 339,
+        "total": 25441
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Legal & Investigative Journalist Agent",
+    "sub_queries": [
+      "TechCrunch Fortune report Sam Bankman-Fried fraud cryptocurrency"
+    ],
+    "searches": [
+      {
+        "query": "Who is the individual under 30, previously reported by TechCrunch as the richest in the world and intending to use his wealth for humanity's salvation, that is now facing a criminal trial as per TechCrunch and Fortune's reports, with allegations of achieving his success and the thriving state of a crypto exchange through fraudulent means?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.007
+      }
+    ],
+    "context_characters": 50861,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried (also known as SBF) is the individual described; he was reported to be the richest person in the world under 30 and intended to spend his wealth to \\\"save humanity from extinction\\\" (55408). He is currently facing a criminal trial, having been found guilty on seven counts including wire fraud (50487), or is on trial for seven counts of wire fraud and conspiracy (5737, 29486, 39874, 43825, 25203). Allegations include that he orchestrated \\\"one of the biggest financial frauds in American history\\\" involving the collapse of the FTX crypto exchange (55394) and that he knowingly committed fraud to achieve great wealth, power, and influence (47146).\",\"lines\":[5737,25203,29486,39874,43825,47146,50487,55394,55408]}"
+}

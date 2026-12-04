@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "benchmark": "multihop-rag",
+    "variant": "nall",
+    "method": "llm-rag",
+    "model": "hosted_vllm/google/gemma-4-12B-it",
+    "seed": null,
+    "rag_k": 300,
+    "embedder": "text-embedding-3-large"
+  },
+  "invocations": [
+    {
+      "started": "2026-11-23T15:59:36.944640+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "llm-rag",
+        "model": "hosted_vllm/google/gemma-4-12B-it",
+        "base_url": "http://localhost:34640/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "rag_k": 300,
+        "embedder": "text-embedding-3-large",
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-12B-it",
+        "base_url": "http://localhost:34640/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-12B-it",
+            "object": "model",
+            "created": 1795449576,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-12B-it",
+            "parent": null,
+            "max_model_len": 262144,
+            "permission": [
+              {
+                "id": "modelperm-b2e0036c2483dd41",
+                "object": "model_permission",
+                "created": 1795449576,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "litellm": "1.108.0",
+        "numpy": "2.5.4",
+        "tiktoken": "0.14.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "task_id": "520",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 951.9883738930803,
+  "text": "Based on the provided text, the individual is Sam Bankman-Fried.\n\nThe context provides the following details:\n*   **Association with Alameda and FTX:** He was the CEO of both companies (Line 2381) and owned 90 percent of Alameda and 65 percent of FTX (Line 2336).\n*   **Allegations of fraud for personal gain:** The prosecution alleged that he \"stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets\" (Line 55133).\n*   **Instruction regarding fund withdrawals:** He told a trader that withdrawing money from an account was \"okay as long as it was lower than FTX’s total trading revenue\" (Line 2380).\n\nReferences: Lines 2336, 2381, 55133.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 235674,
+        "completion": 189,
+        "total": 235863
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": true,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 235674,
+    "document_tokens_before": 1782669,
+    "document_tokens_after": 227880
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Based on the provided text, the individual is Sam Bankman-Fried.\\n\\nThe context provides the following details:\\n*   **Association with Alameda and FTX:** He was the CEO of both companies (Line 2381) and owned 90 percent of Alameda and 65 percent of FTX (Line 2336).\\n*   **Allegations of fraud for personal gain:** The prosecution alleged that he \\\"stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets\\\" (Line 55133).\\n*   **Instruction regarding fund withdrawals:** He told a trader that withdrawing money from an account was \\\"okay as long as it was lower than FTX’s total trading revenue\\\" (Line 2380).\\n\\nReferences: Lines 2336, 2381, 55133.\",\"lines\":[2336,2380,2381,55133]}"
+}

@@ -1,0 +1,34 @@
+{
+  "task_id": "293",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 1213.7093377991114,
+  "text": "The individual is Sam Bankman-Fried.\n\nAccording to the context, Ellison took $14 billion from customers \"under the instruction of SBF\" (5). SBF is \"now the defendant in a criminal fraud trial\" (15) and is \"on trial for seven counts of wire fraud and conspiracy\" (16). Furthermore, the prosecution's opening statement emphasized how Bankman-Fried \"allegedly stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets\" (33) and \"bought himself wealth, power and influence\" (204).\n\nReference:\n5: \"...Ellison said, she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF.\"\n15: \"...for her ex and boss Sam Bankman-Fried, now the defendant in a criminal fraud trial.\"\n16: \"Sam Bankman-Fried, the founder of failed cryptocurrency exchange FTX, is on trial for seven counts of wire fraud and conspiracy.\"\n33: \"...repeatedly emphasized how Bankman-Fried allegedly stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets.\"\n204: \"He bought himself wealth, power and influence.\"",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 200184,
+        "completion": 274,
+        "total": 200458
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 200184,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried.\\n\\nAccording to the context, Ellison took $14 billion from customers \\\"under the instruction of SBF\\\" (5). SBF is \\\"now the defendant in a criminal fraud trial\\\" (15) and is \\\"on trial for seven counts of wire fraud and conspiracy\\\" (16). Furthermore, the prosecution's opening statement emphasized how Bankman-Fried \\\"allegedly stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets\\\" (33) and \\\"bought himself wealth, power and influence\\\" (204).\\n\\nReference:\\n5: \\\"...Ellison said, she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF.\\\"\\n15: \\\"...for her ex and boss Sam Bankman-Fried, now the defendant in a criminal fraud trial.\\\"\\n16: \\\"Sam Bankman-Fried, the founder of failed cryptocurrency exchange FTX, is on trial for seven counts of wire fraud and conspiracy.\\\"\\n33: \\\"...repeatedly emphasized how Bankman-Fried allegedly stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets.\\\"\\n204: \\\"He bought himself wealth, power and influence.\\\"\",\"lines\":[31887,40192,44200,44201,44224],\"rag_lines\":[5,15,16,33,204]}"
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "2543",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 269.8085942600155,
+  "text": "Yes, the Sporting News reports show Derek Carr completing passes to different receivers than those Joe Burrow completed passes to.\n\nIn the Jaguars vs. Saints game, Derek Carr completed passes to:\n*   Alvin Kamara (Lines 18, 41, 572, 574)\n*   Hill (Lines 18, 194)\n*   Thomas (Lines 10, 193)\n*   Foster Moreau (Lines 47, 232)\n\nIn the Bills vs. Bengals game, Joe Burrow completed passes to:\n*   Higgins (Lines 259, 330)\n*   Tyler Boyd (Lines 262, 366, 608)\n*   Sample (Line 560)\n*   Drew Sample (Line 451)\n*   Cook (Lines 451, 613)\n*   Tee Higgins (Lines 330, 350)\n\nReference:\nLines 18, 41, 572, 574, 193, 194, 232, 259, 262, 330, 350, 366, 451, 560, 608, 613.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 18360,
+        "completion": 305,
+        "total": 18665
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 18360,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes, the Sporting News reports show Derek Carr completing passes to different receivers than those Joe Burrow completed passes to.\\n\\nIn the Jaguars vs. Saints game, Derek Carr completed passes to:\\n*   Alvin Kamara (Lines 18, 41, 572, 574)\\n*   Hill (Lines 18, 194)\\n*   Thomas (Lines 10, 193)\\n*   Foster Moreau (Lines 47, 232)\\n\\nIn the Bills vs. Bengals game, Joe Burrow completed passes to:\\n*   Higgins (Lines 259, 330)\\n*   Tyler Boyd (Lines 262, 366, 608)\\n*   Sample (Line 560)\\n*   Drew Sample (Line 451)\\n*   Cook (Lines 451, 613)\\n*   Tee Higgins (Lines 330, 350)\\n\\nReference:\\nLines 18, 41, 572, 574, 193, 194, 232, 259, 262, 330, 350, 366, 451, 560, 608, 613.\",\"lines\":[24834,42508,42589,42610,42649,42673,42676,42710,50487,50504,50508,50509,50614,50620,50633,50635,50688],\"rag_lines\":[10,18,41,47,193,194,232,259,262,330,350,366,451,560,572,574,608,613]}"
+}

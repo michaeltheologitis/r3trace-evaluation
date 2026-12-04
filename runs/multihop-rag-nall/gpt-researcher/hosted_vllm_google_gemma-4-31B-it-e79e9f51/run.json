@@ -1,0 +1,129 @@
+{
+  "identity": {
+    "benchmark": "multihop-rag",
+    "variant": "nall",
+    "method": "gpt-researcher",
+    "model": "hosted_vllm/google/gemma-4-31B-it",
+    "seed": null
+  },
+  "invocations": [
+    {
+      "started": "2026-11-23T05:39:14.003326+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "gpt-researcher",
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:33412/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 50,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "/gpfs/projects/dbagents/mthe/r3con-demo-evals/runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:33412/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-31B-it",
+            "object": "model",
+            "created": 1795412354,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-31B-it",
+            "parent": null,
+            "max_model_len": 262144,
+            "permission": [
+              {
+                "id": "modelperm-a350b6157d450f97",
+                "object": "model_permission",
+                "created": 1795412354,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "gpt-researcher": "0.17.0",
+        "langchain-openai": "1.8.5"
+      }
+    },
+    {
+      "started": "2026-11-23T08:39:18.880995+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "gpt-researcher",
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:33852/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "/gpfs/projects/dbagents/mthe/r3con-demo-evals/runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:33852/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-31B-it",
+            "object": "model",
+            "created": 1795423158,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-31B-it",
+            "parent": null,
+            "max_model_len": 262144,
+            "permission": [
+              {
+                "id": "modelperm-84958cc6608d9fca",
+                "object": "model_permission",
+                "created": 1795423158,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "gpt-researcher": "0.17.0",
+        "langchain-openai": "1.8.5"
+      }
+    }
+  ]
+}

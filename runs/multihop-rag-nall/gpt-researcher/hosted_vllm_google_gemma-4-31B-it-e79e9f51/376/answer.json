@@ -1,0 +1,54 @@
+{
+  "task_id": "376",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 192.7556368620135,
+  "text": "Based on the provided text:\n\nThe Sporting News article titled \"Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver\" suggests that Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba may underperform, identifying them as \"potential WR busts in Week 13\" and advising readers to \"beware\" of them this week (Lines 50801, 50802, 50803, 50804).\n\nRegarding the CBSSports.com article, the provided context contains multiple articles from this source. One article discusses Najee Harris in a past performance context, noting that \"Najee Harris had one of his best games this year\" during a game against Cincinnati (Line 16611). However, the context does not provide information to determine if this is \"in contrast\" to a specific lack of future predictions in that article, as other CBSSports.com content in the context specifically deals with future \"Lineup Decisions\" and \"educated guesses\" for upcoming matchups (Lines 16501, 16505).\n\nReferences: 50801, 50802, 50803, 50804, 16611, 16501, 16505",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 42168,
+        "completion": 464,
+        "total": 42632
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Analyst Agent",
+    "sub_queries": [
+      "Sporting News Week 13 fantasy football WR busts Terry McLaurin Puka Nacua Tutu Atwell Drake London Tyler Lockett Jaxon Smith-Njigba",
+      "CBSSports.com fantasy football Week 13 lineup decisions Najee Harris performance",
+      "Sporting News wide receiver predictions vs CBSSports Najee Harris past game analysis"
+    ],
+    "searches": [
+      {
+        "query": "Does the Sporting News article suggest that Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba may underperform in their upcoming games, in contrast to the CBSSports.com article which discusses Najee Harris's past performance in a specific game rather than predictions for future games?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.009
+      }
+    ],
+    "context_characters": 57209,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided text:\\n\\nThe Sporting News article titled \\\"Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver\\\" suggests that Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba may underperform, identifying them as \\\"potential WR busts in Week 13\\\" and advising readers to \\\"beware\\\" of them this week (Lines 50801, 50802, 50803, 50804).\\n\\nRegarding the CBSSports.com article, the provided context contains multiple articles from this source. One article discusses Najee Harris in a past performance context, noting that \\\"Najee Harris had one of his best games this year\\\" during a game against Cincinnati (Line 16611). However, the context does not provide information to determine if this is \\\"in contrast\\\" to a specific lack of future predictions in that article, as other CBSSports.com content in the context specifically deals with future \\\"Lineup Decisions\\\" and \\\"educated guesses\\\" for upcoming matchups (Lines 16501, 16505).\\n\\nReferences: 50801, 50802, 50803, 50804, 16611, 16501, 16505\",\"lines\":[16501,16505,16611,50801,50802,50803,50804]}"
+}

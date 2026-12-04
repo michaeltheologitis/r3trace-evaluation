@@ -1,0 +1,494 @@
+{
+  "task_id": "2543",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 4624.2839374639425,
+  "text": "The Sporting News article on the Jaguars vs. Saints game reports Derek Carr targeting Chris Olave and Foster Moreau, whereas the Sporting News article on the Bills vs. Bengals game reports Joe Burrow completing a pass to Tyler Boyd.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 29555235,
+        "completion": 201362,
+        "total": 29756597
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+      "start": 7301,
+      "end": 7330,
+      "text": "Tyler Boyd, Bengals vs. Colts",
+      "document_text": "Tyler Boyd, Bengals vs.\nColts"
+    },
+    {
+      "document": "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "start": 2042,
+      "end": 2239,
+      "text": "The Bengals had the ball back with 3:32 left, but put the trust in No. 9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory.",
+      "document_text": "The Bengals had the ball back with 3:32 left, but put the trust in No.\n9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory."
+    },
+    {
+      "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+      "start": 1563,
+      "end": 1647,
+      "text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win.",
+      "document_text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win."
+    },
+    {
+      "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+      "start": 2298,
+      "end": 2421,
+      "text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete.",
+      "document_text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete."
+    },
+    {
+      "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+      "start": 2525,
+      "end": 2706,
+      "text": "11:21 p.m. — Oh, so close for Moreau. On third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete.",
+      "document_text": "11:21 p.m. — Oh, so close for Moreau.\nOn third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The Sporting News article on the Jaguars vs. Saints game reports Derek Carr targeting Chris Olave and Foster Moreau, whereas the Sporting News article on the Bills vs. Bengals game reports Joe Burrow completing a pass to Tyler Boyd.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "The Sporting News article on the Jaguars vs. Saints game reports Derek Carr targeting Chris Olave and Foster Moreau",
+      "start": 0,
+      "end": 115,
+      "documents": [
+        "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game"
+      ],
+      "quotes": [
+        {
+          "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+          "start": 1563,
+          "end": 1647,
+          "text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win.",
+          "document_text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win."
+        },
+        {
+          "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+          "start": 2298,
+          "end": 2421,
+          "text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete.",
+          "document_text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete."
+        },
+        {
+          "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+          "start": 2525,
+          "end": 2706,
+          "text": "11:21 p.m. — Oh, so close for Moreau. On third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete.",
+          "document_text": "11:21 p.m. — Oh, so close for Moreau.\nOn third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete."
+        }
+      ]
+    },
+    {
+      "text": "the Sporting News article on the Bills vs. Bengals game reports Joe Burrow completing a pass to Tyler Boyd",
+      "start": 125,
+      "end": 231,
+      "documents": [
+        "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+          "start": 7301,
+          "end": 7330,
+          "text": "Tyler Boyd, Bengals vs. Colts",
+          "document_text": "Tyler Boyd, Bengals vs.\nColts"
+        },
+        {
+          "document": "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game",
+          "start": 2042,
+          "end": 2239,
+          "text": "The Bengals had the ball back with 3:32 left, but put the trust in No. 9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory.",
+          "document_text": "The Bengals had the ball back with 3:32 left, but put the trust in No.\n9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+      "MVPs for all 16 AFC teams at the midpoint",
+      "NFL roundup: Pats hit new low as Lions reach 9-3 for first time since 1962",
+      "Earnings week ahead: Amazon, Microsoft, Alphabet, Meta, Ford, GM and more",
+      "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+      "2024 NFL Mock Draft: Bengals' Joe Burrow gets another playmaker; four QBs go in Round 1, but Pats opt for WR",
+      "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+      "The best anti-Prime Big Deal Day deals",
+      "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+      "Ten Hag demands both positivity and pragmatism from erratic Onana"
+    ],
+    "quotes": [
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 1060,
+        "end": 1210,
+        "text": "“One year ago, it looked like the defendant was on the top of the world,” began Thane Rehn, a prosecutor for the government, in his opening statement.",
+        "document_text": "“One year ago, it looked like the defendant was on the top of the world,” began Thane Rehn, a prosecutor for the government, in his opening statement."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 1457,
+        "end": 1532,
+        "text": "But “all of that, all of it, was built on lies,” Rehn declared to the jury.",
+        "document_text": "But “all of that, all of it, was built on lies,” Rehn declared to the jury."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 2324,
+        "end": 2517,
+        "text": "And who was this defendant? Not a crypto “boy” genius, as so many in the media (Fortune included) have written, but a “man” who “stole billions of dollars from thousands of victims,” Rehn said.",
+        "document_text": "And who was this defendant?\nNot a crypto “boy” genius, as so many in the media (Fortune included) have written, but a “man” who “stole billions of dollars from thousands of victims,” Rehn said."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 2579,
+        "end": 2747,
+        "text": "But-Bankman-Fried, whose cheekbones were more prominent after spending about seven weeks in a Brooklyn prison, was no liar, according to Mark Cohen, one of his lawyers.",
+        "document_text": "But Bankman-Fried, whose cheekbones were more prominent after spending about seven weeks in a Brooklyn prison, was no liar, according to Mark Cohen, one of his lawyers."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 2820,
+        "end": 2942,
+        "text": "What the jury will see is a nerdy startup founder who acted in “good faith,” not the prosecution’s “cartoon of a villain.”",
+        "document_text": "What the jury will see is a nerdy startup founder who acted in “good faith,” not the prosecution’s “cartoon of a villain.”"
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 4482,
+        "end": 4575,
+        "text": "The first was a victim: Marc-Antoine Julliard, a Paris-born cocoa trader who lives in London.",
+        "document_text": "The first was a victim: Marc-Antoine Julliard, a Paris-born cocoa trader who lives in London."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 4973,
+        "end": 5076,
+        "text": "Shortly afterward, as the trial neared late afternoon, the government called Adam Yedidia to the stand.",
+        "document_text": "Shortly afterward, as the trial neared late afternoon, the government called Adam Yedidia to the stand."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 5626,
+        "end": 5717,
+        "text": "“I was concerned that I had unwittingly written code that contributed to a crime,” he said.",
+        "document_text": "“I was concerned that I had unwittingly written code that contributed to a crime,” he said."
+      },
+      {
+        "document": "MVPs for all 16 AFC teams at the midpoint",
+        "start": 3915,
+        "end": 4014,
+        "text": "CINCINNATI BENGALS | QB Joe Burrow: Battling a calf injury, Burrow had a rough start to the season.",
+        "document_text": "CINCINNATI BENGALS | QB Joe Burrow: Battling a calf injury, Burrow had a rough start to the season."
+      },
+      {
+        "document": "MVPs for all 16 AFC teams at the midpoint",
+        "start": 4100,
+        "end": 4201,
+        "text": "During their win streak, Burrow has thrown for 1,133 yards, 10 touchdowns and just two interceptions.",
+        "document_text": "During their win streak, Burrow has thrown for 1,133 yards, 10 touchdowns and just two interceptions."
+      },
+      {
+        "document": "MVPs for all 16 AFC teams at the midpoint",
+        "start": 5415,
+        "end": 5625,
+        "text": "JACKSONVILLE JAGUARS | RB Travis Etienne: QB Trevor Lawrence hasn’t quite taken the step forward everyone thought he would, but fortunately for the Jags, Etienne is emerging as one of the top RBs in the league.",
+        "document_text": "JACKSONVILLE JAGUARS | RB Travis Etienne: QB Trevor Lawrence hasn’t quite taken the step forward everyone thought he would, but fortunately for the Jags, Etienne is emerging as one of the top RBs in the league."
+      },
+      {
+        "document": "MVPs for all 16 AFC teams at the midpoint",
+        "start": 5626,
+        "end": 5750,
+        "text": "He has rushed for multiple touchdowns in three of his past four games and scored a touchdown in five of the team’s six wins.",
+        "document_text": "He has rushed for multiple touchdowns in three of his past four games and scored a touchdown in five of the team’s six wins."
+      },
+      {
+        "document": "NFL roundup: Pats hit new low as Lions reach 9-3 for first time since 1962",
+        "start": 3646,
+        "end": 3684,
+        "text": "Detroit Lions 33–28 New Orleans Saints",
+        "document_text": "Detroit Lions 33–28 New Orleans Saints"
+      },
+      {
+        "document": "NFL roundup: Pats hit new low as Lions reach 9-3 for first time since 1962",
+        "start": 3685,
+        "end": 3884,
+        "text": "Sam LaPorta had career highs of nine catches for 140 yards, including an early touchdown and a crucial first-down snag in the final minutes, and the Detroit Lions beat the reeling New Orleans Saints.",
+        "document_text": "Sam LaPorta had career highs of nine catches for 140 yards, including an early touchdown and a crucial first-down snag in the final minutes, and the Detroit Lions beat the reeling New Orleans Saints."
+      },
+      {
+        "document": "NFL roundup: Pats hit new low as Lions reach 9-3 for first time since 1962",
+        "start": 3975,
+        "end": 4072,
+        "text": "The Saints lost quarterback Derek Carr in the fourth quarter to back, shoulder and head injuries.",
+        "document_text": "The Saints lost quarterback Derek Carr in the fourth quarter to back, shoulder and head injuries."
+      },
+      {
+        "document": "NFL roundup: Pats hit new low as Lions reach 9-3 for first time since 1962",
+        "start": 4073,
+        "end": 4121,
+        "text": "Carr was hurt on a penalized hit by Bruce Irvin.",
+        "document_text": "Carr was hurt on a penalized hit by Bruce Irvin."
+      },
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "start": 3300,
+        "end": 3465,
+        "text": "On the bright side, Joe Burrow appears to be finally healthy and should have no problems targeting Tyler Boyd, Trenton Irwin, and Andrei Iosivas in the passing game.",
+        "document_text": "On the bright side, Joe Burrow appears to be finally healthy and should have no problems targeting Tyler Boyd, Trenton Irwin, and Andrei Iosivas in the passing game."
+      },
+      {
+        "document": "2024 NFL Mock Draft: Bengals' Joe Burrow gets another playmaker; four QBs go in Round 1, but Pats opt for WR",
+        "start": 5744,
+        "end": 5979,
+        "text": "Round 1 - Pick 18 Keon Coleman WR Florida State • Jr • 6'4\" / 215 lbs Projected Team Cincinnati PROSPECT RNK 16th POSITION RNK 3rd Tee Higgins and Cincinnati will likely part ways after the season, which creates a need in that offense.",
+        "document_text": "Round 1 - Pick 18 Keon Coleman WR Florida State • Jr • 6'4\" / 215 lbs Projected Team Cincinnati PROSPECT RNK 16th POSITION RNK 3rd Tee Higgins and Cincinnati will likely part ways after the season, which creates a need in that offense."
+      },
+      {
+        "document": "2024 NFL Mock Draft: Bengals' Joe Burrow gets another playmaker; four QBs go in Round 1, but Pats opt for WR",
+        "start": 6057,
+        "end": 6241,
+        "text": "Round 1 - Pick 19 JT Tuimoloau EDGE Ohio State • Jr • 6'4\" / 270 lbs Projected Team New Orleans PROSPECT RNK 15th POSITION RNK 4th New Orleans adds a powerful rusher to its repertoire.",
+        "document_text": "Round 1 - Pick 19 JT Tuimoloau EDGE Ohio State • Jr • 6'4\" / 270 lbs Projected Team New Orleans PROSPECT RNK 15th POSITION RNK 4th New Orleans adds a powerful rusher to its repertoire."
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 2603,
+        "end": 2828,
+        "text": "Stefon Diggs (@ Chiefs) hasn't totaled 100-plus receiving yards in any of his past six games, but he has every chance to get back on track against a Chiefs coverage unit that showed some leaks in Sunday's loss to the Packers.",
+        "document_text": "Stefon Diggs (@ Chiefs) hasn't totaled 100-plus receiving yards in any of his past six games, but he has every chance to get back on track against a Chiefs coverage unit that showed some leaks in Sunday's loss to the Packers."
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 3530,
+        "end": 3667,
+        "text": "Jonathan Mingo (@ Saints) has seen six-plus targets in his past four games, as his rapport with Bryce Young is strengthening by the week.",
+        "document_text": "ason.\nMingo (@ Saints) has seen six-plus targets in his past four games, as his rapport with Bryce Young is strengthening by the week.\nGi"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 5831,
+        "end": 5861,
+        "text": "7 Stefon Diggs, Bills @ Chiefs",
+        "document_text": "7 Stefon Diggs, Bills @ Chiefs"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 5897,
+        "end": 5935,
+        "text": "9 Michael Pittman Jr., Colts @ Bengals",
+        "document_text": "9 Michael Pittman Jr., Colts @ Bengals"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 5899,
+        "end": 5935,
+        "text": "Michael Pittman Jr., Colts @ Bengals",
+        "document_text": "Michael Pittman Jr., Colts @ Bengals"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6042,
+        "end": 6077,
+        "text": "13 Ja'Marr Chase, Bengals vs. Colts",
+        "document_text": "13 Ja'Marr Chase, Bengals vs.\nColts"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6045,
+        "end": 6077,
+        "text": "Ja'Marr Chase, Bengals vs. Colts",
+        "document_text": "Ja'Marr Chase, Bengals vs.\nColts"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6108,
+        "end": 6143,
+        "text": "15 Chris Olave, Saints vs. Panthers",
+        "document_text": "15 Chris Olave, Saints vs.\nPanthers"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6111,
+        "end": 6143,
+        "text": "Chris Olave, Saints vs. Panthers",
+        "document_text": "Chris Olave, Saints vs.\nPanthers"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6416,
+        "end": 6451,
+        "text": "24 Amari Cooper, Browns vs. Jaguars",
+        "document_text": "24 Amari Cooper, Browns vs.\nJaguars"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6419,
+        "end": 6451,
+        "text": "Amari Cooper, Browns vs. Jaguars",
+        "document_text": "Amari Cooper, Browns vs.\nJaguars"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6730,
+        "end": 6763,
+        "text": "33 Tee Higgins, Bengals vs. Colts",
+        "document_text": "33 Tee Higgins, Bengals vs.\nColts"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6733,
+        "end": 6763,
+        "text": "Tee Higgins, Bengals vs. Colts",
+        "document_text": "Tee Higgins, Bengals vs.\nColts"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6914,
+        "end": 6948,
+        "text": "38 Adam Thielen, Panthers @ Saints",
+        "document_text": "38 Adam Thielen, Panthers @ Saints"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 6917,
+        "end": 6948,
+        "text": "Adam Thielen, Panthers @ Saints",
+        "document_text": "Adam Thielen, Panthers @ Saints"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 7298,
+        "end": 7330,
+        "text": "49 Tyler Boyd, Bengals vs. Colts",
+        "document_text": "49 Tyler Boyd, Bengals vs.\nColts"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 7301,
+        "end": 7330,
+        "text": "Tyler Boyd, Bengals vs. Colts",
+        "document_text": "Tyler Boyd, Bengals vs.\nColts"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 7369,
+        "end": 7405,
+        "text": "51 Jonathan Mingo, Panthers @ Saints",
+        "document_text": "51 Jonathan Mingo, Panthers @ Saints"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 7708,
+        "end": 7738,
+        "text": "60 DJ Chark, Panthers @ Saints",
+        "document_text": "60 DJ Chark, Panthers @ Saints"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 7711,
+        "end": 7738,
+        "text": "DJ Chark, Panthers @ Saints",
+        "document_text": "DJ Chark, Panthers @ Saints"
+      },
+      {
+        "document": "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 2042,
+        "end": 2239,
+        "text": "The Bengals had the ball back with 3:32 left, but put the trust in No. 9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory.",
+        "document_text": "The Bengals had the ball back with 3:32 left, but put the trust in No.\n9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory."
+      },
+      {
+        "document": "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 2517,
+        "end": 2684,
+        "text": "Burrow completed 31-of-44 passes for 348 yards with a pair of touchdowns, while Allen went 26-for-38 with 258 passing yards, one passing touchdown and an interception.",
+        "document_text": "Burrow completed 31-of-44 passes for 348 yards with a pair of touchdowns, while Allen went 26-for-38 with 258 passing yards, one passing touchdown and an interception."
+      },
+      {
+        "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+        "start": 655,
+        "end": 880,
+        "text": "At the time, the Saints offense was completely out of sync, as quarterback Derek Carr had just thrown a pick-six to Foye Oluokun and was struggling to connect with any of his key weapons, outside of running back Alvin Kamara.",
+        "document_text": "At the time, the Saints offense was completely out of sync, as quarterback Derek Carr had just thrown a pick-six to Foye Oluokun and was struggling to connect with any of his key weapons, outside of running back Alvin Kamara."
+      },
+      {
+        "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+        "start": 1563,
+        "end": 1647,
+        "text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win.",
+        "document_text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win."
+      },
+      {
+        "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+        "start": 2298,
+        "end": 2421,
+        "text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete.",
+        "document_text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete."
+      },
+      {
+        "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+        "start": 2525,
+        "end": 2706,
+        "text": "11:21 p.m. — Oh, so close for Moreau. On third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete.",
+        "document_text": "11:21 p.m. — Oh, so close for Moreau.\nOn third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+      "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 14: Who to start, best sleepers at wide receiver",
+        "start": 7301,
+        "end": 7330,
+        "text": "Tyler Boyd, Bengals vs. Colts",
+        "document_text": "Tyler Boyd, Bengals vs.\nColts"
+      },
+      {
+        "document": "Bills vs. Bengals live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 2042,
+        "end": 2239,
+        "text": "The Bengals had the ball back with 3:32 left, but put the trust in No. 9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory.",
+        "document_text": "The Bengals had the ball back with 3:32 left, but put the trust in No.\n9, having him start the put-away drive with a 32-yard deep shot to Tyler Boyd to put the Bengals quickly in Buffalo territory."
+      },
+      {
+        "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+        "start": 1563,
+        "end": 1647,
+        "text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win.",
+        "document_text": "A pass to Chris Olave on fourth down was broken up, as the Jags held on for the win."
+      },
+      {
+        "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+        "start": 2298,
+        "end": 2421,
+        "text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete.",
+        "document_text": "11:23 p.m. — Carr targets Olave on the outside, but Buster Brown locks up the Saints wide receiver and it falls incomplete."
+      },
+      {
+        "document": "Jaguars vs. Saints live score, updates, highlights from NFL 'Thursday Night Football' game",
+        "start": 2525,
+        "end": 2706,
+        "text": "11:21 p.m. — Oh, so close for Moreau. On third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete.",
+        "document_text": "11:21 p.m. — Oh, so close for Moreau.\nOn third-and-goal, the tight end is left wide open in the back left corner, Carr finds him, but it goes off Moreau's fingertips and incomplete."
+      }
+    ]
+  }
+}

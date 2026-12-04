@@ -1,0 +1,77 @@
+{
+  "task_id": "2123",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 334.3773540938273,
+  "text": "remained consistent",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 121943,
+        "completion": 3810,
+        "total": 125753
+      },
+      "usd": null,
+      "calls": 13
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "The 26 best Amazon Prime Day deals you can still shop for today",
+      "text": "Google's entry-level smart thermostat, but it still lets you control your heating and cooling from anywhere, suggests tweaks to help you save money, and in some cases, can entitle you to rebates from your utility provider. It's all relatively easy to program, and it works with Google's Nest Hub",
+      "start": 8199,
+      "end": 8494,
+      "document_text": "Google's entry-level smart thermostat, but it still lets you control your heating and cooling from anywhere, suggests tweaks to help you save money, and in some cases, can entitle you to rebates from your utility provider.\nIt's all relatively easy to program, and it works with Google's Nest Hub"
+    }
+  ],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 2,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"f7b68745-4\">"
+    ],
+    "cited_ids": [
+      "f7b68745-4"
+    ],
+    "lenient_cited_ids": [
+      "f7b68745-4"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "The 26 best Amazon Prime Day deals you can still shop for today",
+        "text": "Google's entry-level smart thermostat, but it still lets you control your heating and cooling from anywhere, suggests tweaks to help you save money, and in some cases, can entitle you to rebates from your utility provider. It's all relatively easy to program, and it works with Google's Nest Hub",
+        "start": 8199,
+        "end": 8494,
+        "document_text": "Google's entry-level smart thermostat, but it still lets you control your heating and cooling from anywhere, suggests tweaks to help you save money, and in some cases, can entitle you to rebates from your utility provider.\nIt's all relatively easy to program, and it works with Google's Nest Hub"
+      }
+    ],
+    "cited": [
+      {
+        "id": "f7b68745-4",
+        "tool": "google_search",
+        "docid": "5847",
+        "title": "The 26 best Amazon Prime Day deals you can still shop for today",
+        "url": "https://corpus.local/chunks/5847"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "f7b68745-4"
+    ],
+    "model_calls": 13,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"remained consistent\",\"lines\":[]}"
+}

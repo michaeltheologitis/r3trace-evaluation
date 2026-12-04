@@ -1,0 +1,34 @@
+{
+  "task_id": "2373",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 771.2218311189208,
+  "text": "The individual is Sam Bankman-Fried, the founder of the failed cryptocurrency exchange FTX. He is on trial for seven counts of wire fraud and conspiracy (line 264), with the prosecution alleging that FTX was a fraud \"from the start\" involving the misappropriation of customer funds (line 265). \n\nContrastingly, Bankman-Fried testified that he did not know about the \"allow_negative\" code that gave Alameda Research an effectively infinite line of credit (lines 3606, 3611) and claimed that the \"risk engine\" was \"effectively sagging under the weight\" of the exchange's rapid growth (line 3600). He also testified that he did not know his employee had backdated interest payments to make FTX appear to have $1 billion in revenue (lines 3618, 3623).\n\nReferences: lines 264, 265, 3600, 3606, 3611, 3618, 3623",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 235761,
+        "completion": 227,
+        "total": 235988
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": true,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 235761,
+    "document_tokens_before": 1782669,
+    "document_tokens_after": 227892
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried, the founder of the failed cryptocurrency exchange FTX. He is on trial for seven counts of wire fraud and conspiracy (line 264), with the prosecution alleging that FTX was a fraud \\\"from the start\\\" involving the misappropriation of customer funds (line 265). \\n\\nContrastingly, Bankman-Fried testified that he did not know about the \\\"allow_negative\\\" code that gave Alameda Research an effectively infinite line of credit (lines 3606, 3611) and claimed that the \\\"risk engine\\\" was \\\"effectively sagging under the weight\\\" of the exchange's rapid growth (line 3600). He also testified that he did not know his employee had backdated interest payments to make FTX appear to have $1 billion in revenue (lines 3618, 3623).\\n\\nReferences: lines 264, 265, 3600, 3606, 3611, 3618, 3623\",\"lines\":[264,265,3600,3606,3611,3618,3623]}"
+}

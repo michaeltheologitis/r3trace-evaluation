@@ -1,0 +1,75 @@
+{
+  "task_id": "245",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 511.77802005503327,
+  "text": "The Sporting News article indicates that T.J. Hockenson is expected to participate in the upcoming Sunday game, as he has completed three limited practices and is considered ready to play <cite id=\"d46e0523-3\">...after turning in three limited practices this week, we'll trust that Hockenson is ready to go...</cite>. In contrast, there is a discrepancy regarding the other athletes mentioned: while the Sporting News focuses on the NFL's Hockenson, the Guardian's report on Cyril Baille and Jonathan Danty concerns their participation in a game against Italy (likely in a different sporting context, such as volleyball or a similar international competition). There is no information in the provided snippets suggesting that Baille and Danty are expected to be absent or have a different status than Hockenson's expected presence.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 21500,
+        "completion": 29569,
+        "total": 51069
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+      "text": "fair share of injury woes this season, however, he's yet to miss a game. After turning in three limited practices this week, we'll trust that Hockenson is ready to go, especially since he continued to play through the ailment",
+      "start": 4090,
+      "end": 4315,
+      "document_text": "fair share of injury woes this season, however, he's yet to miss a game.\nAfter turning in three limited practices this week, we'll trust that Hockenson is ready to go, especially since he continued to play through the ailment"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "answer_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 1
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"d46e0523-3\">"
+    ],
+    "cited_ids": [
+      "d46e0523-3"
+    ],
+    "lenient_cited_ids": [
+      "d46e0523-3"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "text": "fair share of injury woes this season, however, he's yet to miss a game. After turning in three limited practices this week, we'll trust that Hockenson is ready to go, especially since he continued to play through the ailment",
+        "start": 4090,
+        "end": 4315,
+        "document_text": "fair share of injury woes this season, however, he's yet to miss a game.\nAfter turning in three limited practices this week, we'll trust that Hockenson is ready to go, especially since he continued to play through the ailment"
+      }
+    ],
+    "cited": [
+      {
+        "id": "d46e0523-3",
+        "tool": "google_search",
+        "docid": "3235",
+        "title": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "url": "https://corpus.local/chunks/3235"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "d46e0523-3"
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"The Sporting News article indicates that T.J. Hockenson is expected to participate in the upcoming Sunday game, as he has completed three limited practices and is considered ready to play <cite id=\\\"d46e0523-3\\\">...after turning in three limited practices this week, we'll trust that Hockenson is ready to go...</cite>. In contrast, there is a discrepancy regarding the other athletes mentioned: while the Sporting News focuses on the NFL's Hockenson, the Guardian's report on Cyril Baille and Jonathan Danty concerns their participation in a game against Italy (likely in a different sporting context, such as volleyball or a similar international competition). There is no information in the provided snippets suggesting that Baille and Danty are expected to be absent or have a different status than Hockenson's expected presence.\",\"lines\":[]}"
+}

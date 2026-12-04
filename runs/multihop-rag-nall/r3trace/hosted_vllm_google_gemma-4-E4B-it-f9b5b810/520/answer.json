@@ -1,0 +1,346 @@
+{
+  "task_id": "520",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 3353.6821647429206,
+  "text": "The evidence does not point to a single individual who meets all the specified criteria. While Gary Wang is described as having committed financial crimes with Bankman-Fried and testified about Bankman-Fried telling a trader that withdrawals were acceptable as long as they didn't exceed total trading revenue, his age is not specified in the parse, although one record shows him as 30. Sam Bankman-Fried is described as under 30 in one record and allegedly told a trader the statement, but he is not described as having committed fraud for personal gain in the same manner as implied by the question's construction, and the statement is attributed to him in different documents.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 19986480,
+        "completion": 86198,
+        "total": 20072678
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Today the FTX jury suffered through a code review",
+      "start": 5770,
+      "end": 5858,
+      "text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue.",
+      "document_text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue."
+    },
+    {
+      "document": "Sam Bankman-Fried was a terrible boyfriend",
+      "start": 8663,
+      "end": 8808,
+      "text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”",
+      "document_text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”"
+    },
+    {
+      "document": "In the end, the FTX trial was about the friends screwed along the way",
+      "start": 5813,
+      "end": 6004,
+      "text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue.",
+      "document_text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The evidence does not point to a single individual who meets all the specified criteria. While Gary Wang is described as having committed financial crimes with Bankman-Fried and testified about Bankman-Fried telling a trader that withdrawals were acceptable as long as they didn't exceed total trading revenue, his age is not specified in the parse, although one record shows him as 30. Sam Bankman-Fried is described as under 30 in one record and allegedly told a trader the statement, but he is not described as having committed fraud for personal gain in the same manner as implied by the question's construction, and the statement is attributed to him in different documents.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "The evidence does not point to a single individual who meets all the specified criteria.",
+      "start": 0,
+      "end": 88,
+      "documents": [],
+      "quotes": []
+    },
+    {
+      "text": "Gary Wang is described as having committed financial crimes with Bankman-Fried and testified about Bankman-Fried telling a trader that withdrawals were acceptable as long as they didn't exceed total trading revenue",
+      "start": 95,
+      "end": 309,
+      "documents": [
+        "In the end, the FTX trial was about the friends screwed along the way"
+      ],
+      "quotes": [
+        {
+          "document": "In the end, the FTX trial was about the friends screwed along the way",
+          "start": 5813,
+          "end": 6004,
+          "text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue.",
+          "document_text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue."
+        }
+      ]
+    },
+    {
+      "text": "his age is not specified in the parse, although one record shows him as 30.",
+      "start": 311,
+      "end": 386,
+      "documents": [
+        "In the end, the FTX trial was about the friends screwed along the way"
+      ],
+      "quotes": [
+        {
+          "document": "In the end, the FTX trial was about the friends screwed along the way",
+          "start": 5813,
+          "end": 6004,
+          "text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue.",
+          "document_text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue."
+        }
+      ]
+    },
+    {
+      "text": "Sam Bankman-Fried is described as under 30 in one record and allegedly told a trader the statement",
+      "start": 387,
+      "end": 485,
+      "documents": [
+        "Today the FTX jury suffered through a code review",
+        "In the end, the FTX trial was about the friends screwed along the way"
+      ],
+      "quotes": [
+        {
+          "document": "Today the FTX jury suffered through a code review",
+          "start": 5770,
+          "end": 5858,
+          "text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue.",
+          "document_text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue."
+        },
+        {
+          "document": "In the end, the FTX trial was about the friends screwed along the way",
+          "start": 5813,
+          "end": 6004,
+          "text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue.",
+          "document_text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue."
+        }
+      ]
+    },
+    {
+      "text": "but he is not described as having committed fraud for personal gain in the same manner as implied by the question's construction",
+      "start": 487,
+      "end": 615,
+      "documents": [
+        "Sam Bankman-Fried was a terrible boyfriend"
+      ],
+      "quotes": [
+        {
+          "document": "Sam Bankman-Fried was a terrible boyfriend",
+          "start": 8663,
+          "end": 8808,
+          "text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”",
+          "document_text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”"
+        }
+      ]
+    },
+    {
+      "text": "and the statement is attributed to him in different documents.",
+      "start": 617,
+      "end": 679,
+      "documents": [
+        "In the end, the FTX trial was about the friends screwed along the way"
+      ],
+      "quotes": [
+        {
+          "document": "In the end, the FTX trial was about the friends screwed along the way",
+          "start": 5813,
+          "end": 6004,
+          "text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue.",
+          "document_text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "World Series Game 2: Arizona Diamondbacks v Texas Rangers – live",
+      "Today the FTX jury suffered through a code review",
+      "The jury finally hears from Sam Bankman-Fried",
+      "Sam Bankman-Fried was a terrible boyfriend",
+      "Can Alabama make College Football Playoff? How Texas, Oregon losses could impact Tide's 2023 chances",
+      "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+      "Fantasy Football RB Rankings Week 12: Who to start, best sleepers at running back",
+      "In the end, the FTX trial was about the friends screwed along the way"
+    ],
+    "quotes": [
+      {
+        "document": "Today the FTX jury suffered through a code review",
+        "start": 5578,
+        "end": 5630,
+        "text": "In late 2019, Alameda had a negative balance on FTX.",
+        "document_text": "In late 2019, Alameda had a negative balance on FTX."
+      },
+      {
+        "document": "Today the FTX jury suffered through a code review",
+        "start": 5631,
+        "end": 5769,
+        "text": "Because they sat in an open-plan office, Wang heard a trader ask Bankman-Fried if it was okay to keep withdrawing money from that account.",
+        "document_text": "Because they sat in an open-plan office, Wang heard a trader ask Bankman-Fried if it was okay to keep withdrawing money from that account."
+      },
+      {
+        "document": "Today the FTX jury suffered through a code review",
+        "start": 5770,
+        "end": 5858,
+        "text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue.",
+        "document_text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue."
+      },
+      {
+        "document": "The jury finally hears from Sam Bankman-Fried",
+        "start": 3356,
+        "end": 3416,
+        "text": "That happened during the first day of Gary Wang’s testimony.",
+        "document_text": "That happened during the first day of Gary Wang’s testimony."
+      },
+      {
+        "document": "The jury finally hears from Sam Bankman-Fried",
+        "start": 8693,
+        "end": 8842,
+        "text": "Remember that testimony Adam Yedidia gave about a conversation with Bankman-Fried in August 2022 about the enormous amount of money Alameda owed FTX?",
+        "document_text": "Remember that testimony Adam Yedidia gave about a conversation with Bankman-Fried in August 2022 about the enormous amount of money Alameda owed FTX?"
+      },
+      {
+        "document": "The jury finally hears from Sam Bankman-Fried",
+        "start": 8889,
+        "end": 9005,
+        "text": "See, Yedidia was just asking about Alameda’s risk profile, and Bankman-Fried wasn’t talking about insolvency at all.",
+        "document_text": "See, Yedidia was just asking about Alameda’s risk profile, and Bankman-Fried wasn’t talking about insolvency at all."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 468,
+        "end": 576,
+        "text": "Ellison was the head of Alameda Research, the aforementioned hedge fund, during the implosion of it and FTX.",
+        "document_text": "Ellison was the head of Alameda Research, the aforementioned hedge fund, during the implosion of it and FTX."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 3805,
+        "end": 3943,
+        "text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said.",
+        "document_text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 4330,
+        "end": 4410,
+        "text": "In Ellison’s telling, Alameda was troubled from her earliest time there in 2018.",
+        "document_text": "In Ellison’s telling, Alameda was troubled from her earliest time there in 2018."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 7284,
+        "end": 7412,
+        "text": "Using the effectively unlimited funds “allowed us to make profitable trades we couldn’t have made otherwise,” Ellison testified.",
+        "document_text": "Using the effectively unlimited funds “allowed us to make profitable trades we couldn’t have made otherwise,” Ellison testified."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 7835,
+        "end": 7903,
+        "text": "It was Bankman-Fried’s decision, she said, as he was the CEO of FTX.",
+        "document_text": "It was Bankman-Fried’s decision, she said, as he was the CEO of FTX."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 8663,
+        "end": 8808,
+        "text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”",
+        "document_text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”"
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 102,
+        "end": 308,
+        "text": "SBF trial: Everything to know from the FTX courtroom ahead of his testimony Sam Bankman-Fried is in court for alleged fraud and money laundering while leading crypto exchange FTX and sister company Alameda.",
+        "document_text": "SBF trial: Everything to know from the FTX courtroom ahead of his testimony Sam Bankman-Fried is in court for alleged fraud and money laundering while leading crypto exchange FTX and sister company Alameda."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 1351,
+        "end": 1429,
+        "text": "The SBF trial is one of the biggest cases of its kind within the crypto space.",
+        "document_text": "The SBF trial is one of the biggest cases of its kind within the crypto space."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 1747,
+        "end": 1939,
+        "text": "For those in need of a total refresher on the case, her breakdown of how FTX went from the third-largest crypto exchange valued at a peak of $32 billion to bankruptcy will get you up to speed.",
+        "document_text": "For those in need of a total refresher on the case, her breakdown of how FTX went from the third-largest crypto exchange valued at a peak of $32 billion to bankruptcy will get you up to speed."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 3563,
+        "end": 3813,
+        "text": "And earlier in the week, a University of Notre Dame professor who helped the government prosecution of Enron and WorldCom, Peter Easton, testified about what he uncovered after tracing the flow of billions of dollars between Alameda Research and FTX.",
+        "document_text": "And earlier in the week, a University of Notre Dame professor who helped the government prosecution of Enron and WorldCom, Peter Easton, testified about what he uncovered after tracing the flow of billions of dollars between Alameda Research and FTX."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 3814,
+        "end": 4042,
+        "text": "Much of said funding came from customers, and Easton testified that he found that user deposits were used by both FTX and Alameda to purchase real estate, make investments or direct funding toward political causes and charities.",
+        "document_text": "Much of said funding came from customers, and Easton testified that he found that user deposits were used by both FTX and Alameda to purchase real estate, make investments or direct funding toward political causes and charities."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 4082,
+        "end": 4325,
+        "text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF.",
+        "document_text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 5831,
+        "end": 5975,
+        "text": "FTX’s co-founder and CTO Gary Wang testified Thursday on the extent to which Alameda Research was used for whatever purposes he and SBF saw fit.",
+        "document_text": "FTX’s co-founder and CTO Gary Wang testified Thursday on the extent to which Alameda Research was used for whatever purposes he and SBF saw fit."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 5976,
+        "end": 6144,
+        "text": "The crypto trading firm, according to Wang, pulled funding directly from FTX customers, whose transactions would be funneled toward Alameda and then directed elsewhere.",
+        "document_text": "The crypto trading firm, according to Wang, pulled funding directly from FTX customers, whose transactions would be funneled toward Alameda and then directed elsewhere."
+      },
+      {
+        "document": "In the end, the FTX trial was about the friends screwed along the way",
+        "start": 5723,
+        "end": 5812,
+        "text": "For instance, Alameda Research first had a negative balance in late 2019, Wang testified.",
+        "document_text": "For instance, Alameda Research first had a negative balance in late 2019, Wang testified."
+      },
+      {
+        "document": "In the end, the FTX trial was about the friends screwed along the way",
+        "start": 5813,
+        "end": 6004,
+        "text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue.",
+        "document_text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Today the FTX jury suffered through a code review",
+      "Sam Bankman-Fried was a terrible boyfriend",
+      "In the end, the FTX trial was about the friends screwed along the way"
+    ],
+    "quotes": [
+      {
+        "document": "Today the FTX jury suffered through a code review",
+        "start": 5770,
+        "end": 5858,
+        "text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue.",
+        "document_text": "Bankman-Fried said it was okay as long as it was lower than FTX’s total trading revenue."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 8663,
+        "end": 8808,
+        "text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”",
+        "document_text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”"
+      },
+      {
+        "document": "In the end, the FTX trial was about the friends screwed along the way",
+        "start": 5813,
+        "end": 6004,
+        "text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue.",
+        "document_text": "Wang testified that he heard Bankman-Fried tell another trader that it was okay to continue withdrawing money from the account as long as the amount was less than FTX’s total trading revenue."
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "task_id": "2430",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 105.90455248695798,
+  "text": "Sam Altman is the person described. He backed an AI startup founded by two teenagers [CHUNK 135], he is a notable figure in generative AI due to his association with ChatGPT [CHUNK 1, 771], and his departure was based on the board concluding that he was \"not consistently candid in his communications\" with the board [CHUNK 49, 211].\n\nReference: [CHUNK 1, 49, 111, 135, 211]",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 99693,
+        "completion": 681,
+        "total": 100374
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 99693,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Altman is the person described. He backed an AI startup founded by two teenagers [CHUNK 135], he is a notable figure in generative AI due to his association with ChatGPT [CHUNK 1, 771], and his departure was based on the board concluding that he was \\\"not consistently candid in his communications\\\" with the board [CHUNK 49, 211].\\n\\nReference: [CHUNK 1, 49, 111, 135, 211]\",\"lines\":[12438,14114,31586,32425,39531,54743],\"rag_lines\":[1,49,111,135,211,771]}"
+}

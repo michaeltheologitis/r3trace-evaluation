@@ -1,0 +1,100 @@
+{
+  "task_id": "763",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 93.57066046108957,
+  "text": "Yes, the portrayal changed from a positive/neutral figure backing new startups to a leader whose professional conduct was questioned due to a lack of candor with his board.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 39782,
+        "completion": 2986,
+        "total": 42768
+      },
+      "usd": null,
+      "calls": 7
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+      "text": "AI, founded this year, lets businesses input their back-office tasks in plain English and converts the instructions to pseudo-code in real time.\n\nGoogle unveils new hardware: This week was Google’s annual hardware event, where the search and consumer tech giant showed off what",
+      "start": 1078,
+      "end": 1354,
+      "document_text": "AI, founded this year, lets businesses input their back-office tasks in plain English and converts the instructions to pseudo-code in real time.\nGoogle unveils new hardware: This week was Google’s annual hardware event, where the search and consumer tech giant showed off what"
+    },
+    {
+      "document": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+      "text": "ChatGPT-maker Open AI said Friday it has pushed out its co-founder and CEO Sam Altman after a review found he was “not consistently candid in his communications” with the board of directors.\n\n“The board no longer has confidence in his",
+      "start": 156,
+      "end": 389,
+      "document_text": "ChatGPT-maker Open AI said Friday it has pushed out its co-founder and CEO Sam Altman after a review found he was “not consistently candid in his communications” with the board of directors.\n“The board no longer has confidence in his"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 6
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"2ef8e60b-2\">",
+      "<cite id=\"aea86415-3\">"
+    ],
+    "cited_ids": [
+      "2ef8e60b-2",
+      "aea86415-3"
+    ],
+    "lenient_cited_ids": [
+      "2ef8e60b-2",
+      "aea86415-3"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+        "text": "AI, founded this year, lets businesses input their back-office tasks in plain English and converts the instructions to pseudo-code in real time.\n\nGoogle unveils new hardware: This week was Google’s annual hardware event, where the search and consumer tech giant showed off what",
+        "start": 1078,
+        "end": 1354,
+        "document_text": "AI, founded this year, lets businesses input their back-office tasks in plain English and converts the instructions to pseudo-code in real time.\nGoogle unveils new hardware: This week was Google’s annual hardware event, where the search and consumer tech giant showed off what"
+      },
+      {
+        "document": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+        "text": "ChatGPT-maker Open AI said Friday it has pushed out its co-founder and CEO Sam Altman after a review found he was “not consistently candid in his communications” with the board of directors.\n\n“The board no longer has confidence in his",
+        "start": 156,
+        "end": 389,
+        "document_text": "ChatGPT-maker Open AI said Friday it has pushed out its co-founder and CEO Sam Altman after a review found he was “not consistently candid in his communications” with the board of directors.\n“The board no longer has confidence in his"
+      }
+    ],
+    "cited": [
+      {
+        "id": "2ef8e60b-2",
+        "tool": "google_search",
+        "docid": "98",
+        "title": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+        "url": "https://corpus.local/chunks/98"
+      },
+      {
+        "id": "aea86415-3",
+        "tool": "google_search",
+        "docid": "3673",
+        "title": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+        "url": "https://corpus.local/chunks/3673"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "2ef8e60b-2",
+      "aea86415-3"
+    ],
+    "model_calls": 7,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes, the portrayal changed from a positive/neutral figure backing new startups to a leader whose professional conduct was questioned due to a lack of candor with his board.\",\"lines\":[]}"
+}

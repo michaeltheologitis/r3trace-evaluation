@@ -1,0 +1,50 @@
+{
+  "task_id": "1697",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 14.89177242689766,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 36284,
+        "completion": 125,
+        "total": 36409
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "📰 Media Analyst Agent",
+    "sub_queries": [
+      "discrepancy Caesars Sportsbook bonus bet amount Sporting News vs CBSSports.com"
+    ],
+    "searches": [
+      {
+        "query": "Between the Sporting News report on Caesars Sportsbook's promotional offer in Vermont and the CBSSports.com report on Caesars Sportsbook's new customer offer, was there a discrepancy in the bonus bet amount being offered to new customers if their first bet loses?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.022
+      }
+    ],
+    "context_characters": 52815,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

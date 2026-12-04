@@ -1,0 +1,54 @@
+{
+  "task_id": "2548",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 218.4370839369949,
+  "text": "Based on the provided text, Caesars Sportsbook is the company anticipated to provide a $1,000 Bonus Bet to new sign-ups in Vermont according to Sporting News, and it also extends the same offer to new customers as reported by other sources in the context.\n\n**Reference:**\n*   **Sporting News/Vermont expectations:** \"We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to receive up to a $1,000 Bonus Bet if their first bet loses.\" (Lines 12348, 12349)\n*   **General offer details:** \"Place a first bet within 30 days and if it loses, receive back the equivalent amount in the form of a Bonus Bet worth up to $1,000.\" (Line 12355)\n*   **Other customer offers:** \"Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars!\" (Line 40306) and \"If your first bet loses, Caesars will credit your account with bonus bets in the amount of your wager up to $1,000.\" (Line 40308)",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 53864,
+        "completion": 407,
+        "total": 54271
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🎰 Sports Betting Analyst Agent",
+    "sub_queries": [
+      "company $1,000 Bonus Bet new sign-ups Vermont Sporting News",
+      "company $1,000 Bonus Bet new customers CBSSports.com",
+      "which sportsbook offers $1,000 bonus bet in Vermont according to Sporting News and CBSSports"
+    ],
+    "searches": [
+      {
+        "query": "Which company is anticipated to provide a $1,000 Bonus Bet to new sign-ups in Vermont according to Sporting News, and also extends the same offer to new customers as reported by CBSSports.com?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.005
+      }
+    ],
+    "context_characters": 107726,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided text, Caesars Sportsbook is the company anticipated to provide a $1,000 Bonus Bet to new sign-ups in Vermont according to Sporting News, and it also extends the same offer to new customers as reported by other sources in the context.\\n\\n**Reference:**\\n*   **Sporting News/Vermont expectations:** \\\"We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to receive up to a $1,000 Bonus Bet if their first bet loses.\\\" (Lines 12348, 12349)\\n*   **General offer details:** \\\"Place a first bet within 30 days and if it loses, receive back the equivalent amount in the form of a Bonus Bet worth up to $1,000.\\\" (Line 12355)\\n*   **Other customer offers:** \\\"Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars!\\\" (Line 40306) and \\\"If your first bet loses, Caesars will credit your account with bonus bets in the amount of your wager up to $1,000.\\\" (Line 40308)\",\"lines\":[12348,12349,12355,40306,40308]}"
+}

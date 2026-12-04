@@ -1,0 +1,192 @@
+{
+  "task_id": "702",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 6509.301081150068,
+  "text": "The Minnesota Vikings are the team that has seen similar offensive results with new quarterback Josh Dobbs as they did with previous quarterback Kirk Cousins, an outcome attributed to increased help from their defense and running game. While the Minnesota Vikings are featured in Sporting News articles, no single team across the provided documents is described as having both decreased its passing play percentage and maintained similar results with a new quarterback; for instance, the Carolina Panthers are noted in a CBSSports.com article for having a passing play percentage that dipped below 60%, but they are not the team described as maintaining results across a quarterback transition.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 8046911,
+        "completion": 29979,
+        "total": 8076890
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "start": 19938,
+      "end": 20001,
+      "text": "In the two games since, the Panthers pass rate dipped below 60%",
+      "document_text": "In the two games since, the Panthers pass rate dipped below 60%"
+    },
+    {
+      "document": "NFL power rankings: Lions, 49ers level up; Texans jump Bengals, Bills; Jets, Patriots sink to bottom for Week 11",
+      "start": 4110,
+      "end": 4338,
+      "text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores.",
+      "document_text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Minnesota Vikings are the team that has seen similar offensive results with new quarterback Josh Dobbs as they did with previous quarterback Kirk Cousins, an outcome attributed to increased help from their defense and running game.",
+      "start": 0,
+      "end": 235,
+      "documents": [
+        "NFL power rankings: Lions, 49ers level up; Texans jump Bengals, Bills; Jets, Patriots sink to bottom for Week 11"
+      ],
+      "quotes": [
+        {
+          "document": "NFL power rankings: Lions, 49ers level up; Texans jump Bengals, Bills; Jets, Patriots sink to bottom for Week 11",
+          "start": 4110,
+          "end": 4338,
+          "text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores.",
+          "document_text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores."
+        }
+      ]
+    },
+    {
+      "text": "While the Minnesota Vikings are featured in Sporting News articles, no single team across the provided documents is described as having both decreased its passing play percentage and maintained similar results with a new quarterback",
+      "start": 236,
+      "end": 468,
+      "documents": [],
+      "quotes": []
+    },
+    {
+      "text": "for instance, the Carolina Panthers are noted in a CBSSports.com article for having a passing play percentage that dipped below 60%",
+      "start": 470,
+      "end": 601,
+      "documents": [
+        "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+          "start": 19938,
+          "end": 20001,
+          "text": "In the two games since, the Panthers pass rate dipped below 60%",
+          "document_text": "In the two games since, the Panthers pass rate dipped below 60%"
+        }
+      ]
+    },
+    {
+      "text": "but they are not the team described as maintaining results across a quarterback transition.",
+      "start": 603,
+      "end": 694,
+      "documents": [],
+      "quotes": []
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+      "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "NFL power rankings: Lions, 49ers level up; Texans jump Bengals, Bills; Jets, Patriots sink to bottom for Week 11",
+      "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel"
+    ],
+    "quotes": [
+      {
+        "document": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "start": 183,
+        "end": 379,
+        "text": "The folk hero quarterback threw four interceptions in the Vikings' 12-10 \"Monday Night Football\" loss to the Bears, leading a sluggish offense that didn't find its footing until the fourth quarter",
+        "document_text": "The folk hero quarterback threw four interceptions in the Vikings' 12-10 \"Monday Night Football\" loss to the Bears, leading a sluggish offense that didn't find its footing until the fourth quarter"
+      },
+      {
+        "document": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "start": 8159,
+        "end": 8228,
+        "text": "The running game is working, the passing game is not for the Vikings.",
+        "document_text": "The running game is working, the passing game is not for the Vikings."
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 19938,
+        "end": 20001,
+        "text": "In the two games since, the Panthers pass rate dipped below 60%",
+        "document_text": "In the two games since, the Panthers pass rate dipped below 60%"
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 24037,
+        "end": 24111,
+        "text": "it also appears he'll catch passes from new Browns quarterback Joe Flacco.",
+        "document_text": "it also appears he'll catch passes from new Browns quarterback Joe Flacco."
+      },
+      {
+        "document": "NFL power rankings: Lions, 49ers level up; Texans jump Bengals, Bills; Jets, Patriots sink to bottom for Week 11",
+        "start": 4110,
+        "end": 4338,
+        "text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores.",
+        "document_text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores."
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 319,
+        "end": 447,
+        "text": "It looked like it was going to be Joshua Dobbs and the Vikings for the majority of the contest, but the Broncos wouldn't let up.",
+        "document_text": "It looked like it was going to be Joshua Dobbs and the Vikings for the majority of the contest, but the Broncos wouldn't let up."
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 8313,
+        "end": 8426,
+        "text": "Joshua Dobbs and center Garrett Bradbury have had a few bad exchanges when the newly acquired QB is under center.",
+        "document_text": "Joshua Dobbs and center Garrett Bradbury have had a few bad exchanges when the newly acquired QB is under center."
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 10095,
+        "end": 10281,
+        "text": "The Vikings' run game is marching the offense down the field. Spell RB Ty Chandler has collected 29 total yards on this drive while starting RB Alexander Mattison has picked up 27 yards.",
+        "document_text": "The Vikings' run game is marching the offense down the field.\nSpell RB Ty Chandler has collected 29 total yards on this drive while starting RB Alexander Mattison has picked up 27 yards."
+      },
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "start": 1703,
+        "end": 1862,
+        "text": "Jefferson's fantasy outlook is always through the roof, but it will be interesting to see if that changes with Josh Dobbs under center instead of Kirk Cousins.",
+        "document_text": "Jefferson's fantasy outlook is always through the roof, but it will be interesting to see if that changes with Josh Dobbs under center instead of Kirk Cousins."
+      },
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "start": 4275,
+        "end": 4384,
+        "text": "he continued to play through the ailment in Week 9 as a big part of the offense with Josh Dobbs under center.",
+        "document_text": "he continued to play through the ailment in Week 9 as a big part of the offense with Josh Dobbs under center."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "NFL power rankings: Lions, 49ers level up; Texans jump Bengals, Bills; Jets, Patriots sink to bottom for Week 11"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 19938,
+        "end": 20001,
+        "text": "In the two games since, the Panthers pass rate dipped below 60%",
+        "document_text": "In the two games since, the Panthers pass rate dipped below 60%"
+      },
+      {
+        "document": "NFL power rankings: Lions, 49ers level up; Texans jump Bengals, Bills; Jets, Patriots sink to bottom for Week 11",
+        "start": 4110,
+        "end": 4338,
+        "text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores.",
+        "document_text": "The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores."
+      }
+    ]
+  },
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The Minnesota Vikings are the team that has seen similar offensive results with new quarterback Josh Dobbs as they did with previous quarterback Kirk Cousins, an outcome attributed to increased help from their defense and running game. While the Minnesota Vikings are featured in Sporting News articles, no single team across the provided documents is described as having both decreased its passing play percentage and maintained similar results with a new quarterback; for instance, the Carolina Panthers are noted in a CBSSports.com article for having a passing play percentage that dipped below 60%, but they are not the team described as maintaining results across a quarterback transition.\",\"lines\":[]}"
+}

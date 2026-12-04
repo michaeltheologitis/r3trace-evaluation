@@ -1,0 +1,50 @@
+{
+  "task_id": "293",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 30.562049322994426,
+  "text": "The individual is Sam Bankman-Fried (also referred to as SBF).\n\nAccording to the provided context:\n*   Caroline Ellison claimed she took $14 billion from customers to repay debts to lenders under the instruction of SBF (40185, 44224).\n*   Bankman-Fried is the subject of a criminal trial on seven counts of fraud and conspiracy (3625, 55388, 55888, 44201).\n*   The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power, and influence (55051, 40192).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 26376,
+        "completion": 301,
+        "total": 26677
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Legal & Investigative Agent",
+    "sub_queries": [
+      "prosecution allegations Sam Bankman-Fried wealth power and influence"
+    ],
+    "searches": [
+      {
+        "query": "Who is the individual that Caroline Ellison took $14 billion from customers for, who is also the subject of a criminal trial on seven counts of fraud and conspiracy according to TechCrunch, and is alleged by the prosecution to have committed these acts for wealth, power, and influence?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.014
+      }
+    ],
+    "context_characters": 46951,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried (also referred to as SBF).\\n\\nAccording to the provided context:\\n*   Caroline Ellison claimed she took $14 billion from customers to repay debts to lenders under the instruction of SBF (40185, 44224).\\n*   Bankman-Fried is the subject of a criminal trial on seven counts of fraud and conspiracy (3625, 55388, 55888, 44201).\\n*   The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power, and influence (55051, 40192).\",\"lines\":[3625,40185,40192,44201,44224,55051,55388,55888]}"
+}

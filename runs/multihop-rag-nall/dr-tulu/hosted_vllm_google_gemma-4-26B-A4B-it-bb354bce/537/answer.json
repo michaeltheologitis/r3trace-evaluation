@@ -1,0 +1,75 @@
+{
+  "task_id": "537",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 81.85454881493933,
+  "text": "A Nearly Normal Family",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 94488,
+        "completion": 3884,
+        "total": 98372
+      },
+      "usd": null,
+      "calls": 11
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Every movie and show coming to Netflix in November",
+      "text": ". 24\n\nA Nearly Normal Family (Netflix Series)\n\nFrom Netflix: The world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other.\n\nDOI BOY (Netflix Film)\n\nFrom Netflix: A refugee builds a new identity as a sex worker in Thailand and gets caught",
+      "start": 16773,
+      "end": 17091,
+      "document_text": ".\n24\nA Nearly Normal Family (Netflix Series)\nFrom Netflix: The world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other.\nDOI BOY (Netflix Film)\nFrom Netflix: A refugee builds a new identity as a sex worker in Thailand and gets caught"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"36ec7723-1\">"
+    ],
+    "cited_ids": [
+      "36ec7723-1"
+    ],
+    "lenient_cited_ids": [
+      "36ec7723-1"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Every movie and show coming to Netflix in November",
+        "text": ". 24\n\nA Nearly Normal Family (Netflix Series)\n\nFrom Netflix: The world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other.\n\nDOI BOY (Netflix Film)\n\nFrom Netflix: A refugee builds a new identity as a sex worker in Thailand and gets caught",
+        "start": 16773,
+        "end": 17091,
+        "document_text": ".\n24\nA Nearly Normal Family (Netflix Series)\nFrom Netflix: The world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other.\nDOI BOY (Netflix Film)\nFrom Netflix: A refugee builds a new identity as a sex worker in Thailand and gets caught"
+      }
+    ],
+    "cited": [
+      {
+        "id": "36ec7723-1",
+        "tool": "google_search",
+        "docid": "4195",
+        "title": "Every movie and show coming to Netflix in November",
+        "url": "https://corpus.local/chunks/4195"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "36ec7723-1"
+    ],
+    "model_calls": 11,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"A Nearly Normal Family\",\"lines\":[]}"
+}

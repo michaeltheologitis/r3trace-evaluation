@@ -1,0 +1,32 @@
+{
+  "task_id": "2373",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 381.69226728903595,
+  "text": "Sam Bankman-Fried is the individual at the center of the legal case.\n\nThe jury must assess the prosecution's narrative that he was responsible for a \"multi-billion-dollar deficiency caused by his own misappropriation of customer funds\" (3559) and the defense's narrative that he was \"overwhelmed\" by the \"explosive growth\" of his business (3569) and that he \"didn't know\" what was happening with the funds (3611, 3642). The allegations include him \"using [customer funds] as a backstop liquidity provider\" for his other company (3593) and \"backdating interest payments\" to make it appear that the exchange had more revenue than it actually did (3618).\n\nSources:\n3559, 3569, 3611, 3642",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 235761,
+        "completion": 193,
+        "total": 235954
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": {
+    "truncated": true,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 235761,
+    "document_tokens_before": 1782669,
+    "document_tokens_after": 227892
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried is the individual at the center of the legal case.\\n\\nThe jury must assess the prosecution's narrative that he was responsible for a \\\"multi-billion-dollar deficiency caused by his own misappropriation of customer funds\\\" (3559) and the defense's narrative that he was \\\"overwhelmed\\\" by the \\\"explosive growth\\\" of his business (3569) and that he \\\"didn't know\\\" what was happening with the funds (3611, 3642). The allegations include him \\\"using [customer funds] as a backstop liquidity provider\\\" for his other company (3593) and \\\"backdating interest payments\\\" to make it appear that the exchange had more revenue than it actually did (3618).\\n\\nSources:\\n3559, 3569, 3611, 3642\",\"lines\":[3559,3569,3593,3611,3618,3642]}"
+}

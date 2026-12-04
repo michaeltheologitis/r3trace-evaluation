@@ -1,0 +1,31 @@
+{
+  "task_id": "2156",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 265.18102882197127,
+  "text": "The individual is Sam Bankman-Fried, the former CEO of the crypto exchange FTX.\n\nThe context details that:\n*   He is the former CEO of the crypto exchange FTX and the founder of the bankrupt exchange (1, 22, 54).\n*   He is under judicial scrutiny (on trial) to determine whether he is guilty of seven counts of fraud and conspiracy (22, 50, 54).\n*   Lawyers for the government and Bankman-Fried swapped \"two very different stories\" regarding his rise and fall (4).\n*   The prosecution alleges he built a thriving exchange on lies, stole customer funds to finance a \"jet-setting lifestyle,\" donate to political candidates, and finance risky bets (13, 17).\n*   The prosecution, specifically prosecutor Thane Rehn, characterized him as a \"man\" who \"stole billions of dollars from thousands of victims\" rather than a \"crypto 'boy' genius\" as some media (including Fortune) had written (19, 57).\n*   Evidence suggests he was aware of financial discrepancies, such as his awareness of the contents of a fake balance sheet sent to a lender (196, 197).\n\nReference lines: 1, 2, 4, 13, 17, 19, 22, 50, 54, 57, 196, 197.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 8418,
+        "completion": 311,
+        "total": 8729
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 8418,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried, the former CEO of the crypto exchange FTX.\\n\\nThe context details that:\\n*   He is the former CEO of the crypto exchange FTX and the founder of the bankrupt exchange (1, 22, 54).\\n*   He is under judicial scrutiny (on trial) to determine whether he is guilty of seven counts of fraud and conspiracy (22, 50, 54).\\n*   Lawyers for the government and Bankman-Fried swapped \\\"two very different stories\\\" regarding his rise and fall (4).\\n*   The prosecution alleges he built a thriving exchange on lies, stole customer funds to finance a \\\"jet-setting lifestyle,\\\" donate to political candidates, and finance risky bets (13, 17).\\n*   The prosecution, specifically prosecutor Thane Rehn, characterized him as a \\\"man\\\" who \\\"stole billions of dollars from thousands of victims\\\" rather than a \\\"crypto 'boy' genius\\\" as some media (including Fortune) had written (19, 57).\\n*   Evidence suggests he was aware of financial discrepancies, such as his awareness of the contents of a fake balance sheet sent to a lender (196, 197).\\n\\nReference lines: 1, 2, 4, 13, 17, 19, 22, 50, 54, 57, 196, 197.\",\"lines\":[8394,8395,20790,20791,20793,20800,20804,20806,32872,32876,37435],\"rag_lines\":[1,2,4,13,17,19,22,50,54,57,196,197]}"
+}

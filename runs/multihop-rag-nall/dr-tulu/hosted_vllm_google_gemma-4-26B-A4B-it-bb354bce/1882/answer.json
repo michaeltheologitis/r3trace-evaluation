@@ -1,0 +1,65 @@
+{
+  "task_id": "1882",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 357.06981322402135,
+  "text": "Based on the available search results, an article titled \"**Thanksgiving 2023: What stores will be open on the holiday?**\" was published by **The Independent** (in the Life and Style section) around the time of the holiday. Another article from the same source, \"**Why do Americans celebrate Thanksgiving?**\", states that for that year, \"**Thanksgiving falls on 23 November**\" <cite id=\"fd8c425c-8\">7",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 285596,
+        "completion": 19129,
+        "total": 304725
+      },
+      "usd": null,
+      "calls": 18
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "answer_agent",
+    "stopped_reason": "max_tokens",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 6,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"fd8c425c-8\">"
+    ],
+    "cited_ids": [],
+    "lenient_cited_ids": [
+      "fd8c425c-8"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Why do Americans celebrate Thanksgiving?",
+        "text": "the Civil War, that President Abraham Lincoln declared a national Thanksgiving Day would be held each November to be celebrated by all of the country.\n\nWhen is Thanksgiving?\n\nThanksgiving takes place each year on the fourth Thursday of November.\n\nThis year, Thanksgiving falls on 23 November.\n\nWhy do Americans celebrate it and what do they do?\n\nAlthough",
+        "start": 3654,
+        "end": 4003,
+        "document_text": "the Civil War, that President Abraham Lincoln declared a national Thanksgiving Day would be held each November to be celebrated by all of the country.\nWhen is Thanksgiving?\nThanksgiving takes place each year on the fourth Thursday of November.\nThis year, Thanksgiving falls on 23 November.\nWhy do Americans celebrate it and what do they do?\nAlthough"
+      }
+    ],
+    "cited": [
+      {
+        "id": "fd8c425c-8",
+        "tool": "google_search",
+        "docid": "3172",
+        "title": "Why do Americans celebrate Thanksgiving?",
+        "url": "https://corpus.local/chunks/3172"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "fd8c425c-8"
+    ],
+    "model_calls": 18,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Based on the available search results, an article titled \\\"**Thanksgiving 2023: What stores will be open on the holiday?**\\\" was published by **The Independent** (in the Life and Style section) around the time of the holiday. Another article from the same source, \\\"**Why do Americans celebrate Thanksgiving?**\\\", states that for that year, \\\"**Thanksgiving falls on 23 November**\\\" <cite id=\\\"fd8c425c-8\\\">7\",\"lines\":[7]}"
+}

@@ -1,0 +1,50 @@
+{
+  "task_id": "376",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 52.58496661798563,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 25633,
+        "completion": 180,
+        "total": 25813
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "📰 Media Analyst Agent",
+    "sub_queries": [
+      "Does Sporting News suggest Terry McLaurin Puka Nacua Tutu Atwell Drake London Tyler Lockett and Jaxon Smith-Njigba will underperform"
+    ],
+    "searches": [
+      {
+        "query": "Does the Sporting News article suggest that Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba may underperform in their upcoming games, in contrast to the CBSSports.com article which discusses Najee Harris's past performance in a specific game rather than predictions for future games?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.012
+      }
+    ],
+    "context_characters": 5471,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

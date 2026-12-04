@@ -1,0 +1,31 @@
+{
+  "task_id": "2235",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 110.22738001903053,
+  "text": "Sam Bankman-Fried is the individual facing criminal trial for fraud and conspiracy charges, whose success with the crypto exchange FTX is alleged to be built on falsehoods [28, 340, 126, 194]. The prosecution alleges he intentionally committed fraud, including lying about consumer protection and misappropriating customer funds [70, 195, 651]. Regarding the financial discrepancy, he was informed of a large liability, for example, the \"$8 billion hole\" was reported by an employee [894], and in testimony, he admitted to looking at a computer database showing the \"fiat@ftx\" account tracking how much Alameda owed FTX [969, 1020], and in another instance, he testified that he did not know what that account was and did not bother to find out [1021].\n\nReferences: [28, 340, 126, 194, 651, 70, 195, 969, 1020, 1021]",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 66107,
+        "completion": 713,
+        "total": 66820
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 66107,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried is the individual facing criminal trial for fraud and conspiracy charges, whose success with the crypto exchange FTX is alleged to be built on falsehoods [28, 340, 126, 194]. The prosecution alleges he intentionally committed fraud, including lying about consumer protection and misappropriating customer funds [70, 195, 651]. Regarding the financial discrepancy, he was informed of a large liability, for example, the \\\"$8 billion hole\\\" was reported by an employee [894], and in testimony, he admitted to looking at a computer database showing the \\\"fiat@ftx\\\" account tracking how much Alameda owed FTX [969, 1020], and in another instance, he testified that he did not know what that account was and did not bother to find out [1021].\\n\\nReferences: [28, 340, 126, 194, 651, 70, 195, 969, 1020, 1021]\",\"lines\":[10555,10556,10569,16332,19927,19928,24276,29824,29825,42292,43012],\"rag_lines\":[28,70,126,194,195,340,651,894,969,1020,1021]}"
+}

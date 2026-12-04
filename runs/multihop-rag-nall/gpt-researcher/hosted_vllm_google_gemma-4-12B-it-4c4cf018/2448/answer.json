@@ -1,0 +1,50 @@
+{
+  "task_id": "2448",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 49.91712933999952,
+  "text": "Yes, the articles from CBSSports.com (referenced as Sporting News in the source titles) and the other provided documents agree that the Caesars Sportsbook welcome bonus is up to $1,000.\n\n**Reference Lines:**\n*   **Source 1 (Sporting News):** 51440, 51442\n*   **Source 2 (Vermont Sportsbook/Sporting News):** 46921, 46927\n*   **Source 3 (Kentucky Sports Betting):** 23752\n*   **Source 4 (Sporting News/College Basketball):** 29012, 29014, 29016, 29017",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 35386,
+        "completion": 293,
+        "total": 35679
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Fact-Checking Agent",
+    "sub_queries": [
+      "Caesars Sportsbook welcome bonus up to 1000 Sporting News CBSSports"
+    ],
+    "searches": [
+      {
+        "query": "Do the articles from CBSSports.com and both articles from Sporting News agree on the amount of the welcome bonus offered by Caesars Sportsbook to new sign-ups, with all mentioning up to $1000?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.005
+      }
+    ],
+    "context_characters": 50842,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Yes, the articles from CBSSports.com (referenced as Sporting News in the source titles) and the other provided documents agree that the Caesars Sportsbook welcome bonus is up to $1,000.\\n\\n**Reference Lines:**\\n*   **Source 1 (Sporting News):** 51440, 51442\\n*   **Source 2 (Vermont Sportsbook/Sporting News):** 46921, 46927\\n*   **Source 3 (Kentucky Sports Betting):** 23752\\n*   **Source 4 (Sporting News/College Basketball):** 29012, 29014, 29016, 29017\",\"lines\":[23752,29012,29014,29016,29017,46921,46927,51440,51442]}"
+}

@@ -1,0 +1,54 @@
+{
+  "task_id": "390",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 218.2487878620159,
+  "text": "Based on the provided text, the company is **Epic Games**.\n\n*   **Reducing workforce by 16%:** Epic Games fired roughly 830 people this year, which was \"16 percent of its staff\" (Line 28811).\n*   **Legal defeat reported by TechCrunch:** The text refers to a ruling in a trial between Epic and Apple where \"Apple (mostly) won\" (Line 26134). (Note: While this specific line is from a document titled \"Epic v. Google, explained | The Verge\", the prompt associates the defeat with TechCrunch; however, the provided context identifies the defeat itself).\n*   **Underdog in a legal confrontation covered by The Verge:** In the Epic v. Google trial, Epic \"was able to paint a black-and-white picture of good and evil with itself as the clear underdog\" (Line 53622).\n*   **Period of intense labor as described by Polygon:** NA. (The provided context contains several documents from Polygon, but none describe a period of \"intense labor\" for Epic Games).\n\n**Reference Lines:**\n28811, 26134, 53622",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 57622,
+        "completion": 371,
+        "total": 57993
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Corporate Legal & Business Investigator Agent",
+    "sub_queries": [
+      "company reducing workforce by 16% TechCrunch",
+      "company intense labor described by Polygon",
+      "company underdog legal confrontation The Verge"
+    ],
+    "searches": [
+      {
+        "query": "Which company, having faced a legal defeat as reported by TechCrunch, also underwent a period of intense labor as described by Polygon, and is now reducing its workforce by 16% according to another report by TechCrunch, while simultaneously casting itself as the underdog in a separate legal confrontation covered by The Verge?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.006
+      }
+    ],
+    "context_characters": 101621,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided text, the company is **Epic Games**.\\n\\n*   **Reducing workforce by 16%:** Epic Games fired roughly 830 people this year, which was \\\"16 percent of its staff\\\" (Line 28811).\\n*   **Legal defeat reported by TechCrunch:** The text refers to a ruling in a trial between Epic and Apple where \\\"Apple (mostly) won\\\" (Line 26134). (Note: While this specific line is from a document titled \\\"Epic v. Google, explained | The Verge\\\", the prompt associates the defeat with TechCrunch; however, the provided context identifies the defeat itself).\\n*   **Underdog in a legal confrontation covered by The Verge:** In the Epic v. Google trial, Epic \\\"was able to paint a black-and-white picture of good and evil with itself as the clear underdog\\\" (Line 53622).\\n*   **Period of intense labor as described by Polygon:** NA. (The provided context contains several documents from Polygon, but none describe a period of \\\"intense labor\\\" for Epic Games).\\n\\n**Reference Lines:**\\n28811, 26134, 53622\",\"lines\":[26134,28811,53622]}"
+}

@@ -1,0 +1,106 @@
+{
+  "task_id": "275",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 221.21304356097244,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 21761,
+        "completion": 2209,
+        "total": 23970
+      },
+      "usd": null,
+      "calls": 5
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 4
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"c28fe9ec-0\">",
+      "<cite id=\"d14ebd27-1, d14ebd27-2\">"
+    ],
+    "cited_ids": [],
+    "lenient_cited_ids": [
+      "c28fe9ec-0",
+      "d14ebd27-1",
+      "d14ebd27-2"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Govee’s colorful LED light strips are on sale just in time for Halloween",
+        "text": "Halloween isn’t the only holiday on the horizon now that October is drawing to a close. Once the clock strikes midnight on October 31st, Mariah Carey will defrost, peppermint mochas will inevitably return, and the 2023 holiday season will have officially begun",
+        "start": 104,
+        "end": 364,
+        "document_text": "Halloween isn’t the only holiday on the horizon now that October is drawing to a close.\nOnce the clock strikes midnight on October 31st, Mariah Carey will defrost, peppermint mochas will inevitably return, and the 2023 holiday season will have officially begun"
+      },
+      {
+        "document": "Here are the shipping deadlines to get your holiday gifts on time",
+        "text": "23rd with no minimum purchase amount or Two-Day Delivery through December 22nd.\n\nIf you’re a Prime member in select US cities, you can take advantage of two-hour grocery delivery through December 24th.\n\nShipping times and prices may vary depending on the product type, size, and whether",
+        "start": 3173,
+        "end": 3457,
+        "document_text": "23rd with no minimum purchase amount or Two-Day Delivery through December 22nd.\nIf you’re a Prime member in select US cities, you can take advantage of two-hour grocery delivery through December 24th.\nShipping times and prices may vary depending on the product type, size, and whether"
+      },
+      {
+        "document": "Here are the shipping deadlines to get your holiday gifts on time",
+        "text": "The same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock as you race your gifts to your local post office, FedEx store, or UPS location. We’ve all been there, but we’d like to be of some help as you",
+        "start": 97,
+        "end": 376,
+        "document_text": "The same thing happens year after year.\nThings get busy with work, school, and life in general until you’re suddenly up against the clock as you race your gifts to your local post office, FedEx store, or UPS location.\nWe’ve all been there, but we’d like to be of some help as you"
+      }
+    ],
+    "cited": [
+      {
+        "id": "c28fe9ec-0",
+        "tool": "google_search",
+        "docid": "796",
+        "title": "Govee’s colorful LED light strips are on sale just in time for Halloween",
+        "url": "https://corpus.local/chunks/796"
+      },
+      {
+        "id": "d14ebd27-1",
+        "tool": "google_search",
+        "docid": "4913",
+        "title": "Here are the shipping deadlines to get your holiday gifts on time",
+        "url": "https://corpus.local/chunks/4913"
+      },
+      {
+        "id": "d14ebd27-2",
+        "tool": "google_search",
+        "docid": "4910",
+        "title": "Here are the shipping deadlines to get your holiday gifts on time",
+        "url": "https://corpus.local/chunks/4910"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "c28fe9ec-0",
+      "d14ebd27-0",
+      "d14ebd27-1",
+      "d14ebd27-2",
+      "d14ebd27-3",
+      "d14ebd27-4",
+      "d14ebd27-6",
+      "d14ebd27-7",
+      "e1bac315-1"
+    ],
+    "model_calls": 5,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

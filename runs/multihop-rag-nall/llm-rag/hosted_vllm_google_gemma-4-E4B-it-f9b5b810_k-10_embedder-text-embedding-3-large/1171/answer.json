@@ -1,0 +1,31 @@
+{
+  "task_id": "1171",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 108.58914103906136,
+  "text": "Sam Bankman-Fried, the former CEO of FTX, is the individual described [1, 60]. He previously positioned himself as an \"important, boyish face for crypto\" [105], having lived a luxury lifestyle and associating with figures like Tom Brady [9, 31, 93]. He is now on trial for seven counts of fraud and conspiracy [24, 28, 60], and the trial is expected to be an \"excruciating moment for the industry\" [22].\n\nReferences: [1, 24, 60, 9, 31, 93, 105, 22]",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 3425,
+        "completion": 652,
+        "total": 4077
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 3425,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried, the former CEO of FTX, is the individual described [1, 60]. He previously positioned himself as an \\\"important, boyish face for crypto\\\" [105], having lived a luxury lifestyle and associating with figures like Tom Brady [9, 31, 93]. He is now on trial for seven counts of fraud and conspiracy [24, 28, 60], and the trial is expected to be an \\\"excruciating moment for the industry\\\" [22].\\n\\nReferences: [1, 24, 60, 9, 31, 93, 105, 22]\",\"lines\":[19541,19543,19547,19566,24148,24156,31585,34573],\"rag_lines\":[1,9,22,24,28,31,60,93,105]}"
+}

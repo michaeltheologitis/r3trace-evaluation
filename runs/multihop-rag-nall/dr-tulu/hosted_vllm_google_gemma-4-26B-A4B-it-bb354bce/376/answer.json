@@ -1,0 +1,124 @@
+{
+  "task_id": "376",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 74.80539860401768,
+  "text": "No",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 43850,
+        "completion": 4094,
+        "total": 47944
+      },
+      "usd": null,
+      "calls": 7
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "DraftKings Picks Week 14: Best NFL DFS lineup advice for daily fantasy football tournaments",
+      "text": ", we had to sacrifice salary elsewhere, and London is a high-upside option even in an offense that doesn't throw the ball with efficiency.\n\nWR Jaxon Smith-Njigba, Seahawks @ 49ers ($4,100). Is a takeover underway in the",
+      "start": 4097,
+      "end": 4315,
+      "document_text": ", we had to sacrifice salary elsewhere, and London is a high-upside option even in an offense that doesn't throw the ball with efficiency.\nWR Jaxon Smith-Njigba, Seahawks @ 49ers ($4,100).\nIs a takeover underway in the"
+    },
+    {
+      "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+      "text": ". Again, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\n\nStart: WR Tyler Lockett\n\nWhile Metcalf is WR34 in terms of",
+      "start": 2100,
+      "end": 2262,
+      "document_text": ".\nAgain, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\nStart: WR Tyler Lockett\nWhile Metcalf is WR34 in terms of"
+    },
+    {
+      "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted). But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+      "start": 13897,
+      "end": 14128,
+      "document_text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted).\nBut they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 6
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"e0621caf-6,e0621caf-9\">",
+      "<cite id=\"7bc60400-0\">"
+    ],
+    "cited_ids": [
+      "e0621caf-6",
+      "e0621caf-9",
+      "7bc60400-0"
+    ],
+    "lenient_cited_ids": [
+      "e0621caf-6",
+      "e0621caf-9",
+      "7bc60400-0"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "DraftKings Picks Week 14: Best NFL DFS lineup advice for daily fantasy football tournaments",
+        "text": ", we had to sacrifice salary elsewhere, and London is a high-upside option even in an offense that doesn't throw the ball with efficiency.\n\nWR Jaxon Smith-Njigba, Seahawks @ 49ers ($4,100). Is a takeover underway in the",
+        "start": 4097,
+        "end": 4315,
+        "document_text": ", we had to sacrifice salary elsewhere, and London is a high-upside option even in an offense that doesn't throw the ball with efficiency.\nWR Jaxon Smith-Njigba, Seahawks @ 49ers ($4,100).\nIs a takeover underway in the"
+      },
+      {
+        "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "text": ". Again, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\n\nStart: WR Tyler Lockett\n\nWhile Metcalf is WR34 in terms of",
+        "start": 2100,
+        "end": 2262,
+        "document_text": ".\nAgain, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\nStart: WR Tyler Lockett\nWhile Metcalf is WR34 in terms of"
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted). But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+        "start": 13897,
+        "end": 14128,
+        "document_text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted).\nBut they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+      }
+    ],
+    "cited": [
+      {
+        "id": "e0621caf-6",
+        "tool": "google_search",
+        "docid": "3669",
+        "title": "DraftKings Picks Week 14: Best NFL DFS lineup advice for daily fantasy football tournaments",
+        "url": "https://corpus.local/chunks/3669"
+      },
+      {
+        "id": "e0621caf-9",
+        "tool": "google_search",
+        "docid": "4210",
+        "title": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "url": "https://corpus.local/chunks/4210"
+      },
+      {
+        "id": "7bc60400-0",
+        "tool": "google_search",
+        "docid": "601",
+        "title": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "url": "https://corpus.local/chunks/601"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "7bc60400-0",
+      "e0621caf-6",
+      "e0621caf-9"
+    ],
+    "model_calls": 7,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"No\",\"lines\":[]}"
+}

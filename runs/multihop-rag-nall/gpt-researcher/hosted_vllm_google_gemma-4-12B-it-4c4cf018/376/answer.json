@@ -1,0 +1,52 @@
+{
+  "task_id": "376",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 55.270951466984116,
+  "text": "Yes, the Sporting News article suggests that these players may underperform in their upcoming games by labeling them as \"potential WR busts\" for Week 13. In contrast, the CBSSports.com article focuses on Najee Harris's past performance, noting he had \"one of his best games this year\" against Cincinnati.\n\n**References:**\n*   **Sporting News claims:** 50801, 50802, 50803, 50804\n*   **CBSSports.com Najee Harris performance:** 16611",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 39474,
+        "completion": 283,
+        "total": 39757
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Analyst Agent",
+    "sub_queries": [
+      "Sporting News article Week 13 fantasy WR busts Terry McLaurin Puka Nacua Tutu Atwell Drake London Tyler Lockett Jaxon Smith-Njigba",
+      "CBSSports.com article Najee Harris past performance specific game",
+      "comparison of Sporting News WR bust predictions and CBSSports Najee Harris performance analysis"
+    ],
+    "searches": [
+      {
+        "query": "Does the Sporting News article suggest that Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba may underperform in their upcoming games, in contrast to the CBSSports.com article which discusses Najee Harris's past performance in a specific game rather than predictions for future games?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.009
+      }
+    ],
+    "context_characters": 51029,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Yes, the Sporting News article suggests that these players may underperform in their upcoming games by labeling them as \\\"potential WR busts\\\" for Week 13. In contrast, the CBSSports.com article focuses on Najee Harris's past performance, noting he had \\\"one of his best games this year\\\" against Cincinnati.\\n\\n**References:**\\n*   **Sporting News claims:** 50801, 50802, 50803, 50804\\n*   **CBSSports.com Najee Harris performance:** 16611\",\"lines\":[16611,50801,50802,50803,50804]}"
+}

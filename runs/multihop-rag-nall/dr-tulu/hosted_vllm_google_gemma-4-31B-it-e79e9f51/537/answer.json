@@ -1,0 +1,78 @@
+{
+  "task_id": "537",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 369.918316307012,
+  "text": "the 'Polygon' article",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 107902,
+        "completion": 3809,
+        "total": 111711
+      },
+      "usd": null,
+      "calls": 12
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Every movie and show coming to Netflix in November",
+      "text": "seen them up close and personal. Until now.\n\nNuovo Olimpo (Netflix Film)\n\nFrom Netflix: In 1970s Rome, a casual encounter between Enea and Pietro at a movie theater turns into an unforgettable romance — until destiny pulls them apart.\n\nTill Murder Do Us Part: Soering vs. H",
+      "start": 3331,
+      "end": 3601,
+      "document_text": "seen them up close and personal.\nUntil now.\nNuovo Olimpo (Netflix Film)\nFrom Netflix: In 1970s Rome, a casual encounter between Enea and Pietro at a movie theater turns into an unforgettable romance — until destiny pulls them apart.\nTill Murder Do Us Part: Soering vs.\nH"
+    }
+  ],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 1,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"ddc0581b-7\">"
+    ],
+    "cited_ids": [
+      "ddc0581b-7"
+    ],
+    "lenient_cited_ids": [
+      "ddc0581b-7"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Every movie and show coming to Netflix in November",
+        "text": "seen them up close and personal. Until now.\n\nNuovo Olimpo (Netflix Film)\n\nFrom Netflix: In 1970s Rome, a casual encounter between Enea and Pietro at a movie theater turns into an unforgettable romance — until destiny pulls them apart.\n\nTill Murder Do Us Part: Soering vs. H",
+        "start": 3331,
+        "end": 3601,
+        "document_text": "seen them up close and personal.\nUntil now.\nNuovo Olimpo (Netflix Film)\nFrom Netflix: In 1970s Rome, a casual encounter between Enea and Pietro at a movie theater turns into an unforgettable romance — until destiny pulls them apart.\nTill Murder Do Us Part: Soering vs.\nH"
+      }
+    ],
+    "cited": [
+      {
+        "id": "ddc0581b-7",
+        "tool": "google_search",
+        "docid": "4182",
+        "title": "Every movie and show coming to Netflix in November",
+        "url": "https://corpus.local/chunks/4182"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "a7fb5992-3",
+      "ddc0581b-7"
+    ],
+    "model_calls": 12,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"the 'Polygon' article\",\"lines\":[]}"
+}

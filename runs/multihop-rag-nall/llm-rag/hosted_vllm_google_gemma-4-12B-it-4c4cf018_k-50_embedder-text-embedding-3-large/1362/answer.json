@@ -1,0 +1,31 @@
+{
+  "task_id": "1362",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 230.11600757401902,
+  "text": "Amazon is the company described. The context indicates that:\n*   Amazon was the subject of a sweeping antitrust lawsuit filed last week by the Federal Trade Commission (FTC) (7).\n*   Amazon offers a 10-foot USB-C to USB-C cable for $7.99 (170, 172).\n*   Amazon introduced invite-only deals during Prime Day (150).\n*   One user on Amazon's merchant forum described selling on the platform as a \"life-changing opportunity\" (53).\n\nReferences:\n7, 150, 170, 172, 53",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 16858,
+        "completion": 143,
+        "total": 17001
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 16858,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Amazon is the company described. The context indicates that:\\n*   Amazon was the subject of a sweeping antitrust lawsuit filed last week by the Federal Trade Commission (FTC) (7).\\n*   Amazon offers a 10-foot USB-C to USB-C cable for $7.99 (170, 172).\\n*   Amazon introduced invite-only deals during Prime Day (150).\\n*   One user on Amazon's merchant forum described selling on the platform as a \\\"life-changing opportunity\\\" (53).\\n\\nReferences:\\n7, 150, 170, 172, 53\",\"lines\":[3315,3334,15264,15266,26967],\"rag_lines\":[7,53,150,170,172]}"
+}

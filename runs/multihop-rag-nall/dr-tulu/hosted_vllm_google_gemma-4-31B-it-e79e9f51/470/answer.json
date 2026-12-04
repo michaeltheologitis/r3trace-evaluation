@@ -1,0 +1,126 @@
+{
+  "task_id": "470",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 323.85898833721876,
+  "text": "Yes for Business Today; Not verified for Fortune",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 110550,
+        "completion": 3779,
+        "total": 114329
+      },
+      "usd": null,
+      "calls": 12
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+      "text": "Hamas' surprise attack on Israel has shocked many who are now questioning the country's famed intelligence agency Mossad, which is known for its intelligence-gathering capability. For some, the belief",
+      "start": 180,
+      "end": 380,
+      "document_text": "Hamas' surprise attack on Israel has shocked many who are now questioning the country's famed intelligence agency Mossad, which is known for its intelligence-gathering capability.\nFor some, the belief"
+    },
+    {
+      "document": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+      "text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\n\nInternational aid groups provide food and other means of support to about 63% of people in",
+      "start": 160,
+      "end": 426,
+      "document_text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\nInternational aid groups provide food and other means of support to about 63% of people in"
+    },
+    {
+      "document": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+      "text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\n\nInternational aid groups provide food and other means of support to about 63% of people in",
+      "start": 160,
+      "end": 426,
+      "document_text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\nInternational aid groups provide food and other means of support to about 63% of people in"
+    }
+  ],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 1,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"910c3b79-1\">",
+      "<cite id=\"48b53a0a-0,e9b3977f-0\">"
+    ],
+    "cited_ids": [
+      "910c3b79-1",
+      "48b53a0a-0",
+      "e9b3977f-0"
+    ],
+    "lenient_cited_ids": [
+      "910c3b79-1",
+      "48b53a0a-0",
+      "e9b3977f-0"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "text": "Hamas' surprise attack on Israel has shocked many who are now questioning the country's famed intelligence agency Mossad, which is known for its intelligence-gathering capability. For some, the belief",
+        "start": 180,
+        "end": 380,
+        "document_text": "Hamas' surprise attack on Israel has shocked many who are now questioning the country's famed intelligence agency Mossad, which is known for its intelligence-gathering capability.\nFor some, the belief"
+      },
+      {
+        "document": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\n\nInternational aid groups provide food and other means of support to about 63% of people in",
+        "start": 160,
+        "end": 426,
+        "document_text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\nInternational aid groups provide food and other means of support to about 63% of people in"
+      },
+      {
+        "document": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\n\nInternational aid groups provide food and other means of support to about 63% of people in",
+        "start": 160,
+        "end": 426,
+        "document_text": "International aid groups are warning that they cannot deliver food and other basic services to people in the Gaza Strip and that a “dire” humanitarian crisis is set to worsen.\nInternational aid groups provide food and other means of support to about 63% of people in"
+      }
+    ],
+    "cited": [
+      {
+        "id": "910c3b79-1",
+        "tool": "google_search",
+        "docid": "1535",
+        "title": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "url": "https://corpus.local/chunks/1535"
+      },
+      {
+        "id": "48b53a0a-0",
+        "tool": "google_search",
+        "docid": "1541",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "url": "https://corpus.local/chunks/1541"
+      },
+      {
+        "id": "e9b3977f-0",
+        "tool": "google_search",
+        "docid": "1541",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "url": "https://corpus.local/chunks/1541"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "48b53a0a-0",
+      "910c3b79-1",
+      "e9b3977f-0"
+    ],
+    "model_calls": 12,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes for Business Today; Not verified for Fortune\",\"lines\":[]}"
+}

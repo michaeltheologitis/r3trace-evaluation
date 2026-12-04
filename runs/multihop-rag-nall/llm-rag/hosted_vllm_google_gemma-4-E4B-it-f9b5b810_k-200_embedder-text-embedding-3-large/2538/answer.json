@@ -1,0 +1,31 @@
+{
+  "task_id": "2538",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 176.8547440939583,
+  "text": "Sam Bankman-Fried is the individual described. He was presented as a trustworthy figure in the industry prior to the collapse of FTX (74, 79), but he is accused by the prosecution of stealing customer funds (3, 133, 149), using secret access to customer money (6), and failing to address a significant financial shortfall, such as the $8 billion hole (883, 399).\n\n**References:**\n*   (3, 12, 133, 149, 458) - Accusations regarding theft of customer funds and lying.\n*   (6) - Claim of \"secret access\" to customer money.\n*   (74, 79, 889) - Portrayal as a trustworthy or \"good ‘boy’\" figure before the fall.\n*   (1035, 883) - Testimony regarding the lack of knowledge about the $8 billion liability.\n*   (9) - Mention of media coverage, including Fortune.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 66364,
+        "completion": 722,
+        "total": 67086
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 66364,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried is the individual described. He was presented as a trustworthy figure in the industry prior to the collapse of FTX (74, 79), but he is accused by the prosecution of stealing customer funds (3, 133, 149), using secret access to customer money (6), and failing to address a significant financial shortfall, such as the $8 billion hole (883, 399).\\n\\n**References:**\\n*   (3, 12, 133, 149, 458) - Accusations regarding theft of customer funds and lying.\\n*   (6) - Claim of \\\"secret access\\\" to customer money.\\n*   (74, 79, 889) - Portrayal as a trustworthy or \\\"good ‘boy’\\\" figure before the fall.\\n*   (1035, 883) - Testimony regarding the lack of knowledge about the $8 billion liability.\\n*   (9) - Mention of media coverage, including Fortune.\",\"lines\":[5136,5138,5169,5776,5789,6020,9736,13469,13472,13475,17719,17721,17726],\"rag_lines\":[3,6,9,12,74,79,133,149,399,458,883,889,1035]}"
+}

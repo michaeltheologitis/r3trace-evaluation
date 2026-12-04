@@ -1,0 +1,52 @@
+{
+  "task_id": "481",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 47.870106474962085,
+  "text": "Bettors can make money by engaging in these activities.\n\n**References:**\n*   **Placing prop bets on the performance of a team at a specific point in a game:** \"Bettors can choose from various options: betting on the winning team, outcomes of individual matches, or prop bets such as which team scores highest in a round, who makes more birdies, or even the best-dressed team captain.\" (29491)\n*   **Deciding on the outcome of individual matches or the winning team in golf events:** \"Bettors can choose from various options: betting on the winning team, outcomes of individual matches, or prop bets such as which team scores highest in a round, who makes more birdies, or even the best-dressed team captain.\" (29491)\n*   **Taking advantage of bonus offers when their selected team wins on moneyline bets:** \"FanDuel promo code for Bet any $5 moneyline, Get $150 in bonus bets if your team wins in CBK game\" (56931) and \"Bet $5 on any moneyline, and Get $150 in bonus bets if your team wins!\" (56933) and \"Bet $5 on any moneyline, get $150 in bonus bets if your team wins\" (52352) and \"Then bet at least $5 on any moneyline and, on top of your winnings, you’ll get $150 in bonus bets if your team wins.\" (52355)",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 52418,
+        "completion": 445,
+        "total": 52863
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "💰 Finance Agent",
+    "sub_queries": [
+      "who can make money by placing prop bets and moneyline bets according to Sporting News",
+      "Sporting News articles on making money from golf tournament winners and individual match outcomes",
+      "Sporting News guide on using moneyline bets and bonus offers to make money"
+    ],
+    "searches": [
+      {
+        "query": "Who, according to various articles from Sporting News, can make money by engaging in activities such as placing prop bets on the performance of a team at a specific point in a game, deciding on the outcome of individual matches or the winning team in golf events, and taking advantage of bonus offers when their selected team wins on moneyline bets?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 105217,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Bettors can make money by engaging in these activities.\\n\\n**References:**\\n*   **Placing prop bets on the performance of a team at a specific point in a game:** \\\"Bettors can choose from various options: betting on the winning team, outcomes of individual matches, or prop bets such as which team scores highest in a round, who makes more birdies, or even the best-dressed team captain.\\\" (29491)\\n*   **Deciding on the outcome of individual matches or the winning team in golf events:** \\\"Bettors can choose from various options: betting on the winning team, outcomes of individual matches, or prop bets such as which team scores highest in a round, who makes more birdies, or even the best-dressed team captain.\\\" (29491)\\n*   **Taking advantage of bonus offers when their selected team wins on moneyline bets:** \\\"FanDuel promo code for Bet any $5 moneyline, Get $150 in bonus bets if your team wins in CBK game\\\" (56931) and \\\"Bet $5 on any moneyline, and Get $150 in bonus bets if your team wins!\\\" (56933) and \\\"Bet $5 on any moneyline, get $150 in bonus bets if your team wins\\\" (52352) and \\\"Then bet at least $5 on any moneyline and, on top of your winnings, you’ll get $150 in bonus bets if your team wins.\\\" (52355)\",\"lines\":[29491,52352,52355,56931,56933]}"
+}

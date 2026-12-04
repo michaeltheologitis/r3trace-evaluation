@@ -1,0 +1,31 @@
+{
+  "task_id": "1183",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 173.64486826292705,
+  "text": "The company is Google, which faced a class action antitrust suit regarding its alleged harm to news publishers' revenue, as reported by TechCrunch [0, 145]. Google also spent $26.3 billion in 2021 to maintain its status as the default search engine across platforms [43, 116].\n\nReferences:\n[0]: [CHUNK 1 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]\n[2]: [CHUNK 1 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]\n[43]: [CHUNK 2 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]\n[116]: [CHUNK 11 | 5 things we learned so far about the Google antitrust case]\n[145]: [CHUNK 14 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 8183,
+        "completion": 1157,
+        "total": 9340
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 8183,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The company is Google, which faced a class action antitrust suit regarding its alleged harm to news publishers' revenue, as reported by TechCrunch [0, 145]. Google also spent $26.3 billion in 2021 to maintain its status as the default search engine across platforms [43, 116].\\n\\nReferences:\\n[0]: [CHUNK 1 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]\\n[2]: [CHUNK 1 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]\\n[43]: [CHUNK 2 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]\\n[116]: [CHUNK 11 | 5 things we learned so far about the Google antitrust case]\\n[145]: [CHUNK 14 | News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line]\",\"lines\":[33882,33920,54336,54338],\"rag_lines\":[0,43,116,145]}"
+}

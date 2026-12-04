@@ -1,0 +1,54 @@
+{
+  "task_id": "380",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 117.67688204906881,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 35874,
+        "completion": 142,
+        "total": 36016
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Legal & Media Analyst Agent",
+    "sub_queries": [
+      "The Age reports Google market practices antitrust October 2023 2026",
+      "The Verge Epic v Google case market practices portrayal",
+      "TechCrunch Google class action antitrust suit news publishers"
+    ],
+    "searches": [
+      {
+        "query": "Has the portrayal of Google's market practices in reports by The Age after October 22, 2023, remained consistent with the depiction in The Verge's coverage of the Epic v. Google case, and with TechCrunch's report on the class action antitrust suit filed against Google?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.022
+      }
+    ],
+    "context_characters": 70242,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

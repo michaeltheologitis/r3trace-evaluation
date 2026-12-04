@@ -1,0 +1,72 @@
+{
+  "identity": {
+    "benchmark": "multihop-rag",
+    "variant": "nall",
+    "method": "llm-rag",
+    "model": "hosted_vllm/google/gemma-4-31B-it",
+    "seed": null,
+    "rag_k": 100,
+    "embedder": "text-embedding-3-large"
+  },
+  "invocations": [
+    {
+      "started": "2026-11-18T17:03:38.313816+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "llm-rag",
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:35146/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": 8192,
+        "rag_k": 100,
+        "embedder": "text-embedding-3-large",
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-31B-it",
+        "base_url": "http://localhost:35146/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-31B-it",
+            "object": "model",
+            "created": 1795021418,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-31B-it",
+            "parent": null,
+            "max_model_len": 262144,
+            "permission": [
+              {
+                "id": "modelperm-813f69864a82aa27",
+                "object": "model_permission",
+                "created": 1795021418,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "litellm": "1.108.0",
+        "numpy": "2.5.4",
+        "tiktoken": "0.14.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "identity": {
+    "benchmark": "multihop-rag",
+    "variant": "nall",
+    "method": "r3trace",
+    "model": "hosted_vllm/google/gemma-4-E4B-it",
+    "seed": null
+  },
+  "invocations": [
+    {
+      "started": "2026-11-18T06:42:40.832569+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "r3trace",
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:33619/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 48,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": 8192,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:33619/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-E4B-it",
+            "object": "model",
+            "created": 1794984160,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-E4B-it",
+            "parent": null,
+            "max_model_len": 131072,
+            "permission": [
+              {
+                "id": "modelperm-a0e26003266e3a14",
+                "object": "model_permission",
+                "created": 1794984160,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "r3context": "0.6.33",
+        "r3context_commit": "43e2af70e4a74a5f72fc291e380b09e6ad2c7058"
+      }
+    },
+    {
+      "started": "2026-11-18T07:17:55.406926+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "r3trace",
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:33720/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 48,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": 8192,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:33720/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-E4B-it",
+            "object": "model",
+            "created": 1794986275,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-E4B-it",
+            "parent": null,
+            "max_model_len": 131072,
+            "permission": [
+              {
+                "id": "modelperm-92e1a6dedb92add8",
+                "object": "model_permission",
+                "created": 1794986275,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "r3context": "0.6.37",
+        "r3context_commit": "fedb960d8f28a83f28b6bfef78b20ce1408f1ab5"
+      }
+    },
+    {
+      "started": "2026-11-18T17:10:20.935890+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "r3trace",
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:35138/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 48,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": 8192,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:35138/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-E4B-it",
+            "object": "model",
+            "created": 1795021820,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-E4B-it",
+            "parent": null,
+            "max_model_len": 131072,
+            "permission": [
+              {
+                "id": "modelperm-a43dad5c14ba05e6",
+                "object": "model_permission",
+                "created": 1795021820,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "r3context": "0.6.37",
+        "r3context_commit": "fedb960d8f28a83f28b6bfef78b20ce1408f1ab5"
+      }
+    },
+    {
+      "started": "2026-11-20T17:03:23.722006+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "r3trace",
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:23656/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 48,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": 8192,
+        "effort": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:23656/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-E4B-it",
+            "object": "model",
+            "created": 1795194203,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-E4B-it",
+            "parent": null,
+            "max_model_len": 131072,
+            "permission": [
+              {
+                "id": "modelperm-b55c4d23617de779",
+                "object": "model_permission",
+                "created": 1795194203,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "r3context": "0.6.40",
+        "r3context_commit": "42e5f3223b88200a53f6db1a7e0449d9f43167dc"
+      }
+    }
+  ]
+}

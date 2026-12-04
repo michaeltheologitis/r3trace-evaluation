@@ -1,0 +1,100 @@
+{
+  "task_id": "2189",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 281.71514211501926,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 108482,
+        "completion": 2967,
+        "total": 111449
+      },
+      "usd": null,
+      "calls": 12
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 1,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"c3d11f71-0, 3aa9042d-0\">",
+      "<cite id=\"c3d11f71-0, 3aa9042d-0\">"
+    ],
+    "cited_ids": [],
+    "lenient_cited_ids": [
+      "c3d11f71-0",
+      "3aa9042d-0",
+      "c3d11f71-0",
+      "3aa9042d-0"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "text": "a QB sneak on 4th & inches to keep the drive alive with 41 seconds remaining. Timeout Vikings. They have the ball on their own 36-yard line with one timeout and only need to get into field goal range.\n\nBroncos 21, Vikings 2",
+        "start": 2110,
+        "end": 2332,
+        "document_text": "a QB sneak on 4th & inches to keep the drive alive with 41 seconds remaining.\nTimeout Vikings.\nThey have the ball on their own 36-yard line with one timeout and only need to get into field goal range.\nBroncos 21, Vikings 2"
+      },
+      {
+        "document": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "text": "off to a good start thus far; two plays, two first downs for Kansas City.\n\n8:39 p.m.: TOUCHDOWN! Love hits Ben Sims for his first career touchdown! Great throw, great catch, and an even better drive. Doesn't get much slicker than that",
+        "start": 8234,
+        "end": 8467,
+        "document_text": "off to a good start thus far; two plays, two first downs for Kansas City.\n8:39 p.m.: TOUCHDOWN!\nLove hits Ben Sims for his first career touchdown!\nGreat throw, great catch, and an even better drive.\nDoesn't get much slicker than that"
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "text": "a QB sneak on 4th & inches to keep the drive alive with 41 seconds remaining. Timeout Vikings. They have the ball on their own 36-yard line with one timeout and only need to get into field goal range.\n\nBroncos 21, Vikings 2",
+        "start": 2110,
+        "end": 2332,
+        "document_text": "a QB sneak on 4th & inches to keep the drive alive with 41 seconds remaining.\nTimeout Vikings.\nThey have the ball on their own 36-yard line with one timeout and only need to get into field goal range.\nBroncos 21, Vikings 2"
+      },
+      {
+        "document": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "text": "off to a good start thus far; two plays, two first downs for Kansas City.\n\n8:39 p.m.: TOUCHDOWN! Love hits Ben Sims for his first career touchdown! Great throw, great catch, and an even better drive. Doesn't get much slicker than that",
+        "start": 8234,
+        "end": 8467,
+        "document_text": "off to a good start thus far; two plays, two first downs for Kansas City.\n8:39 p.m.: TOUCHDOWN!\nLove hits Ben Sims for his first career touchdown!\nGreat throw, great catch, and an even better drive.\nDoesn't get much slicker than that"
+      }
+    ],
+    "cited": [
+      {
+        "id": "c3d11f71-0",
+        "tool": "google_search",
+        "docid": "337",
+        "title": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "url": "https://corpus.local/chunks/337"
+      },
+      {
+        "id": "3aa9042d-0",
+        "tool": "google_search",
+        "docid": "292",
+        "title": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "url": "https://corpus.local/chunks/292"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "3aa9042d-0",
+      "c3d11f71-0"
+    ],
+    "model_calls": 12,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

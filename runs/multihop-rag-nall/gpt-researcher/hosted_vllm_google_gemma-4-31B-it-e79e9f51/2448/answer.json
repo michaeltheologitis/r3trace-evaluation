@@ -1,0 +1,54 @@
+{
+  "task_id": "2448",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 296.12151359114796,
+  "text": "Based on the provided text, the question cannot be answered because there is no mention of articles from \"CBSSports.com.\" While there are multiple articles from \"Sporting News\" that agree the Caesars Sportsbook welcome bonus is up to $1,000, the context does not provide any information from CBSSports.com for comparison.\n\n**Sporting News References:**\n*   **Article 1 (NFL Monday Night Football):** mentions \"Caesars Sportsbook promo code NEWS1000 offers $1,000 First Bet On Caesars\" (Line 51440), a \"First Bet bonus of up to $1,000\" (Line 51442), and \"Get $1,000 First Bet on Caesars NEWS1000\" (Line 51417).\n*   **Article 2 (College Basketball):** mentions \"Caesars Sportsbook promo code NEWS1000 for $1,000 First Bet on Caesars\" (Line 29012), a \"First Bet up to $1,000 on Caesars!\" (Line 29014), and bonus bets \"up to $1,000\" (Line 29016).\n*   **Article 3 (Vermont Sportsbook Promos):** mentions new sign-ups are \"eligible to receive up to a $1,000 Bonus Bet if their first bet loses\" (Line 46921) and a \"Bonus Bet worth up to $1,000\" (Line 46927).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 50212,
+        "completion": 470,
+        "total": 50682
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏀 Sports Betting Analyst Agent",
+    "sub_queries": [
+      "Caesars Sportsbook welcome bonus CBSSports.com",
+      "Caesars Sportsbook sign up offer Sporting News",
+      "Caesars Sportsbook new user bonus up to $1000"
+    ],
+    "searches": [
+      {
+        "query": "Do the articles from CBSSports.com and both articles from Sporting News agree on the amount of the welcome bonus offered by Caesars Sportsbook to new sign-ups, with all mentioning up to $1000?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 99974,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided text, the question cannot be answered because there is no mention of articles from \\\"CBSSports.com.\\\" While there are multiple articles from \\\"Sporting News\\\" that agree the Caesars Sportsbook welcome bonus is up to $1,000, the context does not provide any information from CBSSports.com for comparison.\\n\\n**Sporting News References:**\\n*   **Article 1 (NFL Monday Night Football):** mentions \\\"Caesars Sportsbook promo code NEWS1000 offers $1,000 First Bet On Caesars\\\" (Line 51440), a \\\"First Bet bonus of up to $1,000\\\" (Line 51442), and \\\"Get $1,000 First Bet on Caesars NEWS1000\\\" (Line 51417).\\n*   **Article 2 (College Basketball):** mentions \\\"Caesars Sportsbook promo code NEWS1000 for $1,000 First Bet on Caesars\\\" (Line 29012), a \\\"First Bet up to $1,000 on Caesars!\\\" (Line 29014), and bonus bets \\\"up to $1,000\\\" (Line 29016).\\n*   **Article 3 (Vermont Sportsbook Promos):** mentions new sign-ups are \\\"eligible to receive up to a $1,000 Bonus Bet if their first bet loses\\\" (Line 46921) and a \\\"Bonus Bet worth up to $1,000\\\" (Line 46927).\",\"lines\":[29012,29014,29016,46921,46927,51417,51440,51442]}"
+}

@@ -1,0 +1,54 @@
+{
+  "task_id": "2189",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 69.00285910419188,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 56485,
+        "completion": 138,
+        "total": 56623
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Journalism Agent",
+    "sub_queries": [
+      "Sporting News Samaje Perine Sunday Night Football November 19 2023",
+      "Sporting News AJ Dillon Sunday Night Football December 3 2023",
+      "Sporting News NFL Sunday Night Football game reporting style 2023"
+    ],
+    "searches": [
+      {
+        "query": "Has the reporting style on player achievements during NFL 'Sunday Night Football' games by Sporting News remained consistent between the article featuring Samaje Perine on November 19, 2023, and the one highlighting A.J. Dillon on December 3, 2023?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.01
+      }
+    ],
+    "context_characters": 105855,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

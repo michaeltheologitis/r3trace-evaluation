@@ -1,0 +1,688 @@
+{
+  "task_id": "563",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 4220.056396953111,
+  "text": "Yes, the evidence supports this description: The TechCrunch article (Document ID: 3069a1, Document ID: 754758, Document ID: 815e34, Document ID: e4cd46, Document ID: 2a718c) suggests Caroline Ellison acted under instruction in misusing customer funds; The Verge article (Document ID: 6ee9c7, Document ID: d9dd62, Document ID: 2a718c, Document ID: acb842) focuses on SBF's public persona as the 'Good Boy of crypto'; and the second TechCrunch article (Document ID: 6ee9c7, Document ID: 754758, Document ID: 2a718c) alleges fraud for personal gain.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 33698983,
+        "completion": 213456,
+        "total": 33912439
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+      "start": 6397,
+      "end": 6664,
+      "text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head.",
+      "document_text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head."
+    },
+    {
+      "document": "The FTX trial is bigger than Sam Bankman-Fried",
+      "start": 3420,
+      "end": 3550,
+      "text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry.",
+      "document_text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry."
+    },
+    {
+      "document": "Sam Bankman-Fried was a terrible boyfriend",
+      "start": 3805,
+      "end": 4030,
+      "text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)",
+      "document_text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)"
+    },
+    {
+      "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+      "start": 4082,
+      "end": 4325,
+      "text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF.",
+      "document_text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes, the evidence supports this description: The TechCrunch article (Document ID: 3069a1, Document ID: 754758, Document ID: 815e34, Document ID: e4cd46, Document ID: 2a718c) suggests Caroline Ellison acted under instruction in misusing customer funds; The Verge article (Document ID: 6ee9c7, Document ID: d9dd62, Document ID: 2a718c, Document ID: acb842) focuses on SBF's public persona as the 'Good Boy of crypto'; and the second TechCrunch article (Document ID: 6ee9c7, Document ID: 754758, Document ID: 2a718c) alleges fraud for personal gain.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "The TechCrunch article (Document ID: 3069a1, Document ID: 754758, Document ID: 815e34, Document ID: e4cd46, Document ID: 2a718c) suggests Caroline Ellison acted under instruction in misusing customer funds",
+      "start": 45,
+      "end": 250,
+      "documents": [
+        "Sam Bankman-Fried was a terrible boyfriend",
+        "SBF Trial: The latest updates from the FTX collapse’s courtroom drama"
+      ],
+      "quotes": [
+        {
+          "document": "Sam Bankman-Fried was a terrible boyfriend",
+          "start": 3805,
+          "end": 4030,
+          "text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)",
+          "document_text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)"
+        },
+        {
+          "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+          "start": 4082,
+          "end": 4325,
+          "text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF.",
+          "document_text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF."
+        }
+      ]
+    },
+    {
+      "text": "The Verge article (Document ID: 6ee9c7, Document ID: d9dd62, Document ID: 2a718c, Document ID: acb842) focuses on SBF's public persona as the 'Good Boy of crypto'",
+      "start": 252,
+      "end": 414,
+      "documents": [
+        "The FTX trial is bigger than Sam Bankman-Fried"
+      ],
+      "quotes": [
+        {
+          "document": "The FTX trial is bigger than Sam Bankman-Fried",
+          "start": 3420,
+          "end": 3550,
+          "text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry.",
+          "document_text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry."
+        }
+      ]
+    },
+    {
+      "text": "the second TechCrunch article (Document ID: 6ee9c7, Document ID: 754758, Document ID: 2a718c) alleges fraud for personal gain",
+      "start": 420,
+      "end": 545,
+      "documents": [
+        "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier"
+      ],
+      "quotes": [
+        {
+          "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+          "start": 6397,
+          "end": 6664,
+          "text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head.",
+          "document_text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Ten Hag’s gamble pays off against Chelsea as McTominay steals show | Jonathan Liew",
+      "Chelsea and England star Cole Palmer: ‘The most annoying thing about moving down south? The traffic’",
+      "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+      "Deepfake election risks trigger EU call for more generative AI safeguards",
+      "The FTX trial is bigger than Sam Bankman-Fried",
+      "Temu was the most-downloaded iPhone app in the U.S. in 2023",
+      "Fans spot Travis Kelce wearing Taylor Swift-themed friendship bracelet before she attended his game",
+      "Discord’s latest teen safety blitz starts with content filters and automated warnings",
+      "Pokémon is no longer just a game — it’s a lifestyle",
+      "Coinbase rallies more than 60% in same month that FTX and Binance founders brace for prison",
+      "Ten Hag’s Manchester United stand up and die at club stuck in the past tense | Barney Ronay",
+      "Sam Bankman-Fried was a terrible boyfriend",
+      "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+      "How is it still getting worse for Sam Bankman-Fried?",
+      "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+      "Champions League permutations, scenarios: What teams need to qualify from groups for 2023/24 Round of 16 stage",
+      "Pochettino looks past James mistake and stakes future on his ‘Chelsea DNA’",
+      "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+      "Looking for a book to read? Here are 14 tips for October"
+    ],
+    "quotes": [
+      {
+        "document": "Ten Hag’s gamble pays off against Chelsea as McTominay steals show | Jonathan Liew",
+        "start": 1873,
+        "end": 1965,
+        "text": "It was a game, above all, that hung on the curious main character energy of Scott McTominay.",
+        "document_text": "It was a game, above all, that hung on the curious main character energy of Scott McTominay."
+      },
+      {
+        "document": "Ten Hag’s gamble pays off against Chelsea as McTominay steals show | Jonathan Liew",
+        "start": 2110,
+        "end": 2287,
+        "text": "Marauding midfield engine and late-running goal threat; the all-action superhero who can chip in with 10 goals a season and pull off slide tackles that make the highlight reels.",
+        "document_text": "Marauding midfield engine and late-running goal threat; the all-action superhero who can chip in with 10 goals a season and pull off slide tackles that make the highlight reels."
+      },
+      {
+        "document": "Ten Hag’s gamble pays off against Chelsea as McTominay steals show | Jonathan Liew",
+        "start": 2487,
+        "end": 2680,
+        "text": "But for all the undoubted leadership qualities of Bruno Fernandes and Harry Maguire, tactically it is McTominay running the show right now: a development with numerous interesting consequences.",
+        "document_text": "But for all the undoubted leadership qualities of Bruno Fernandes and Harry Maguire, tactically it is McTominay running the show right now: a development with numerous interesting consequences."
+      },
+      {
+        "document": "Ten Hag’s gamble pays off against Chelsea as McTominay steals show | Jonathan Liew",
+        "start": 3806,
+        "end": 4031,
+        "text": "One of the reasons Chelsea found it so easy to play through United was that, with the forwards pushed high and McTominay as the secret sauce in the final third, there were open spaces every time they played through the press.",
+        "document_text": "One of the reasons Chelsea found it so easy to play through United was that, with the forwards pushed high and McTominay as the secret sauce in the final third, there were open spaces every time they played through the press."
+      },
+      {
+        "document": "Ten Hag’s gamble pays off against Chelsea as McTominay steals show | Jonathan Liew",
+        "start": 5045,
+        "end": 5180,
+        "text": "This is the high-wire act that Ten Hag is enacting: a daring gamble that United will gain more going forward than they lose going back.",
+        "document_text": "This is the high-wire act that Ten Hag is enacting: a daring gamble that United will gain more going forward than they lose going back."
+      },
+      {
+        "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+        "start": 2676,
+        "end": 2914,
+        "text": "But fascinating details about SBF’s political dealings are emerging from a book by Michael Lewis, “Going Infinite,” that debuted on the first day of the trial, like SBF’s attempt to buy off Trump to get him to not run again for president.",
+        "document_text": "But fascinating details about SBF’s political dealings are emerging from a book by Michael Lewis, “Going Infinite,” that debuted on the first day of the trial, like SBF’s attempt to buy off Trump to get him to not run again for president."
+      },
+      {
+        "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+        "start": 6302,
+        "end": 6396,
+        "text": "Inside the SBF trial: Rebecca and Jacquelyn report on the second day of the SBF and FTX trial.",
+        "document_text": "Inside the SBF trial: Rebecca and Jacquelyn report on the second day of the SBF and FTX trial."
+      },
+      {
+        "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+        "start": 6397,
+        "end": 6664,
+        "text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head.",
+        "document_text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 106,
+        "end": 480,
+        "text": "The European Union has warned more needs to be done to address the risks that widely accessible generative AI tools may pose to free and fair debate in democratic societies, with the bloc’s values and transparency commissioner highlighting AI-generated disinformation as a potential threat to elections ahead of the pan-EU vote to choose a new European Parliament next year.",
+        "document_text": "The European Union has warned more needs to be done to address the risks that widely accessible generative AI tools may pose to free and fair debate in democratic societies, with the bloc’s values and transparency commissioner highlighting AI-generated disinformation as a potential threat to elections ahead of the pan-EU vote to choose a new European Parliament next year."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 1048,
+        "end": 1160,
+        "text": "I therefore urge platforms to be vigilant and provide efficient safeguards for this in the context of elections.",
+        "document_text": "I therefore urge platforms to be vigilant and provide efficient safeguards for this in the context of elections."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 1848,
+        "end": 2016,
+        "text": "An incoming pan-EU AI regulation (aka, the EU AI Act) is expected to make user disclosures a legal requirement on makers of generative AI technologies like AI chatbots.",
+        "document_text": "An incoming pan-EU AI regulation (aka, the EU AI Act) is expected to make user disclosures a legal requirement on makers of generative AI technologies like AI chatbots."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 4880,
+        "end": 5068,
+        "text": "Google Search has published guidance on AI-generated content, outlining its approach to maintaining a high standard of information quality and the overall helpfulness of content on Search.",
+        "document_text": "Google Search has published guidance on AI-generated content, outlining its approach to maintaining a high standard of information quality and the overall helpfulness of content on Search."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 9547,
+        "end": 9670,
+        "text": "TikTok... says users must proactively disclose when their content is AI-generated or manipulated but shows realistic scenes.",
+        "document_text": "ated policy, users must proactively disclose when their content is AI-generated or manipulated but shows realistic scenes,”"
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 11694,
+        "end": 11853,
+        "text": "Meta... professing the company to be “committed to cross-industry collaboration to help to maintain the integrity of the online information environment for our users”.",
+        "document_text": "professing the company to be “committed to cross-industry collaboration to help to maintain the integrity of the online information environment for our users”."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 14698,
+        "end": 14912,
+        "text": "The EU also flagged reporting by Microsoft that told it Bing Search had either promoted information or downgraded questionable information in relation to almost 800,000 search queries related to the Ukraine crisis.",
+        "document_text": "The EU also flagged reporting by Microsoft that told it Bing Search had either promoted information or downgraded questionable information in relation to almost 800,000 search queries related to the Ukraine crisis."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 15361,
+        "end": 15492,
+        "text": "Both are areas where X/Twitter under new owner, Elon Musk, has moved out of step with EU expectations on countering disinformation.",
+        "document_text": "Both are areas where X/Twitter under new owner, Elon Musk, has moved out of step with EU expectations on countering disinformation."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 15682,
+        "end": 15883,
+        "text": "And also today, as we reported earlier, Jourova drew attention to early analysis conducted by some of the remaining signatories which she said had found X performed the worst for disinformation ratios.",
+        "document_text": "And also today, as we reported earlier, Jourova drew attention to early analysis conducted by some of the remaining signatories which she said had found X performed the worst for disinformation ratios."
+      },
+      {
+        "document": "The FTX trial is bigger than Sam Bankman-Fried",
+        "start": 78,
+        "end": 194,
+        "text": "The trial of Sam Bankman-Fried is likely to be more consequential than just whether the man himself is found guilty.",
+        "document_text": "The trial of Sam Bankman-Fried is likely to be more consequential than just whether the man himself is found guilty."
+      },
+      {
+        "document": "The FTX trial is bigger than Sam Bankman-Fried",
+        "start": 2394,
+        "end": 2598,
+        "text": "The indictment also says that there were special features in FTX’s code that “permitted Alameda to spend and withdraw unlimited amounts of money from FTX,” which were created at Bankman-Fried’s direction.",
+        "document_text": "The indictment also says that there were special features in FTX’s code that “permitted Alameda to spend and withdraw unlimited amounts of money from FTX,” which were created at Bankman-Fried’s direction."
+      },
+      {
+        "document": "The FTX trial is bigger than Sam Bankman-Fried",
+        "start": 2821,
+        "end": 3114,
+        "text": "Additionally, Bankman-Fried is accused of using “billions of dollars in misappropriated FTX customer deposits” to help buy more than $200 million of real estate for himself, make billions of dollars of investments for his own interest, and repay Alameda’s lenders, according to the indictment,",
+        "document_text": "ss to FTX.”\nBankman-Fried is accused of using “billions of dollars in misappropriated FTX customer deposits” to help buy more than $200 million of real estate for himself, make billions of dollars of investments for his own interest, and repay Alameda’s lenders, according to the indictment, A"
+      },
+      {
+        "document": "The FTX trial is bigger than Sam Bankman-Fried",
+        "start": 3420,
+        "end": 3550,
+        "text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry.",
+        "document_text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry."
+      },
+      {
+        "document": "The FTX trial is bigger than Sam Bankman-Fried",
+        "start": 5136,
+        "end": 5287,
+        "text": "Prosecutors have to connect those transactions to Bankman-Fried, show that he knew what he was doing was wrong, and prove that he lied about it anyway.",
+        "document_text": "Prosecutors have to connect those transactions to Bankman-Fried, show that he knew what he was doing was wrong, and prove that he lied about it anyway."
+      },
+      {
+        "document": "The FTX trial is bigger than Sam Bankman-Fried",
+        "start": 6035,
+        "end": 6259,
+        "text": "Alameda Research CEO Caroline Ellison, who was also sometimes Bankman-Fried’s girlfriend, may play an important role — Bankman-Fried leaked her diaries to The New York Times and was consequently jailed for witness tampering.",
+        "document_text": "Alameda Research CEO Caroline Ellison, who was also sometimes Bankman-Fried’s girlfriend, may play an important role — Bankman-Fried leaked her diaries to The New York Times and was consequently jailed for witness tampering."
+      },
+      {
+        "document": "Pokémon is no longer just a game — it’s a lifestyle",
+        "start": 1822,
+        "end": 1941,
+        "text": "Perhaps nothing encapsulates Pokémon’s successful transformation from video game to a way of life quite like PokéTsume.",
+        "document_text": "Perhaps nothing encapsulates Pokémon’s successful transformation from video game to a way of life quite like PokéTsume."
+      },
+      {
+        "document": "Pokémon is no longer just a game — it’s a lifestyle",
+        "start": 2353,
+        "end": 2613,
+        "text": "In this series, we follow Madoka Akagi, portrayed by popular Japanese idol Nanase Nishino of Nogizaka46, a recent graduate moving out of her childhood home to live in the city and follow her dream of becoming a creator with an upstart company called ADventure.",
+        "document_text": "In this series, we follow Madoka Akagi, portrayed by popular Japanese idol Nanase Nishino of Nogizaka46, a recent graduate moving out of her childhood home to live in the city and follow her dream of becoming a creator with an upstart company called ADventure."
+      },
+      {
+        "document": "Pokémon is no longer just a game — it’s a lifestyle",
+        "start": 2852,
+        "end": 3006,
+        "text": "Much of the opening episode of the series plays out as a nostalgic parallel between the trials of working life and the journey to become a Pokémon Master.",
+        "document_text": "Much of the opening episode of the series plays out as a nostalgic parallel between the trials of working life and the journey to become a Pokémon Master."
+      },
+      {
+        "document": "Pokémon is no longer just a game — it’s a lifestyle",
+        "start": 3007,
+        "end": 3072,
+        "text": "The childhood friend who works for another company is your rival.",
+        "document_text": "The childhood friend who works for another company is your rival."
+      },
+      {
+        "document": "Pokémon is no longer just a game — it’s a lifestyle",
+        "start": 3073,
+        "end": 3173,
+        "text": "The product presentation to an investment CEO with the company’s status on the line is a gym battle.",
+        "document_text": "The product presentation to an investment CEO with the company’s status on the line is a gym battle."
+      },
+      {
+        "document": "Coinbase rallies more than 60% in same month that FTX and Binance founders brace for prison",
+        "start": 1362,
+        "end": 1589,
+        "text": "The industry fallout came to a head this month, when Sam Bankman-Fried, founder of former Coinbase rival FTX, was found guilty of seven criminal fraud counts tied to the collapse of his exchange and the theft of customer funds.",
+        "document_text": "The industry fallout came to a head this month, when Sam Bankman-Fried, founder of former Coinbase rival FTX, was found guilty of seven criminal fraud counts tied to the collapse of his exchange and the theft of customer funds."
+      },
+      {
+        "document": "Coinbase rallies more than 60% in same month that FTX and Binance founders brace for prison",
+        "start": 1590,
+        "end": 1646,
+        "text": "His conviction landed on Nov. 2 after a monthlong trial.",
+        "document_text": "His conviction landed on Nov.\n2 after a monthlong trial."
+      },
+      {
+        "document": "Ten Hag’s Manchester United stand up and die at club stuck in the past tense | Barney Ronay",
+        "start": 638,
+        "end": 771,
+        "text": "The good news for Erik ten Hag at the end of this low-fi 1-0 defeat is that United’s players didn’t lie down and die at Old Trafford.",
+        "document_text": "The good news for Erik ten Hag at the end of this low-fi 1-0 defeat is that United’s players didn’t lie down and die at Old Trafford."
+      },
+      {
+        "document": "Ten Hag’s Manchester United stand up and die at club stuck in the past tense | Barney Ronay",
+        "start": 944,
+        "end": 1040,
+        "text": "They looked like what they are, a muddled creation, stitched together out of parts and off-cuts.",
+        "document_text": "They looked like what they are, a muddled creation, stitched together out of parts and off-cuts."
+      },
+      {
+        "document": "Ten Hag’s Manchester United stand up and die at club stuck in the past tense | Barney Ronay",
+        "start": 5388,
+        "end": 5546,
+        "text": "Ten Hag will take the blame of course for the early exit and plenty of mistakes have been made, not least in the players the manager has been allowed to sign.",
+        "document_text": "Ten Hag will take the blame of course for the early exit and plenty of mistakes have been made, not least in the players the manager has been allowed to sign."
+      },
+      {
+        "document": "Ten Hag’s Manchester United stand up and die at club stuck in the past tense | Barney Ronay",
+        "start": 5654,
+        "end": 5714,
+        "text": "To be United manager is to undertake three concurrent roles.",
+        "document_text": "To be United manager is to undertake three concurrent roles."
+      },
+      {
+        "document": "Ten Hag’s Manchester United stand up and die at club stuck in the past tense | Barney Ronay",
+        "start": 5715,
+        "end": 5834,
+        "text": "First you must manage the past, which is constantly in the room and which skews every act, achievement and expectation.",
+        "document_text": "First you must manage the past, which is constantly in the room and which skews every act, achievement and expectation."
+      },
+      {
+        "document": "Ten Hag’s Manchester United stand up and die at club stuck in the past tense | Barney Ronay",
+        "start": 5835,
+        "end": 6039,
+        "text": "Second you must manage the dysfunction of the present, which expresses itself in every detail from a leaking stadium roof to the deep ills of a playing squad peopled with squatters and long‑term missteps.",
+        "document_text": "Second you must manage the dysfunction of the present, which expresses itself in every detail from a leaking stadium roof to the deep ills of a playing squad peopled with squatters and long‑term missteps."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 2394,
+        "end": 2477,
+        "text": "“We ultimately took about $14 billion, some of which we were not able to pay back.”",
+        "document_text": "“We ultimately took about $14 billion, some of which we were not able to pay back.”"
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 3805,
+        "end": 4030,
+        "text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)",
+        "document_text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)"
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 6650,
+        "end": 6714,
+        "text": "Initially, Alameda and FTX were “very integrated,” Ellison said.",
+        "document_text": "Initially, Alameda and FTX were “very integrated,” Ellison said."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 6769,
+        "end": 6882,
+        "text": "And when Alameda was scrounging for funds, Bankman-Fried told Ellison that FTX would be a good source of capital.",
+        "document_text": "And when Alameda was scrounging for funds, Bankman-Fried told Ellison that FTX would be a good source of capital."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 7413,
+        "end": 7540,
+        "text": "Customer funds were also used when Bankman-Fried bought back FTX shares from Binance, an early investor, in the summer of 2021.",
+        "document_text": "Customer funds were also used when Bankman-Fried bought back FTX shares from Binance, an early investor, in the summer of 2021."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 7706,
+        "end": 7834,
+        "text": "So Bankman-Fried took $1 billion of FTX customer funds to buy out Binance, the first time Ellison recalled an amount that large.",
+        "document_text": "So Bankman-Fried took $1 billion of FTX customer funds to buy out Binance, the first time Ellison recalled an amount that large."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 7835,
+        "end": 7903,
+        "text": "It was Bankman-Fried’s decision, she said, as he was the CEO of FTX.",
+        "document_text": "It was Bankman-Fried’s decision, she said, as he was the CEO of FTX."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 8663,
+        "end": 8808,
+        "text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”",
+        "document_text": "Bankman-Fried directed her to put those coins on the balance sheets Alameda showed to lenders, even though she felt it was “somewhat misleading.”"
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 9055,
+        "end": 9169,
+        "text": "Ellison said she’d prepared the spreadsheet at Bankman-Fried’s request in the fall of 2021 and shared it with him.",
+        "document_text": "Ellison said she’d prepared the spreadsheet at Bankman-Fried’s request in the fall of 2021 and shared it with him."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 9847,
+        "end": 9918,
+        "text": "The problem here wasn’t really the math, which seemed pretty arbitrary.",
+        "document_text": "The problem here wasn’t really the math, which seemed pretty arbitrary."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 9919,
+        "end": 10050,
+        "text": "It was that Ellison’s calculations assumed Alameda could borrow $1.8 billion in normal dollars and $1.5 billion in crypto from FTX.",
+        "document_text": "It was that Ellison’s calculations assumed Alameda could borrow $1.8 billion in normal dollars and $1.5 billion in crypto from FTX."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 10051,
+        "end": 10157,
+        "text": "The spreadsheet makes this clear with a row labeled “FTX borrows,” which Ellison said were customer funds.",
+        "document_text": "The spreadsheet makes this clear with a row labeled “FTX borrows,” which Ellison said were customer funds."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 10158,
+        "end": 10315,
+        "text": "Meanwhile, echoing Bankman-Fried and Ellison’s romantic relationship, FTX was keeping cozy private ties with Alameda yet publicly holding it at arm’s length.",
+        "document_text": "Meanwhile, echoing Bankman-Fried and Ellison’s romantic relationship, FTX was keeping cozy private ties with Alameda yet publicly holding it at arm’s length."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 11037,
+        "end": 11106,
+        "text": "Bankman-Fried responded with a note: “Yup, and could also get worse.”",
+        "document_text": "Bankman-Fried responded with a note: “Yup, and could also get worse.”"
+      },
+      {
+        "document": "How is it still getting worse for Sam Bankman-Fried?",
+        "start": 1107,
+        "end": 1252,
+        "text": "Ellison had given, in her direct testimony, fairly damning evidence tying FTX CEO Sam Bankman-Fried to the conspiracy to take FTX customer funds.",
+        "document_text": "Ellison had given, in her direct testimony, fairly damning evidence tying FTX CEO Sam Bankman-Fried to the conspiracy to take FTX customer funds."
+      },
+      {
+        "document": "How is it still getting worse for Sam Bankman-Fried?",
+        "start": 1253,
+        "end": 1332,
+        "text": "There were fake balance sheets, one of which was sent to crypto lender Genesis.",
+        "document_text": "There were fake balance sheets, one of which was sent to crypto lender Genesis."
+      },
+      {
+        "document": "How is it still getting worse for Sam Bankman-Fried?",
+        "start": 1333,
+        "end": 1544,
+        "text": "After a Genesis representative received the balance sheet, he texted Ellison to tell her he’d spoken to Bankman-Fried — strongly suggesting that Bankman-Fried was aware of the contents of the fake balance sheet.",
+        "document_text": "After a Genesis representative received the balance sheet, he texted Ellison to tell her he’d spoken to Bankman-Fried — strongly suggesting that Bankman-Fried was aware of the contents of the fake balance sheet."
+      },
+      {
+        "document": "How is it still getting worse for Sam Bankman-Fried?",
+        "start": 7008,
+        "end": 7110,
+        "text": "During the cross, Cohen asked Ellison what topics were covered in the meeting, while avoiding details.",
+        "document_text": "During the cross, Cohen asked Ellison what topics were covered in the meeting, while avoiding details."
+      },
+      {
+        "document": "How is it still getting worse for Sam Bankman-Fried?",
+        "start": 7111,
+        "end": 7268,
+        "text": "That opened the door for Sasson on redirect to work in that Ellison had confessed to stealing billions of FTX customers’ money, at Bankman-Fried’s direction.",
+        "document_text": "That opened the door for Sasson on redirect to work in that Ellison had confessed to stealing billions of FTX customers’ money, at Bankman-Fried’s direction."
+      },
+      {
+        "document": "How is it still getting worse for Sam Bankman-Fried?",
+        "start": 8108,
+        "end": 8210,
+        "text": "In the recording, Ellison did indeed confess to stealing customer funds with Bankman-Fried’s approval.",
+        "document_text": "In the recording, Ellison did indeed confess to stealing customer funds with Bankman-Fried’s approval."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 1817,
+        "end": 1913,
+        "text": "The key to his alleged scheme? Alameda Research, a crypto hedge fund he also owned, argued Rehn.",
+        "document_text": "The key to his alleged scheme?\nAlameda Research, a crypto hedge fund he also owned, argued Rehn."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 1914,
+        "end": 2104,
+        "text": "Using Caroline Ellison, his on-again off-again girlfriend and the CEO of Alameda, as a front, Bankman-Fried had “secret access” to customer money—both cash and crypto—the government claimed.",
+        "document_text": "Using Caroline Ellison, his on-again off-again girlfriend and the CEO of Alameda, as a front, Bankman-Fried had “secret access” to customer money—both cash and crypto—the government claimed."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 2105,
+        "end": 2274,
+        "text": "Moreover, Bankman-Fried allegedly directed employees to conceal the flow of money into FTX’s coffers and forged financial documents distributed to lenders and investors.",
+        "document_text": "Moreover, Bankman-Fried allegedly directed employees to conceal the flow of money into FTX’s coffers and forged financial documents distributed to lenders and investors."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 2579,
+        "end": 2747,
+        "text": "But Bankman-Fried, whose cheekbones were more prominent after spending about seven weeks in a Brooklyn prison, was no liar, according to Mark Cohen, one of his lawyers.",
+        "document_text": "But Bankman-Fried, whose cheekbones were more prominent after spending about seven weeks in a Brooklyn prison, was no liar, according to Mark Cohen, one of his lawyers."
+      },
+      {
+        "document": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "start": 3654,
+        "end": 3838,
+        "text": "In fact, he specifically pointed the finger at Ellison, the former CEO of Alameda, who, he said, did not adequately protect her hedge fund from the inherent risk of the crypto markets.",
+        "document_text": "In fact, he specifically pointed the finger at Ellison, the former CEO of Alameda, who, he said, did not adequately protect her hedge fund from the inherent risk of the crypto markets."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 3563,
+        "end": 3813,
+        "text": "and earlier in the week, a University of Notre Dame professor who helped the government prosecution of Enron and WorldCom, Peter Easton, testified about what he uncovered after tracing the flow of billions of dollars between Alameda Research and FTX.",
+        "document_text": "And earlier in the week, a University of Notre Dame professor who helped the government prosecution of Enron and WorldCom, Peter Easton, testified about what he uncovered after tracing the flow of billions of dollars between Alameda Research and FTX."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 3814,
+        "end": 4042,
+        "text": "Much of said funding came from customers, and Easton testified that he found that user deposits were used by both FTX and Alameda to purchase real estate, make investments or direct funding toward political causes and charities.",
+        "document_text": "Much of said funding came from customers, and Easton testified that he found that user deposits were used by both FTX and Alameda to purchase real estate, make investments or direct funding toward political causes and charities."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 4082,
+        "end": 4325,
+        "text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF.",
+        "document_text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 4326,
+        "end": 4498,
+        "text": "Ellison also went into detail about how a $2 billion venture fund, FTX Ventures, was funded by money that had previously been allocated to Alameda from third-party lenders.",
+        "document_text": "Ellison also went into detail about how a $2 billion venture fund, FTX Ventures, was funded by money that had previously been allocated to Alameda from third-party lenders."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 5831,
+        "end": 5975,
+        "text": "FTX’s co-founder and CTO Gary Wang testified Thursday on the extent to which Alameda Research was used for whatever purposes he and SBF saw fit.",
+        "document_text": "FTX’s co-founder and CTO Gary Wang testified Thursday on the extent to which Alameda Research was used for whatever purposes he and SBF saw fit."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 5976,
+        "end": 6144,
+        "text": "The crypto trading firm, according to Wang, pulled funding directly from FTX customers, whose transactions would be funneled toward Alameda and then directed elsewhere.",
+        "document_text": "The crypto trading firm, according to Wang, pulled funding directly from FTX customers, whose transactions would be funneled toward Alameda and then directed elsewhere."
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 6531,
+        "end": 6723,
+        "text": "His testimony centered around being left uninformed about FTX’s utilization of customer money to keep the Alameda Research afloat, a practice that Huang says would have halted his involvement.",
+        "document_text": "His testimony centered around being left uninformed about FTX’s utilization of customer money to keep the Alameda Research afloat, a practice that Huang says would have halted his involvement."
+      },
+      {
+        "document": "Looking for a book to read? Here are 14 tips for October",
+        "start": 3708,
+        "end": 3757,
+        "text": "Going Infinite: The Rise and Fall of a New Tycoon",
+        "document_text": "Going Infinite: The Rise and Fall of a New Tycoon"
+      },
+      {
+        "document": "Looking for a book to read? Here are 14 tips for October",
+        "start": 3758,
+        "end": 3789,
+        "text": "Michael Lewis, Allen Lane, $55.",
+        "document_text": "Michael Lewis, Allen Lane, $55."
+      },
+      {
+        "document": "Looking for a book to read? Here are 14 tips for October",
+        "start": 3790,
+        "end": 3962,
+        "text": "October 3 This is the astonishing story of Sam Bankman-Fried, the young man who set up his cryptocurrency exchange, FTX, in 2019 and three years later was rolling in money.",
+        "document_text": "October 3 This is the astonishing story of Sam Bankman-Fried, the young man who set up his cryptocurrency exchange, FTX, in 2019 and three years later was rolling in money."
+      },
+      {
+        "document": "Looking for a book to read? Here are 14 tips for October",
+        "start": 3963,
+        "end": 4129,
+        "text": "But when the crypto world went pear-shaped, Bankman-Fried’s business hit an irreversible tailspin, and now he’s facing multiple charges and due in court on October 3.",
+        "document_text": "But when the crypto world went pear-shaped, Bankman-Fried’s business hit an irreversible tailspin, and now he’s facing multiple charges and due in court on October 3."
+      },
+      {
+        "document": "Looking for a book to read? Here are 14 tips for October",
+        "start": 4130,
+        "end": 4303,
+        "text": "If anyone can be relied on to tell this story of a financial Icarus with verve and narrative flair, it’s Michael Lewis, author of Liar’s Poker, Moneyball, and The Big Short.",
+        "document_text": "If anyone can be relied on to tell this story of a financial Icarus with verve and narrative flair, it’s Michael Lewis, author of Liar’s Poker, Moneyball, and The Big Short."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+      "The FTX trial is bigger than Sam Bankman-Fried",
+      "Sam Bankman-Fried was a terrible boyfriend",
+      "SBF Trial: The latest updates from the FTX collapse’s courtroom drama"
+    ],
+    "quotes": [
+      {
+        "document": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+        "start": 6397,
+        "end": 6664,
+        "text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head.",
+        "document_text": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head."
+      },
+      {
+        "document": "The FTX trial is bigger than Sam Bankman-Fried",
+        "start": 3420,
+        "end": 3550,
+        "text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry.",
+        "document_text": "Before his fall, Bankman-Fried made himself out to be the Good Boy of crypto — the trustworthy face of a sometimes-shady industry."
+      },
+      {
+        "document": "Sam Bankman-Fried was a terrible boyfriend",
+        "start": 3805,
+        "end": 4030,
+        "text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)",
+        "document_text": "She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. (Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.)"
+      },
+      {
+        "document": "SBF Trial: The latest updates from the FTX collapse’s courtroom drama",
+        "start": 4082,
+        "end": 4325,
+        "text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF.",
+        "document_text": "The second week of the trial’s standout testimony came from Alameda Research’s former CEO Caroline Ellison, who claimed she took $14 billion from customers to repay debts to lenders, using them as a line of credit under the instruction of SBF."
+      }
+    ]
+  }
+}

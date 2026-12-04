@@ -1,0 +1,277 @@
+{
+  "task_id": "1663",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 7664.625551991965,
+  "text": "Yes, this is supported by the provided documents: a TechCrunch article suggests that Apple restricts browser selection on iPhones, noting that Apple never allowed users to choose their browser during iPhone setup as part of its search deal with Google. Additionally, The Verge articles indicate that Apple enforces uniform terms through its store and payment system (as described by Tim Sweeney) and that Apple defends its Google Search deal based on the belief that there was no valid alternative to Google and that the partnership protects user privacy (as testified by Eddy Cue).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 6448248,
+        "completion": 25821,
+        "total": 6474069
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "5 things we learned so far about the Google antitrust case",
+      "start": 3555,
+      "end": 3700,
+      "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+      "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+    },
+    {
+      "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "start": 2810,
+      "end": 2887,
+      "text": "\"Certainly there wasn't a valid alternative to Google at the time,\" Cue said.",
+      "document_text": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+    },
+    {
+      "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "start": 5117,
+      "end": 5357,
+      "text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users.",
+      "document_text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users."
+    },
+    {
+      "document": "Tim Sweeney on Epic’s victory royale over Google",
+      "start": 10854,
+      "end": 10998,
+      "text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+      "document_text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+    }
+  ],
+  "claims": [
+    {
+      "text": "a TechCrunch article suggests that Apple restricts browser selection on iPhones",
+      "start": 50,
+      "end": 129,
+      "documents": [
+        "5 things we learned so far about the Google antitrust case"
+      ],
+      "quotes": [
+        {
+          "document": "5 things we learned so far about the Google antitrust case",
+          "start": 3555,
+          "end": 3700,
+          "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+          "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+        }
+      ]
+    },
+    {
+      "text": "noting that Apple never allowed users to choose their browser during iPhone setup as part of its search deal with Google",
+      "start": 131,
+      "end": 251,
+      "documents": [
+        "5 things we learned so far about the Google antitrust case"
+      ],
+      "quotes": [
+        {
+          "document": "5 things we learned so far about the Google antitrust case",
+          "start": 3555,
+          "end": 3700,
+          "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+          "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+        }
+      ]
+    },
+    {
+      "text": "The Verge articles indicate that Apple enforces uniform terms through its store and payment system (as described by Tim Sweeney)",
+      "start": 267,
+      "end": 395,
+      "documents": [
+        "Tim Sweeney on Epic’s victory royale over Google"
+      ],
+      "quotes": [
+        {
+          "document": "Tim Sweeney on Epic’s victory royale over Google",
+          "start": 10854,
+          "end": 10998,
+          "text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+          "document_text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+        }
+      ]
+    },
+    {
+      "text": "Apple defends its Google Search deal based on the belief that there was no valid alternative to Google",
+      "start": 405,
+      "end": 507,
+      "documents": [
+        "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’"
+      ],
+      "quotes": [
+        {
+          "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "start": 2810,
+          "end": 2887,
+          "text": "\"Certainly there wasn't a valid alternative to Google at the time,\" Cue said.",
+          "document_text": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+        }
+      ]
+    },
+    {
+      "text": "the partnership protects user privacy (as testified by Eddy Cue)",
+      "start": 517,
+      "end": 581,
+      "documents": [
+        "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’"
+      ],
+      "quotes": [
+        {
+          "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "start": 5117,
+          "end": 5357,
+          "text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users.",
+          "document_text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "5 things we learned so far about the Google antitrust case",
+      "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "Tim Sweeney on Epic’s victory royale over Google"
+    ],
+    "quotes": [
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3555,
+        "end": 3700,
+        "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+        "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+      },
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3744,
+        "end": 3843,
+        "text": "Pichai admitted to attempting to get Tim Cook to preinstall Google on every iOS device back in 2018",
+        "document_text": "Pichai admitted to attempting to get Tim Cook to preinstall Google on every iOS device back in 2018"
+      },
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 4254,
+        "end": 4367,
+        "text": "Apple doesn’t preload third-party software onto its devices, and it wasn’t going to make an exception for Google.",
+        "document_text": "Apple doesn’t preload third-party software onto its devices, and it wasn’t going to make an exception for Google."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 2810,
+        "end": 2887,
+        "text": "\"Certainly there wasn't a valid alternative to Google at the time,\" Cue said.",
+        "document_text": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 2888,
+        "end": 2918,
+        "text": "He said there still isn't one.",
+        "document_text": "He said there still isn’t one."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 3944,
+        "end": 4097,
+        "text": "Cue acknowledged that the ISA didn't allow Apple to offer users a choice of search engines during setup but also said he wouldn't want to do that anyway.",
+        "document_text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 4386,
+        "end": 4488,
+        "text": "\"We make Google be the default search engine,\" he said, \"because we've always thought it was the best.",
+        "document_text": "“We make Google be the default search engine,” he said, “because we’ve always thought it was the best."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 5041,
+        "end": 5116,
+        "text": "\"We've always thought we had better privacy than Google,\" he told Bellshaw.",
+        "document_text": "“We’ve always thought we had better privacy than Google,” he told Bellshaw."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 5117,
+        "end": 5357,
+        "text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users.",
+        "document_text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 10770,
+        "end": 10853,
+        "text": "The thing with Apple is all of their antitrust trickery is internal to the company.",
+        "document_text": "The thing with Apple is all of their antitrust trickery is internal to the company."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 10854,
+        "end": 10998,
+        "text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+        "document_text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 11554,
+        "end": 11685,
+        "text": "You know, I think Apple is... it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute.",
+        "document_text": "You know, I think Apple is... it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 11686,
+        "end": 11781,
+        "text": "Thou shalt not have a competing store on iOS and thou shalt not use a competing payment method.",
+        "document_text": "Thou shalt not have a competing store on iOS and thou shalt not use a competing payment method."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "5 things we learned so far about the Google antitrust case",
+      "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "Tim Sweeney on Epic’s victory royale over Google"
+    ],
+    "quotes": [
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3555,
+        "end": 3700,
+        "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+        "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 2810,
+        "end": 2887,
+        "text": "\"Certainly there wasn't a valid alternative to Google at the time,\" Cue said.",
+        "document_text": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 5117,
+        "end": 5357,
+        "text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users.",
+        "document_text": "He said that one provision of the ISA with Google was that Google had to allow people to search without logging in and that Apple has done things in Safari and around its platforms to make it harder for Google or anyone else to track users."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 10854,
+        "end": 10998,
+        "text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+        "document_text": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+      }
+    ]
+  },
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes, this is supported by the provided documents: a TechCrunch article suggests that Apple restricts browser selection on iPhones, noting that Apple never allowed users to choose their browser during iPhone setup as part of its search deal with Google. Additionally, The Verge articles indicate that Apple enforces uniform terms through its store and payment system (as described by Tim Sweeney) and that Apple defends its Google Search deal based on the belief that there was no valid alternative to Google and that the partnership protects user privacy (as testified by Eddy Cue).\",\"lines\":[]}"
+}

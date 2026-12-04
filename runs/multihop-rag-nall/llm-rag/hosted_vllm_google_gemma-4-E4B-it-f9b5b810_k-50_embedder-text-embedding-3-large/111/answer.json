@@ -1,0 +1,31 @@
+{
+  "task_id": "111",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 85.6062968489714,
+  "text": "Tyreek Hill is the player described:\n*   He has accumulated 812 receiving yards through the first six games [465].\n*   He needs to average almost 153 yards per game in his final three games to reach his stated goal of 2,000 receiving yards [9, 12].\n*   His team, the Dolphins, has four out of its five remaining opponents ranked in the league's top eight in pass defenses [647].\n\nReferences: [9, 12, 465, 647]",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 18172,
+        "completion": 595,
+        "total": 18767
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 18172,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Tyreek Hill is the player described:\\n*   He has accumulated 812 receiving yards through the first six games [465].\\n*   He needs to average almost 153 yards per game in his final three games to reach his stated goal of 2,000 receiving yards [9, 12].\\n*   His team, the Dolphins, has four out of its five remaining opponents ranked in the league's top eight in pass defenses [647].\\n\\nReferences: [9, 12, 465, 647]\",\"lines\":[22999,33879,33880,50815],\"rag_lines\":[9,12,465,647]}"
+}

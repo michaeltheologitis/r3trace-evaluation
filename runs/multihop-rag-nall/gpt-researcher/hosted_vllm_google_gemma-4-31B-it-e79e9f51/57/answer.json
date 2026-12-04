@@ -1,0 +1,54 @@
+{
+  "task_id": "57",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 195.89135628798977,
+  "text": "No, there was no inconsistency in the promotional offers reported. Sporting News reported on September 26, 2023, that new sign-ups for Caesars Sportsbook in Vermont were expected to be eligible to receive up to a $1,000 Bonus Bet if their first bet loses (Lines 54331, 54502). Similarly, CBSSports.com reported on October 13, 2023, that new customers could get up to $1,000 in bonus bets if they lose their first bet (Lines 39178, 39246).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 48016,
+        "completion": 277,
+        "total": 48293
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Fact-Checker Agent",
+    "sub_queries": [
+      "Sporting News Caesars Sportsbook Vermont promo September 26 2023",
+      "CBSSports.com Caesars Sportsbook new customer offer October 13 2023",
+      "Caesars Sportsbook welcome offer Vermont vs Kentucky 2023"
+    ],
+    "searches": [
+      {
+        "query": "Was there inconsistency in the promotional offers reported by Sporting News on September 26, 2023, regarding the Caesars Sportsbook promo for new sign-ups in Vermont, and by CBSSports.com on October 13, 2023, about the Caesars Sportsbook offer for new customers?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.005
+      }
+    ],
+    "context_characters": 90430,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"No, there was no inconsistency in the promotional offers reported. Sporting News reported on September 26, 2023, that new sign-ups for Caesars Sportsbook in Vermont were expected to be eligible to receive up to a $1,000 Bonus Bet if their first bet loses (Lines 54331, 54502). Similarly, CBSSports.com reported on October 13, 2023, that new customers could get up to $1,000 in bonus bets if they lose their first bet (Lines 39178, 39246).\",\"lines\":[39178,39246,54331,54502]}"
+}

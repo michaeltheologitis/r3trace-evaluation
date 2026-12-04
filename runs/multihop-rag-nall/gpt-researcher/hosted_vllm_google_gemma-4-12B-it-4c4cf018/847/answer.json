@@ -1,0 +1,52 @@
+{
+  "task_id": "847",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 82.36707484303042,
+  "text": "The individual is Sam Bankman-Fried.\n\n**References:**\n*   **Sources:** His legal proceedings are covered by 'Cnbc | World Business News Leader' (28914), 'Fortune' (42203), and 'TechCrunch' (44560, 27989, 13154).\n*   **Board with experts:** He stated that while he didn't want investors as directors, he \"did plan on having a board with experts\" (29024).\n*   **Contrasting stories:** The government and Bankman-Fried's lawyers \"swapped two very different stories\" of his rise and fall (42207); specifically, the prosecution painted him as someone who \"knowingly committed fraud to achieve great wealth, power and influence,\" while the defense countered that he \"acted in good faith, never meant to commit fraud or steal\" (14027).\n*   **Allegations of fraud for personal gain:** He is accused of using \"billions of dollars in misappropriated FTX customer deposits\" to \"buy more than $200 million of real estate for himself\" and make \"billions of dollars of investments for his own interest\" (35169). He is also accused of \"old-fashioned embezzlement\" (35163) and \"misappropriation of customer funds\" (42087, 35158, 53868, 27940).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 54088,
+        "completion": 476,
+        "total": 54564
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Legal & Corporate Analyst Agent",
+    "sub_queries": [
+      "Sam Bankman-Fried legal proceedings fraud allegations Fortune TechCrunch",
+      "Sam Bankman-Fried trial government lawyers vs defense statements",
+      "Sam Bankman-Fried board of experts statements and fraud allegations"
+    ],
+    "searches": [
+      {
+        "query": "Who is the individual whose legal proceedings are being covered by sources like 'Cnbc | World Business News Leader', 'Fortune', and 'TechCrunch', and is associated with statements about having a board with experts for a company, being the subject of contrasting stories by legal representatives and government lawyers, and facing allegations of committing fraud for personal gain?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 99975,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried.\\n\\n**References:**\\n*   **Sources:** His legal proceedings are covered by 'Cnbc | World Business News Leader' (28914), 'Fortune' (42203), and 'TechCrunch' (44560, 27989, 13154).\\n*   **Board with experts:** He stated that while he didn't want investors as directors, he \\\"did plan on having a board with experts\\\" (29024).\\n*   **Contrasting stories:** The government and Bankman-Fried's lawyers \\\"swapped two very different stories\\\" of his rise and fall (42207); specifically, the prosecution painted him as someone who \\\"knowingly committed fraud to achieve great wealth, power and influence,\\\" while the defense countered that he \\\"acted in good faith, never meant to commit fraud or steal\\\" (14027).\\n*   **Allegations of fraud for personal gain:** He is accused of using \\\"billions of dollars in misappropriated FTX customer deposits\\\" to \\\"buy more than $200 million of real estate for himself\\\" and make \\\"billions of dollars of investments for his own interest\\\" (35169). He is also accused of \\\"old-fashioned embezzlement\\\" (35163) and \\\"misappropriation of customer funds\\\" (42087, 35158, 53868, 27940).\",\"lines\":[13154,14027,27940,27989,28914,29024,35158,35163,35169,42087,42203,42207,44560,53868]}"
+}

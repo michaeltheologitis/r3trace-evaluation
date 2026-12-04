@@ -1,0 +1,31 @@
+{
+  "task_id": "1882",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 105.34934648801573,
+  "text": "The reporting on Starbucks operating hours indicated that stores \"will be open on Thanksgiving Day\" (38) and that their specific hours vary by location (39), which is consistent with the context stating that Thanksgiving fell on November 23rd this year (17, 26, 130).\n\nReference: Lines 17, 26, 38, 130.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 16136,
+        "completion": 715,
+        "total": 16851
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 16136,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The reporting on Starbucks operating hours indicated that stores \\\"will be open on Thanksgiving Day\\\" (38) and that their specific hours vary by location (39), which is consistent with the context stating that Thanksgiving fell on November 23rd this year (17, 26, 130).\\n\\nReference: Lines 17, 26, 38, 130.\",\"lines\":[25839,25851,28271,28272,35511],\"rag_lines\":[17,26,38,39,130]}"
+}

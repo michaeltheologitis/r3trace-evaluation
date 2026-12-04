@@ -1,0 +1,52 @@
+{
+  "task_id": "792",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 58.8980992580764,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 59094,
+        "completion": 127,
+        "total": 59221
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Analyst Agent",
+    "sub_queries": [
+      "Sporting News Dallas Cowboys offensive effectiveness against 49ers early in game",
+      "Sporting News Joe Mixon offensive role decreased without Joe Burrow",
+      "Sporting News article Cowboys 49ers game vs Bengals Joe Mixon Burrow"
+    ],
+    "searches": [
+      {
+        "query": "Did the 'Sporting News' article suggest that the Dallas Cowboys' offensive effectiveness against the 49ers came early in the game, while the same source indicates that Joe Mixon's offensive role for the Cincinnati Bengals has decreased due to Joe Burrow's absence?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.006
+      }
+    ],
+    "context_characters": 95936,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

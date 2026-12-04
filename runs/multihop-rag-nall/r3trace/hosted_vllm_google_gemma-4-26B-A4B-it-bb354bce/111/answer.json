@@ -1,0 +1,225 @@
+{
+  "task_id": "111",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 83.67853309192509,
+  "text": "Tyreek Hill is the player described. The New York Times reported that he amassed 812 receiving yards through the first six games of the season; CBSSports.com noted he needs to average almost 153 yards per game in his final three games to reach a goal of 2,000 yards; and Sporting News noted he is at a disadvantage because four of Miami's five remaining opponents have pass defenses ranked in the league's top eight.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 9604572,
+        "completion": 38274,
+        "total": 9642846
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+      "start": 21668,
+      "end": 21801,
+      "text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games.",
+      "document_text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games."
+    },
+    {
+      "document": "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+      "start": 2926,
+      "end": 3108,
+      "text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season.",
+      "document_text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season."
+    },
+    {
+      "document": "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more",
+      "start": 2612,
+      "end": 2706,
+      "text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight.",
+      "document_text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Tyreek Hill is the player described. The New York Times reported that he amassed 812 receiving yards through the first six games of the season; CBSSports.com noted he needs to average almost 153 yards per game in his final three games to reach a goal of 2,000 yards; and Sporting News noted he is at a disadvantage because four of Miami's five remaining opponents have pass defenses ranked in the league's top eight.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "Tyreek Hill is the player described.",
+      "start": 0,
+      "end": 36,
+      "documents": [
+        "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+        "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+        "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more"
+      ],
+      "quotes": [
+        {
+          "document": "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+          "start": 21668,
+          "end": 21801,
+          "text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games.",
+          "document_text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games."
+        },
+        {
+          "document": "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+          "start": 2926,
+          "end": 3108,
+          "text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season.",
+          "document_text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season."
+        },
+        {
+          "document": "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more",
+          "start": 2612,
+          "end": 2706,
+          "text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight.",
+          "document_text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight."
+        }
+      ]
+    },
+    {
+      "text": "The New York Times reported that he amassed 812 receiving yards through the first six games of the season;",
+      "start": 37,
+      "end": 143,
+      "documents": [
+        "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders"
+      ],
+      "quotes": [
+        {
+          "document": "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+          "start": 21668,
+          "end": 21801,
+          "text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games.",
+          "document_text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games."
+        }
+      ]
+    },
+    {
+      "text": "CBSSports.com noted he needs to average almost 153 yards per game in his final three games to reach a goal of 2,000 yards;",
+      "start": 144,
+      "end": 266,
+      "documents": [
+        "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+          "start": 2926,
+          "end": 3108,
+          "text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season.",
+          "document_text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season."
+        }
+      ]
+    },
+    {
+      "text": "and Sporting News noted he is at a disadvantage because four of Miami's five remaining opponents have pass defenses ranked in the league's top eight.",
+      "start": 267,
+      "end": 416,
+      "documents": [
+        "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more"
+      ],
+      "quotes": [
+        {
+          "document": "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more",
+          "start": 2612,
+          "end": 2706,
+          "text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight.",
+          "document_text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "When pop culture and sport collide: A timeline of Taylor Swift’s NFL takeover",
+      "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+      "FanDuel Picks Week 14: Best NFL DFS lineup advice for daily fantasy football tournaments",
+      "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+      "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more",
+      "MVPs for all 16 AFC teams at the midpoint",
+      "The future of DC movies in 2022 and beyond",
+      "Fantasy Football RB PPR Rankings Week 14: Who to start, best sleepers at running back"
+    ],
+    "quotes": [
+      {
+        "document": "When pop culture and sport collide: A timeline of Taylor Swift’s NFL takeover",
+        "start": 107,
+        "end": 300,
+        "text": "The first link between Swift and Kelce was established in 2016, when Kelce – who helped bring his team to Super Bowl victory in both 2020 and 2023 – played the classic game “Kiss, Marry, Kill”.",
+        "document_text": "The first link between Swift and Kelce was established in 2016, when Kelce – who helped bring his team to Super Bowl victory in both 2020 and 2023 – played the classic game “Kiss, Marry, Kill”."
+      },
+      {
+        "document": "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+        "start": 21668,
+        "end": 21801,
+        "text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games.",
+        "document_text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games."
+      },
+      {
+        "document": "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+        "start": 2926,
+        "end": 3108,
+        "text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season.",
+        "document_text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season."
+      },
+      {
+        "document": "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more",
+        "start": 2439,
+        "end": 2556,
+        "text": "The Dolphins wide receiver is on track to become the first player with 2,000-plus receiving yards in a single season.",
+        "document_text": "The Dolphins wide receiver is on track to become the first player with 2,000-plus receiving yards in a single season."
+      },
+      {
+        "document": "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more",
+        "start": 2612,
+        "end": 2706,
+        "text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight.",
+        "document_text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight."
+      },
+      {
+        "document": "MVPs for all 16 AFC teams at the midpoint",
+        "start": 836,
+        "end": 984,
+        "text": "MIAMI DOLPHINS | WR Tyreek Hill: Arguably the best wide receiver in the NFL, Hill has somehow reached a new level of dominance in his age-29 season.",
+        "document_text": "MIAMI DOLPHINS | WR Tyreek Hill: Arguably the best wide receiver in the NFL, Hill has somehow reached a new level of dominance in his age-29 season."
+      },
+      {
+        "document": "MVPs for all 16 AFC teams at the midpoint",
+        "start": 985,
+        "end": 1075,
+        "text": "The seven-time Pro Bowler leads the NFL in receiving yards (1,076) and TD catches (eight).",
+        "document_text": "The seven-time Pro Bowler leads the NFL in receiving yards (1,076) and TD catches (eight)."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+      "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+      "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more"
+    ],
+    "quotes": [
+      {
+        "document": "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+        "start": 21668,
+        "end": 21801,
+        "text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games.",
+        "document_text": "Six catches for 163 yards and a touchdown against Carolina left the Dolphins’ Tyreek Hill with 812 yards through the first six games."
+      },
+      {
+        "document": "Fantasy Football Week 16 Wide Receiver Preview: Waiver adds, DFS plays, and more",
+        "start": 2926,
+        "end": 3108,
+        "text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season.",
+        "document_text": "152.67 -- After missing last week's game, Tyreek Hill now needs to average almost 153 yards per game in his final three to reach his stated goal of 2,000 receiving yards this season."
+      },
+      {
+        "document": "NFL awards odds: Six longshots bettors should consider for MVP, OPOY, DPOY and more",
+        "start": 2612,
+        "end": 2706,
+        "text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight.",
+        "document_text": "Of Miami's five remaining opponents, four have pass defenses ranked in the league's top eight."
+      }
+    ]
+  }
+}

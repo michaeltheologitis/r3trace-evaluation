@@ -1,0 +1,147 @@
+{
+  "task_id": "1491",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 6498.122703626949,
+  "text": "Yes, 'Sport Grill' reported on Tessa Wullaert scoring a winning penalty for Belgium on 2023-10-31, which was before 'The Roar | Sports Writers Blog' reported on Cole Palmer scoring a penalty to secure a 4-4 draw for Chelsea on 2023-11-12.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 5969669,
+        "completion": 22719,
+        "total": 5992388
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+      "start": 151,
+      "end": 370,
+      "text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge.",
+      "document_text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge."
+    },
+    {
+      "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+      "start": 246,
+      "end": 400,
+      "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+      "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+    },
+    {
+      "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+      "start": 3962,
+      "end": 4119,
+      "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+      "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+    }
+  ],
+  "claims": [
+    {
+      "text": "'Sport Grill' reported on Tessa Wullaert scoring a winning penalty for Belgium on 2023-10-31",
+      "start": 5,
+      "end": 97,
+      "documents": [
+        "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League"
+      ],
+      "quotes": [
+        {
+          "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+          "start": 246,
+          "end": 400,
+          "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+          "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+        },
+        {
+          "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+          "start": 3962,
+          "end": 4119,
+          "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+          "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+        }
+      ]
+    },
+    {
+      "text": "which was before 'The Roar | Sports Writers Blog' reported on Cole Palmer scoring a penalty to secure a 4-4 draw for Chelsea on 2023-11-12.",
+      "start": 99,
+      "end": 238,
+      "documents": [
+        "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge"
+      ],
+      "quotes": [
+        {
+          "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+          "start": 151,
+          "end": 370,
+          "text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge.",
+          "document_text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+      "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League"
+    ],
+    "quotes": [
+      {
+        "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+        "start": 151,
+        "end": 370,
+        "text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge.",
+        "document_text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 246,
+        "end": 400,
+        "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+        "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 3962,
+        "end": 4119,
+        "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+        "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+      "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League"
+    ],
+    "quotes": [
+      {
+        "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+        "start": 151,
+        "end": 370,
+        "text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge.",
+        "document_text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 246,
+        "end": 400,
+        "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+        "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 3962,
+        "end": 4119,
+        "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+        "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+      }
+    ]
+  },
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes, 'Sport Grill' reported on Tessa Wullaert scoring a winning penalty for Belgium on 2023-10-31, which was before 'The Roar | Sports Writers Blog' reported on Cole Palmer scoring a penalty to secure a 4-4 draw for Chelsea on 2023-11-12.\",\"lines\":[]}"
+}

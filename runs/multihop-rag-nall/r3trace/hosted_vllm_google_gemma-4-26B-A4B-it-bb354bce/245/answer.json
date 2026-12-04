@@ -1,0 +1,295 @@
+{
+  "task_id": "245",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 4032.3887427909876,
+  "text": "There is a discrepancy in how their expected involvement is reported: The Sporting News article reports that T.J. Hockenson is expected to play against New Orleans and is officially listed as 'ACTIVE', matching the pattern of The Guardian, which reports that Cyril Baille and Jonathan Danty are both expected to play against Italy. However, another Sporting News article (Document ID: 6d5afb) regarding an upcoming Sunday game also expects Hockenson to play, but does not officially list him as active. Additionally, a third Sporting News article (Document ID: 526e33) regarding the Vikings @ Raiders game does not mention his participation at all.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 7086375,
+        "completion": 25970,
+        "total": 7112345
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+      "start": 1423,
+      "end": 1618,
+      "text": "As usual, Travis Kelce (vs. Bills in Week 14) tops our rankings, but T.J. Hockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs. Jaguars), and Dalton Kincaid (@ Chiefs) aren't far behind.",
+      "document_text": "As usual, Travis Kelce (vs.\nBills in Week 14) tops our rankings, but T.J.\nHockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs.\nJaguars), and Dalton Kincaid (@ Chiefs) aren't far behind."
+    },
+    {
+      "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+      "start": 4908,
+      "end": 4943,
+      "text": "2 T.J. Hockenson, Vikings @ Raiders",
+      "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+    },
+    {
+      "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+      "start": 3792,
+      "end": 3906,
+      "text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans.",
+      "document_text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans."
+    },
+    {
+      "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+      "start": 3907,
+      "end": 3948,
+      "text": "UPDATE 2: Hockenson is officially ACTIVE.",
+      "document_text": "UPDATE 2: Hockenson is officially ACTIVE."
+    },
+    {
+      "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+      "start": 2472,
+      "end": 2636,
+      "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+      "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"There is a discrepancy in how their expected involvement is reported: The Sporting News article reports that T.J. Hockenson is expected to play against New Orleans and is officially listed as 'ACTIVE', matching the pattern of The Guardian, which reports that Cyril Baille and Jonathan Danty are both expected to play against Italy. However, another Sporting News article (Document ID: 6d5afb) regarding an upcoming Sunday game also expects Hockenson to play, but does not officially list him as active. Additionally, a third Sporting News article (Document ID: 526e33) regarding the Vikings @ Raiders game does not mention his participation at all.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "There is a discrepancy in how their expected involvement is reported:",
+      "start": 0,
+      "end": 69,
+      "documents": [
+        "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+          "start": 3792,
+          "end": 3906,
+          "text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans.",
+          "document_text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans."
+        },
+        {
+          "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+          "start": 3907,
+          "end": 3948,
+          "text": "UPDATE 2: Hockenson is officially ACTIVE.",
+          "document_text": "UPDATE 2: Hockenson is officially ACTIVE."
+        },
+        {
+          "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+          "start": 2472,
+          "end": 2636,
+          "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+          "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+        }
+      ]
+    },
+    {
+      "text": "The Sporting News article reports that T.J. Hockenson is expected to play against New Orleans",
+      "start": 70,
+      "end": 163,
+      "documents": [
+        "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+          "start": 3792,
+          "end": 3906,
+          "text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans.",
+          "document_text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans."
+        },
+        {
+          "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+          "start": 3907,
+          "end": 3948,
+          "text": "UPDATE 2: Hockenson is officially ACTIVE.",
+          "document_text": "UPDATE 2: Hockenson is officially ACTIVE."
+        }
+      ]
+    },
+    {
+      "text": "and is officially listed as 'ACTIVE',",
+      "start": 164,
+      "end": 201,
+      "documents": [
+        "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+          "start": 3907,
+          "end": 3948,
+          "text": "UPDATE 2: Hockenson is officially ACTIVE.",
+          "document_text": "UPDATE 2: Hockenson is officially ACTIVE."
+        }
+      ]
+    },
+    {
+      "text": "matching the pattern of The Guardian, which reports that Cyril Baille and Jonathan Danty are both expected to play against Italy.",
+      "start": 202,
+      "end": 331,
+      "documents": [
+        "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+      ],
+      "quotes": [
+        {
+          "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+          "start": 2472,
+          "end": 2636,
+          "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+          "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+        }
+      ]
+    },
+    {
+      "text": "However, another Sporting News article (Document ID: 6d5afb) regarding an upcoming Sunday game also expects Hockenson to play, but does not officially list him as active.",
+      "start": 332,
+      "end": 502,
+      "documents": [],
+      "quotes": []
+    },
+    {
+      "text": "Additionally, a third Sporting News article (Document ID: 526e33) regarding the Vikings @ Raiders game does not mention his participation at all.",
+      "start": 503,
+      "end": 648,
+      "documents": [
+        "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+          "start": 1423,
+          "end": 1618,
+          "text": "As usual, Travis Kelce (vs. Bills in Week 14) tops our rankings, but T.J. Hockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs. Jaguars), and Dalton Kincaid (@ Chiefs) aren't far behind.",
+          "document_text": "As usual, Travis Kelce (vs.\nBills in Week 14) tops our rankings, but T.J.\nHockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs.\nJaguars), and Dalton Kincaid (@ Chiefs) aren't far behind."
+        },
+        {
+          "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+          "start": 4908,
+          "end": 4943,
+          "text": "2 T.J. Hockenson, Vikings @ Raiders",
+          "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+      "Liverpool enjoy home comforts but Dyche’s Everton offer derby danger | Andy Hunter",
+      "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+      "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+      "NFL Fantasy Football Week 6 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "start": 1423,
+        "end": 1618,
+        "text": "As usual, Travis Kelce (vs. Bills in Week 14) tops our rankings, but T.J. Hockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs. Jaguars), and Dalton Kincaid (@ Chiefs) aren't far behind.",
+        "document_text": "As usual, Travis Kelce (vs.\nBills in Week 14) tops our rankings, but T.J.\nHockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs.\nJaguars), and Dalton Kincaid (@ Chiefs) aren't far behind."
+      },
+      {
+        "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "start": 4908,
+        "end": 4943,
+        "text": "2 T.J. Hockenson, Vikings @ Raiders",
+        "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+      },
+      {
+        "document": "Liverpool enjoy home comforts but Dyche’s Everton offer derby danger | Andy Hunter",
+        "start": 1222,
+        "end": 1396,
+        "text": "Liverpool’s defensive concerns, heightened by the loss of Andy Robertson for up to three months with a shoulder injury, are offset by the visitors’ troubles in front of goal.",
+        "document_text": "Liverpool’s defensive concerns, heightened by the loss of Andy Robertson for up to three months with a shoulder injury, are offset by the visitors’ troubles in front of goal."
+      },
+      {
+        "document": "N.F.L. Executives on the Biggest Questions Facing Super Bowl Contenders",
+        "start": 20944,
+        "end": 21086,
+        "text": "They already gave them a contract to (tight end) T.J. Hockenson, and they are going to give one to (receiver) Justin Jefferson,” an exec said.",
+        "document_text": "t\n“They already gave a contract to (tight end) T.J.\nHockenson, and they are going to give one to (receiver) Justin Jefferson,” an exec said. “"
+      },
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "start": 3792,
+        "end": 3906,
+        "text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans.",
+        "document_text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans."
+      },
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "start": 3907,
+        "end": 3948,
+        "text": "UPDATE 2: Hockenson is officially ACTIVE.",
+        "document_text": "UPDATE 2: Hockenson is officially ACTIVE."
+      },
+      {
+        "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+        "start": 2472,
+        "end": 2636,
+        "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+        "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+      },
+      {
+        "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+        "start": 5200,
+        "end": 5299,
+        "text": "He added that he expects the injured Dupont and Julien Marchand to play during the knockout stages.",
+        "document_text": "He added that he expects the injured Dupont and Julien Marchand to play during the knockout stages."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+      "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+      "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "start": 1423,
+        "end": 1618,
+        "text": "As usual, Travis Kelce (vs. Bills in Week 14) tops our rankings, but T.J. Hockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs. Jaguars), and Dalton Kincaid (@ Chiefs) aren't far behind.",
+        "document_text": "As usual, Travis Kelce (vs.\nBills in Week 14) tops our rankings, but T.J.\nHockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs.\nJaguars), and Dalton Kincaid (@ Chiefs) aren't far behind."
+      },
+      {
+        "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "start": 4908,
+        "end": 4943,
+        "text": "2 T.J. Hockenson, Vikings @ Raiders",
+        "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+      },
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "start": 3792,
+        "end": 3906,
+        "text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans.",
+        "document_text": "UPDATE: NFL Network's Ian Rapoport reported Sunday morning that Hockenson is expected to play against New Orleans."
+      },
+      {
+        "document": "Fantasy Injury Updates Week 10: News on Justin Jefferson, Ja'Marr Chase, T.J. Hockenson & Curtis Samuel",
+        "start": 3907,
+        "end": 3948,
+        "text": "UPDATE 2: Hockenson is officially ACTIVE.",
+        "document_text": "UPDATE 2: Hockenson is officially ACTIVE."
+      },
+      {
+        "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+        "start": 2472,
+        "end": 2636,
+        "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+        "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+      }
+    ]
+  }
+}

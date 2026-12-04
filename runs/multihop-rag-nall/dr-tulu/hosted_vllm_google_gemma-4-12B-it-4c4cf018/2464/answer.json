@@ -1,0 +1,100 @@
+{
+  "task_id": "2464",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 41.64720061107073,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 98525,
+        "completion": 1950,
+        "total": 100475
+      },
+      "usd": null,
+      "calls": 12
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "2024 NFL Mock Draft: Bengals' Joe Burrow gets another playmaker; four QBs go in Round 1, but Pats opt for WR",
+      "text": "202 lbs Projected Team Tampa Bay PROSPECT RNK 21st POSITION RNK 4th Baker Mayfield is replaced in Tampa Bay with J.J. McCarthy. It",
+      "start": 3600,
+      "end": 3730,
+      "document_text": "202 lbs Projected Team Tampa Bay PROSPECT RNK 21st POSITION RNK 4th Baker Mayfield is replaced in Tampa Bay with J.J.\nMcCarthy.\nIt"
+    },
+    {
+      "document": "Michigan sign-stealing scandal news: Latest updates on possible Jim Harbaugh suspension from NCAA cheating investigation",
+      "text": "latest step toward a resolution, Michigan has submitted its response to the Big Ten's notice of discipline. ESPN reported earlier Wednesday that no ruling from the conference is expected until Thursday, as the Big Ten is planning to \"take time to absorb\" what Michigan has to say.\n\nMichigan has sent",
+      "start": 19301,
+      "end": 19599,
+      "document_text": "latest step toward a resolution, Michigan has submitted its response to the Big Ten's notice of discipline.\nESPN reported earlier Wednesday that no ruling from the conference is expected until Thursday, as the Big Ten is planning to \"take time to absorb\" what Michigan has to say.\nMichigan has sent"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 1,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"b6ace407-1\">",
+      "<cite id=\"c1c59ae8-8\">"
+    ],
+    "cited_ids": [
+      "b6ace407-1",
+      "c1c59ae8-8"
+    ],
+    "lenient_cited_ids": [
+      "b6ace407-1",
+      "c1c59ae8-8"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "2024 NFL Mock Draft: Bengals' Joe Burrow gets another playmaker; four QBs go in Round 1, but Pats opt for WR",
+        "text": "202 lbs Projected Team Tampa Bay PROSPECT RNK 21st POSITION RNK 4th Baker Mayfield is replaced in Tampa Bay with J.J. McCarthy. It",
+        "start": 3600,
+        "end": 3730,
+        "document_text": "202 lbs Projected Team Tampa Bay PROSPECT RNK 21st POSITION RNK 4th Baker Mayfield is replaced in Tampa Bay with J.J.\nMcCarthy.\nIt"
+      },
+      {
+        "document": "Michigan sign-stealing scandal news: Latest updates on possible Jim Harbaugh suspension from NCAA cheating investigation",
+        "text": "latest step toward a resolution, Michigan has submitted its response to the Big Ten's notice of discipline. ESPN reported earlier Wednesday that no ruling from the conference is expected until Thursday, as the Big Ten is planning to \"take time to absorb\" what Michigan has to say.\n\nMichigan has sent",
+        "start": 19301,
+        "end": 19599,
+        "document_text": "latest step toward a resolution, Michigan has submitted its response to the Big Ten's notice of discipline.\nESPN reported earlier Wednesday that no ruling from the conference is expected until Thursday, as the Big Ten is planning to \"take time to absorb\" what Michigan has to say.\nMichigan has sent"
+      }
+    ],
+    "cited": [
+      {
+        "id": "b6ace407-1",
+        "tool": "google_search",
+        "docid": "2069",
+        "title": "2024 NFL Mock Draft: Bengals' Joe Burrow gets another playmaker; four QBs go in Round 1, but Pats opt for WR",
+        "url": "https://corpus.local/chunks/2069"
+      },
+      {
+        "id": "c1c59ae8-8",
+        "tool": "google_search",
+        "docid": "2095",
+        "title": "Michigan sign-stealing scandal news: Latest updates on possible Jim Harbaugh suspension from NCAA cheating investigation",
+        "url": "https://corpus.local/chunks/2095"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "b6ace407-1",
+      "c1c59ae8-8"
+    ],
+    "model_calls": 12,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

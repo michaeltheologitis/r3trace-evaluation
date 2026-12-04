@@ -1,0 +1,52 @@
+{
+  "task_id": "390",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 18.227764994022436,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 58565,
+        "completion": 116,
+        "total": 58681
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Investigative Research Agent",
+    "sub_queries": [
+      "['company reducing workforce by 16 percent TechCrunch']",
+      "['company intense labor Polygon TechCrunch legal defeat']",
+      "['company underdog legal confrontation The Verge TechCrunch layoff']"
+    ],
+    "searches": [
+      {
+        "query": "Which company, having faced a legal defeat as reported by TechCrunch, also underwent a period of intense labor as described by Polygon, and is now reducing its workforce by 16% according to another report by TechCrunch, while simultaneously casting itself as the underdog in a separate legal confrontation covered by The Verge?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.01
+      }
+    ],
+    "context_characters": 103271,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

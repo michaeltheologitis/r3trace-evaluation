@@ -1,0 +1,50 @@
+{
+  "task_id": "1697",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 50.382711997954175,
+  "text": "No, there was no discrepancy in the bonus bet amount. Both reports state that new customers are eligible to receive a bonus bet worth up to $1,000 if their first bet loses.\n\nReferences:\n30596: We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to receive up to a $1,000 Bonus Bet if their first bet loses.\n30602: Place a first bet within 30 days and if it loses, receive back the equivalent amount in the form of a Bonus Bet worth up to $1,000 .\n23758: If your first bet loses, Caesars will credit your account with bonus bets in the amount of your wager up to $1,000.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 36300,
+        "completion": 305,
+        "total": 36605
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "📊 Sports Betting Analyst",
+    "sub_queries": [
+      "Caesars Sportsbook Vermont bonus bet vs CBSSports.com offer"
+    ],
+    "searches": [
+      {
+        "query": "Between the Sporting News report on Caesars Sportsbook's promotional offer in Vermont and the CBSSports.com report on Caesars Sportsbook's new customer offer, was there a discrepancy in the bonus bet amount being offered to new customers if their first bet loses?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.005
+      }
+    ],
+    "context_characters": 53397,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"No, there was no discrepancy in the bonus bet amount. Both reports state that new customers are eligible to receive a bonus bet worth up to $1,000 if their first bet loses.\\n\\nReferences:\\n30596: We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to receive up to a $1,000 Bonus Bet if their first bet loses.\\n30602: Place a first bet within 30 days and if it loses, receive back the equivalent amount in the form of a Bonus Bet worth up to $1,000 .\\n23758: If your first bet loses, Caesars will credit your account with bonus bets in the amount of your wager up to $1,000.\",\"lines\":[23758,30596,30602]}"
+}

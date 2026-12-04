@@ -1,0 +1,52 @@
+{
+  "task_id": "1097",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 30.073182123946026,
+  "text": "No. The 'Zee Business' article (identified in the context as ZeeBiz) states that India played against Australia in the 2015 World Cup semi-final, not England (24067, 24068, 12548, 12549). The 'TalkSport' article does state that England faces South Africa in both the Rugby World Cup semi-final and the ODI Cricket World Cup semi-final (34808).\n\nReferences:\n24067, 24068, 12548, 12549 (Zee Business/ZeeBiz claim regarding 2015 opponent)\n34808 (TalkSport claim regarding England's opponents)",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 40944,
+        "completion": 306,
+        "total": 41250
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Fact-Checking Agent",
+    "sub_queries": [
+      "['Zee Business article India vs England 2015 World Cup semi final claim']",
+      "['TalkSport article England vs South Africa Rugby World Cup and ODI Cricket World Cup semi finals']",
+      "['Who did India play in the 2015 Cricket World Cup semi final']"
+    ],
+    "searches": [
+      {
+        "query": "Did the 'Zee Business' article claim that the India national cricket team played against England in the 2015 World Cup semi-final, while the 'TalkSport' article states that the England national teams are facing South Africa in both the Rugby World Cup and the ODI Cricket World Cup semi-finals, indicating different opponents for each country's national teams in their respective semi-final matches?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.029
+      }
+    ],
+    "context_characters": 89465,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"No. The 'Zee Business' article (identified in the context as ZeeBiz) states that India played against Australia in the 2015 World Cup semi-final, not England (24067, 24068, 12548, 12549). The 'TalkSport' article does state that England faces South Africa in both the Rugby World Cup semi-final and the ODI Cricket World Cup semi-final (34808).\\n\\nReferences:\\n24067, 24068, 12548, 12549 (Zee Business/ZeeBiz claim regarding 2015 opponent)\\n34808 (TalkSport claim regarding England's opponents)\",\"lines\":[12548,12549,24067,24068,34808]}"
+}

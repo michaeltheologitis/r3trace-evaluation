@@ -1,0 +1,31 @@
+{
+  "task_id": "2439",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 210.93283142801374,
+  "text": "The individual is Sam Bankman-Fried. He is described as the \"richest person in the world under 30\" who was \"going to spend it to save humanity from extinction\" (438-440). He is currently on trial for \"seven counts of fraud and conspiracy\" (127, 340, 347) and is accused by the prosecution of stealing billions of dollars to buy himself \"wealth, power and influence\" (19, 21, 95, 96, 495). He was also compared to Warren Buffett (910).\n\nReference: 438-440, 127, 340, 347, 19, 21, 95, 96, 495, 910",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 66818,
+        "completion": 184,
+        "total": 67002
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 66818,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried. He is described as the \\\"richest person in the world under 30\\\" who was \\\"going to spend it to save humanity from extinction\\\" (438-440). He is currently on trial for \\\"seven counts of fraud and conspiracy\\\" (127, 340, 347) and is accused by the prosecution of stealing billions of dollars to buy himself \\\"wealth, power and influence\\\" (19, 21, 95, 96, 495). He was also compared to Warren Buffett (910).\\n\\nReference: 438-440, 127, 340, 347, 19, 21, 95, 96, 495, 910\",\"lines\":[9260,9267,9641,9655,16363,16386,16387,40246,40247,40248,40508],\"rag_lines\":[19,21,95,96,127,340,347,438,439,440,495,910]}"
+}

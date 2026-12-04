@@ -1,0 +1,54 @@
+{
+  "task_id": "438",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 60.55475575989112,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 48281,
+        "completion": 117,
+        "total": 48398
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Analyst Agent",
+    "sub_queries": [
+      "Sporting News fantasy football short term entertainment",
+      "The Roar Colby McKercher National Championships performance metrics",
+      "Sporting News fantasy football experience vs The Roar Colby McKercher"
+    ],
+    "searches": [
+      {
+        "query": "Does the Sporting News article suggest that the fantasy football experience is primarily about the opportunity for short-term entertainment, while The Roar | Sports Writers Blog article focuses on Colby McKercher's specific performance metrics at the National Championships?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 90730,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

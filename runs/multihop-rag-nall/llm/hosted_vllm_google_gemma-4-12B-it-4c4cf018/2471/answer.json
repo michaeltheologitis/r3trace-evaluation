@@ -1,0 +1,32 @@
+{
+  "task_id": "2471",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 269.7335048709065,
+  "text": "The company is **Google**.\n\nAccording to the context, Google has been involved in an antitrust case where the prosecution highlighted that it had been destroying its own internal chats to hide discoveries (line 5160). Furthermore, Google's Bard chatbot (the first of its kind) was mentioned in a report that it would be compared to OpenAI's GPT-3.5 (line 1034). Finally, news publishers have accused the company of anticompetitive practices that could harm their revenues (line 1650).\n\nReference:\nLines 5160, 1034, 1650",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 235643,
+        "completion": 135,
+        "total": 235778
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": {
+    "truncated": true,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 235643,
+    "document_tokens_before": 1782669,
+    "document_tokens_after": 227885
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The company is **Google**.\\n\\nAccording to the context, Google has been involved in an antitrust case where the prosecution highlighted that it had been destroying its own internal chats to hide discoveries (line 5160). Furthermore, Google's Bard chatbot (the first of its kind) was mentioned in a report that it would be compared to OpenAI's GPT-3.5 (line 1034). Finally, news publishers have accused the company of anticompetitive practices that could harm their revenues (line 1650).\\n\\nReference:\\nLines 5160, 1034, 1650\",\"lines\":[1034,1650,5160]}"
+}

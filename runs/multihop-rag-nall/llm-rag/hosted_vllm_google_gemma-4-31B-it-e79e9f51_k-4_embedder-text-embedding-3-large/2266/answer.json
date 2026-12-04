@@ -1,0 +1,31 @@
+{
+  "task_id": "2266",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 125.24654576799367,
+  "text": "Based on the provided text, Sam Altman is the individual associated with a vision for AI's future (predicting it will be \"the greatest leap forward of any of the big technological revolutions we’ve had so far\" [line 38]), who was ejected from his CEO role by the board rather than co-founders [line 1], and was suspected of not being completely honest with the board, as the board concluded he \"was not consistently candid in his communications\" [line 2, 26].\n\nReference:\nLines 1, 2, 26, 38",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 1438,
+        "completion": 125,
+        "total": 1563
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 1438,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Based on the provided text, Sam Altman is the individual associated with a vision for AI's future (predicting it will be \\\"the greatest leap forward of any of the big technological revolutions we’ve had so far\\\" [line 38]), who was ejected from his CEO role by the board rather than co-founders [line 1], and was suspected of not being completely honest with the board, as the board concluded he \\\"was not consistently candid in his communications\\\" [line 2, 26].\\n\\nReference:\\nLines 1, 2, 26, 38\",\"lines\":[2721,2738,25823,25824],\"rag_lines\":[1,2,26,38]}"
+}

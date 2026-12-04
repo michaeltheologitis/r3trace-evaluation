@@ -1,0 +1,34 @@
+{
+  "task_id": "2404",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 750.1395486998372,
+  "text": "Based on the provided context, the company is **Google**.\n\n*   **Limited AI model:** Google unveiled a \"lite\" version of its new flagship AI model called Gemini Pro, rather than the full Gemini Ultra (Lines 688-689, 955).\n*   **Android app distribution and in-app payment system issues:** A federal jury decided that Google has an illegal monopoly over Android app distribution and in-app payment systems, and that it illegally tied its Google Play billing system to its app store (Line 2577).\n*   **Harming news publishers' revenues:** A class action lawsuit argues that Google \"siphons off\" news publishers' content, readers, and ad revenue through anticompetitive means, specifically citing AI technologies (SGE and Bard) as worsening the problem (Lines 3-4).\n\n**References:**\nLines 688-689, 955, 2577, 3-4",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 101188,
+        "completion": 210,
+        "total": 101398
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 101188,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Based on the provided context, the company is **Google**.\\n\\n*   **Limited AI model:** Google unveiled a \\\"lite\\\" version of its new flagship AI model called Gemini Pro, rather than the full Gemini Ultra (Lines 688-689, 955).\\n*   **Android app distribution and in-app payment system issues:** A federal jury decided that Google has an illegal monopoly over Android app distribution and in-app payment systems, and that it illegally tied its Google Play billing system to its app store (Line 2577).\\n*   **Harming news publishers' revenues:** A class action lawsuit argues that Google \\\"siphons off\\\" news publishers' content, readers, and ad revenue through anticompetitive means, specifically citing AI technologies (SGE and Bard) as worsening the problem (Lines 3-4).\\n\\n**References:**\\nLines 688-689, 955, 2577, 3-4\",\"lines\":[17924,17925,42971,42972,43318],\"rag_lines\":[3,4,688,689,955,2577]}"
+}

@@ -1,0 +1,315 @@
+{
+  "task_id": "1663",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 1892.4065409310208,
+  "text": "The TechCrunch article (566f20) suggests that Apple restricts browser selection on iPhones, noting that an agreement with Google meant Apple did not allow users to choose their browser during iPhone setup. The Verge articles confirm that Apple enforces uniform terms through its store and payment system (25f386), as Tim Sweeney stated Apple uses these to force developers, OEMs, and carriers to adhere to the same terms while prohibiting competing stores or payment methods. Additionally, The Verge article (da8648) reports that Apple defends its Google Search deal based on both providing a seamless user experience (lack of alternatives) and user privacy.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 9533719,
+        "completion": 54524,
+        "total": 9588243
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "5 things we learned so far about the Google antitrust case",
+      "start": 3555,
+      "end": 3700,
+      "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+      "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+    },
+    {
+      "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "start": 2642,
+      "end": 2887,
+      "text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said.",
+      "document_text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+    },
+    {
+      "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "start": 3944,
+      "end": 4165,
+      "text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said.",
+      "document_text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said."
+    },
+    {
+      "document": "Tim Sweeney on Epic’s victory royale over Google",
+      "start": 10770,
+      "end": 10998,
+      "text": "The thing with Apple is all of their antitrust trickery is internal to the company. They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+      "document_text": "The thing with Apple is all of their antitrust trickery is internal to the company.\nThey use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+    },
+    {
+      "document": "Tim Sweeney on Epic’s victory royale over Google",
+      "start": 11576,
+      "end": 11781,
+      "text": "I think it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute. Thou shalt not have a competing store on iOS and thou shalt not use a competing payment method.",
+      "document_text": "e is... it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute.\nThou shalt not have a competing store on iOS and thou shalt not use a competing payment method."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The TechCrunch article (566f20) suggests that Apple restricts browser selection on iPhones, noting that an agreement with Google meant Apple did not allow users to choose their browser during iPhone setup. The Verge articles confirm that Apple enforces uniform terms through its store and payment system (25f386), as Tim Sweeney stated Apple uses these to force developers, OEMs, and carriers to adhere to the same terms while prohibiting competing stores or payment methods. Additionally, The Verge article (da8648) reports that Apple defends its Google Search deal based on both providing a seamless user experience (lack of alternatives) and user privacy.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "The TechCrunch article (566f20) suggests that Apple restricts browser selection on iPhones,",
+      "start": 0,
+      "end": 91,
+      "documents": [
+        "5 things we learned so far about the Google antitrust case"
+      ],
+      "quotes": [
+        {
+          "document": "5 things we learned so far about the Google antitrust case",
+          "start": 3555,
+          "end": 3700,
+          "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+          "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+        }
+      ]
+    },
+    {
+      "text": "noting that an agreement with Google meant Apple did not allow users to choose their browser during iPhone setup.",
+      "start": 92,
+      "end": 205,
+      "documents": [
+        "5 things we learned so far about the Google antitrust case"
+      ],
+      "quotes": [
+        {
+          "document": "5 things we learned so far about the Google antitrust case",
+          "start": 3555,
+          "end": 3700,
+          "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+          "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+        }
+      ]
+    },
+    {
+      "text": "The Verge articles confirm that Apple enforces uniform terms through its store and payment system (25f386),",
+      "start": 206,
+      "end": 313,
+      "documents": [
+        "Tim Sweeney on Epic’s victory royale over Google"
+      ],
+      "quotes": [
+        {
+          "document": "Tim Sweeney on Epic’s victory royale over Google",
+          "start": 10770,
+          "end": 10998,
+          "text": "The thing with Apple is all of their antitrust trickery is internal to the company. They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+          "document_text": "The thing with Apple is all of their antitrust trickery is internal to the company.\nThey use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+        },
+        {
+          "document": "Tim Sweeney on Epic’s victory royale over Google",
+          "start": 11576,
+          "end": 11781,
+          "text": "I think it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute. Thou shalt not have a competing store on iOS and thou shalt not use a competing payment method.",
+          "document_text": "e is... it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute.\nThou shalt not have a competing store on iOS and thou shalt not use a competing payment method."
+        }
+      ]
+    },
+    {
+      "text": "as Tim Sweeney stated Apple uses these to force developers, OEMs, and carriers to adhere to the same terms while prohibiting competing stores or payment methods.",
+      "start": 314,
+      "end": 475,
+      "documents": [
+        "Tim Sweeney on Epic’s victory royale over Google"
+      ],
+      "quotes": [
+        {
+          "document": "Tim Sweeney on Epic’s victory royale over Google",
+          "start": 10770,
+          "end": 10998,
+          "text": "The thing with Apple is all of their antitrust trickery is internal to the company. They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+          "document_text": "The thing with Apple is all of their antitrust trickery is internal to the company.\nThey use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+        },
+        {
+          "document": "Tim Sweeney on Epic’s victory royale over Google",
+          "start": 11576,
+          "end": 11781,
+          "text": "I think it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute. Thou shalt not have a competing store on iOS and thou shalt not use a competing payment method.",
+          "document_text": "e is... it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute.\nThou shalt not have a competing store on iOS and thou shalt not use a competing payment method."
+        }
+      ]
+    },
+    {
+      "text": "Additionally, The Verge article (da8648) reports that Apple defends its Google Search deal based on both providing a seamless user experience (lack of alternatives) and user privacy.",
+      "start": 476,
+      "end": 658,
+      "documents": [
+        "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’"
+      ],
+      "quotes": [
+        {
+          "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "start": 2642,
+          "end": 2887,
+          "text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said.",
+          "document_text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+        },
+        {
+          "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "start": 3944,
+          "end": 4165,
+          "text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said.",
+          "document_text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "5 things we learned so far about the Google antitrust case",
+      "Meta has a moderation bias problem, not just a ‘bug,’ that’s suppressing Palestinian voices",
+      "Fortnite is the latest game to entice players with a portal to the past",
+      "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "Epic v. Google, explained",
+      "Tim Sweeney on Epic’s victory royale over Google"
+    ],
+    "quotes": [
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 195,
+        "end": 335,
+        "text": "The executive defended Google’s business tactics, including its deal with Apple and other partners to make Google the default search engine.",
+        "document_text": "The executive defended Google’s business tactics, including its deal with Apple and other partners to make Google the default search engine."
+      },
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 1892,
+        "end": 2047,
+        "text": "When questioned on the amount of money Google spends to get first pick of search engines, Pichai said that the decision was made with the consumer in mind.",
+        "document_text": "When questioned on the amount of money Google spends to get first pick of search engines, Pichai said that the decision was made with the consumer in mind."
+      },
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3336,
+        "end": 3446,
+        "text": "As part of its search deal with Apple, Google agreed not to promote Chrome to Safari users, reports Bloomberg.",
+        "document_text": "As part of its search deal with Apple, Google agreed not to promote Chrome to Safari users, reports Bloomberg."
+      },
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3555,
+        "end": 3700,
+        "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+        "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+      },
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3701,
+        "end": 3743,
+        "text": "Google tried to be preinstalled on iPhones",
+        "document_text": "Google tried to be preinstalled on iPhones"
+      },
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3744,
+        "end": 3868,
+        "text": "Pichai admitted to attempting to get Tim Cook to preinstall Google on every iOS device back in 2018, according to The Verge.",
+        "document_text": "Pichai admitted to attempting to get Tim Cook to preinstall Google on every iOS device back in 2018, according to The Verge."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 2642,
+        "end": 2887,
+        "text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said.",
+        "document_text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 3944,
+        "end": 4165,
+        "text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said.",
+        "document_text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said."
+      },
+      {
+        "document": "Epic v. Google, explained",
+        "start": 5662,
+        "end": 5942,
+        "text": "Even though Apple has incredible power over the iPhone, Judge Yvonne Gonzalez Rogers ruled the company didn’t have an unfair monopoly in this case – partly because she decided the relevant market for Fortnite was “digital mobile gaming transactions” rather than, say, iPhone apps.",
+        "document_text": "Even though Apple has incredible power over the iPhone, Judge Yvonne Gonzalez Rogers ruled the company didn’t have an unfair monopoly in this case – partly because she decided the relevant market for Fortnite was “digital mobile gaming transactions” rather than, say, iPhone apps."
+      },
+      {
+        "document": "Epic v. Google, explained",
+        "start": 5943,
+        "end": 6036,
+        "text": "She also decided that Epic violated its developer agreement with Apple and would have to pay.",
+        "document_text": "She also decided that Epic violated its developer agreement with Apple and would have to pay."
+      },
+      {
+        "document": "Epic v. Google, explained",
+        "start": 6037,
+        "end": 6219,
+        "text": "But she also barred Apple from keeping iPhone users in the dark about alternate ways they can pay for apps – and may have even allowed developers to add their own payment mechanisms.",
+        "document_text": "But she also barred Apple from keeping iPhone users in the dark about alternate ways they can pay for apps – and may have even allowed developers to add their own payment mechanisms."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 10770,
+        "end": 10998,
+        "text": "The thing with Apple is all of their antitrust trickery is internal to the company. They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+        "document_text": "The thing with Apple is all of their antitrust trickery is internal to the company.\nThey use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 11576,
+        "end": 11781,
+        "text": "I think it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute. Thou shalt not have a competing store on iOS and thou shalt not use a competing payment method.",
+        "document_text": "e is... it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute.\nThou shalt not have a competing store on iOS and thou shalt not use a competing payment method."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "5 things we learned so far about the Google antitrust case",
+      "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+      "Tim Sweeney on Epic’s victory royale over Google"
+    ],
+    "quotes": [
+      {
+        "document": "5 things we learned so far about the Google antitrust case",
+        "start": 3555,
+        "end": 3700,
+        "text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones.",
+        "document_text": "The agreement also meant that Apple never switched to a Google competitor or allowed users to choose their browser when setting up their iPhones."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 2642,
+        "end": 2887,
+        "text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said.",
+        "document_text": "Cue also argued that the deal was about more than economics and that Apple never seriously considered switching to another provider or building its own search product. “Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+      },
+      {
+        "document": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "start": 3944,
+        "end": 4165,
+        "text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said.",
+        "document_text": "Cue acknowledged that the ISA didn’t allow Apple to offer users a choice of search engines during setup but also said he wouldn’t want to do that anyway. “We try to get people up and running as fast as possible,” he said."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 10770,
+        "end": 10998,
+        "text": "The thing with Apple is all of their antitrust trickery is internal to the company. They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms.",
+        "document_text": "The thing with Apple is all of their antitrust trickery is internal to the company.\nThey use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+      },
+      {
+        "document": "Tim Sweeney on Epic’s victory royale over Google",
+        "start": 11576,
+        "end": 11781,
+        "text": "I think it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute. Thou shalt not have a competing store on iOS and thou shalt not use a competing payment method.",
+        "document_text": "e is... it’s a little bit unfortunate that in a lot of ways Apple’s restrictions on competition are absolute.\nThou shalt not have a competing store on iOS and thou shalt not use a competing payment method."
+      }
+    ]
+  }
+}

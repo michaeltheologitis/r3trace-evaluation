@@ -1,0 +1,31 @@
+{
+  "task_id": "1183",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 240.03286724700592,
+  "text": "The company is Google.\n\nAccording to the context:\n*   **Class action antitrust lawsuit:** A new class action lawsuit was filed against Google and its parent company Alphabet for anticompetitive behavior on behalf of news publishers, alleging that Google \"siphons off\" content and revenue (Lines 1-3, 5).\n*   **Spending billions in 2021:** Google paid $26 billion in 2021 to be everyone's default search engine (Lines 44, 115) and specifically paid $26.3 billion in 2021 to multiple browsers, phones, and platforms, including Apple, Samsung, and Mozilla (Lines 43, 116).\n*   **Releasing a lite version of an AI model:** Google touted its Gemini model but only released a \"lite\" version called Gemini Pro, while the Gemini Ultra model was not released (Lines 527-528).\n\n**References:**\nLines 1, 2, 3, 5, 43, 44, 115, 116, 527, 528.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 32866,
+        "completion": 251,
+        "total": 33117
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 32866,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The company is Google.\\n\\nAccording to the context:\\n*   **Class action antitrust lawsuit:** A new class action lawsuit was filed against Google and its parent company Alphabet for anticompetitive behavior on behalf of news publishers, alleging that Google \\\"siphons off\\\" content and revenue (Lines 1-3, 5).\\n*   **Spending billions in 2021:** Google paid $26 billion in 2021 to be everyone's default search engine (Lines 44, 115) and specifically paid $26.3 billion in 2021 to multiple browsers, phones, and platforms, including Apple, Samsung, and Mozilla (Lines 43, 116).\\n*   **Releasing a lite version of an AI model:** Google touted its Gemini model but only released a \\\"lite\\\" version called Gemini Pro, while the Gemini Ultra model was not released (Lines 527-528).\\n\\n**References:**\\nLines 1, 2, 3, 5, 43, 44, 115, 116, 527, 528.\",\"lines\":[28520,28521,33883,33884,33885,33887,54336,54337,54338],\"rag_lines\":[1,2,3,5,43,44,115,116,527,528]}"
+}

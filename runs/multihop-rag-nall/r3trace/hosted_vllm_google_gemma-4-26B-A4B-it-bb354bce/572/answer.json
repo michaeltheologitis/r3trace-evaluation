@@ -1,0 +1,126 @@
+{
+  "task_id": "572",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 4531.397836515963,
+  "text": "Yes. On 2023-12-06, FOX News - Health reported that time-restricted eating (a form of intermittent fasting) could improve the quality of sleep. This follows the 2023-10-01 report from The Independent - Life and Style which noted that internet sleep tips and tricks are not guaranteed to work and none are foolproof.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 6269012,
+        "completion": 45542,
+        "total": 6314554
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Sleepy tea, counting backwards and dense earplugs: Inside the lives of insomniacs",
+      "start": 1468,
+      "end": 1606,
+      "text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof.",
+      "document_text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof."
+    },
+    {
+      "document": "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’",
+      "start": 6340,
+      "end": 6452,
+      "text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better.",
+      "document_text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes. On 2023-12-06, FOX News - Health reported that time-restricted eating (a form of intermittent fasting) could improve the quality of sleep. This follows the 2023-10-01 report from The Independent - Life and Style which noted that internet sleep tips and tricks are not guaranteed to work and none are foolproof.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "On 2023-12-06, FOX News - Health reported that time-restricted eating (a form of intermittent fasting) could improve the quality of sleep.",
+      "start": 5,
+      "end": 143,
+      "documents": [
+        "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’"
+      ],
+      "quotes": [
+        {
+          "document": "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’",
+          "start": 6340,
+          "end": 6452,
+          "text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better.",
+          "document_text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better."
+        }
+      ]
+    },
+    {
+      "text": "This follows the 2023-10-01 report from The Independent - Life and Style which noted that internet sleep tips and tricks are not guaranteed to work and none are foolproof.",
+      "start": 144,
+      "end": 315,
+      "documents": [
+        "Sleepy tea, counting backwards and dense earplugs: Inside the lives of insomniacs"
+      ],
+      "quotes": [
+        {
+          "document": "Sleepy tea, counting backwards and dense earplugs: Inside the lives of insomniacs",
+          "start": 1468,
+          "end": 1606,
+          "text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof.",
+          "document_text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Sleepy tea, counting backwards and dense earplugs: Inside the lives of insomniacs",
+      "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’"
+    ],
+    "quotes": [
+      {
+        "document": "Sleepy tea, counting backwards and dense earplugs: Inside the lives of insomniacs",
+        "start": 1468,
+        "end": 1606,
+        "text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof.",
+        "document_text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof."
+      },
+      {
+        "document": "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’",
+        "start": 2372,
+        "end": 2624,
+        "text": "This may have special importance for the elderly , as time-restricted eating does not require limitation in calories or change in the diet, but may offer important benefits ranging from metabolic and sleep regulation to potential cognitive improvement.",
+        "document_text": "This may have special importance for the elderly , as time-restricted eating does not require limitation in calories or change in the diet, but may offer important benefits ranging from metabolic and sleep regulation to potential cognitive improvement."
+      },
+      {
+        "document": "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’",
+        "start": 6340,
+        "end": 6452,
+        "text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better.",
+        "document_text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Sleepy tea, counting backwards and dense earplugs: Inside the lives of insomniacs",
+      "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’"
+    ],
+    "quotes": [
+      {
+        "document": "Sleepy tea, counting backwards and dense earplugs: Inside the lives of insomniacs",
+        "start": 1468,
+        "end": 1606,
+        "text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof.",
+        "document_text": "Today, the internet is littered with tips and tricks that promise a sound sleep, but not all of them are effective and none are foolproof."
+      },
+      {
+        "document": "Fasting could reduce signs of Alzheimer’s disease, studies suggest: ‘Profound effects’",
+        "start": 6340,
+        "end": 6452,
+        "text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better.",
+        "document_text": "Time-restricted eating can also improve the quality of sleep, he noted, which can help the brain recover better."
+      }
+    ]
+  }
+}

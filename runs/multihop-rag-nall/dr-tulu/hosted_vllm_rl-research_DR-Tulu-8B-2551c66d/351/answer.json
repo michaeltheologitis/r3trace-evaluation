@@ -1,0 +1,100 @@
+{
+  "task_id": "351",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 30.19150058797095,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/rl-research/DR-Tulu-8B": {
+      "tokens": {
+        "prompt": 20462,
+        "completion": 1169,
+        "total": 21631
+      },
+      "usd": null,
+      "calls": 5
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "text": "off to a good start thus far; two plays, two first downs for Kansas City.\n\n8:39 p.m.: TOUCHDOWN! Love hits Ben Sims for his first career touchdown! Great throw, great catch, and an even better drive. Doesn't get much slicker than that",
+      "start": 8234,
+      "end": 8467,
+      "document_text": "off to a good start thus far; two plays, two first downs for Kansas City.\n8:39 p.m.: TOUCHDOWN!\nLove hits Ben Sims for his first career touchdown!\nGreat throw, great catch, and an even better drive.\nDoesn't get much slicker than that"
+    },
+    {
+      "document": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "text": "off to a good start thus far; two plays, two first downs for Kansas City.\n\n8:39 p.m.: TOUCHDOWN! Love hits Ben Sims for his first career touchdown! Great throw, great catch, and an even better drive. Doesn't get much slicker than that",
+      "start": 8234,
+      "end": 8467,
+      "document_text": "off to a good start thus far; two plays, two first downs for Kansas City.\n8:39 p.m.: TOUCHDOWN!\nLove hits Ben Sims for his first career touchdown!\nGreat throw, great catch, and an even better drive.\nDoesn't get much slicker than that"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 4
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"9197c1c8-0\">",
+      "<cite id=\"5449094c-0\">"
+    ],
+    "cited_ids": [
+      "9197c1c8-0",
+      "5449094c-0"
+    ],
+    "lenient_cited_ids": [
+      "9197c1c8-0",
+      "5449094c-0"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "text": "off to a good start thus far; two plays, two first downs for Kansas City.\n\n8:39 p.m.: TOUCHDOWN! Love hits Ben Sims for his first career touchdown! Great throw, great catch, and an even better drive. Doesn't get much slicker than that",
+        "start": 8234,
+        "end": 8467,
+        "document_text": "off to a good start thus far; two plays, two first downs for Kansas City.\n8:39 p.m.: TOUCHDOWN!\nLove hits Ben Sims for his first career touchdown!\nGreat throw, great catch, and an even better drive.\nDoesn't get much slicker than that"
+      },
+      {
+        "document": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "text": "off to a good start thus far; two plays, two first downs for Kansas City.\n\n8:39 p.m.: TOUCHDOWN! Love hits Ben Sims for his first career touchdown! Great throw, great catch, and an even better drive. Doesn't get much slicker than that",
+        "start": 8234,
+        "end": 8467,
+        "document_text": "off to a good start thus far; two plays, two first downs for Kansas City.\n8:39 p.m.: TOUCHDOWN!\nLove hits Ben Sims for his first career touchdown!\nGreat throw, great catch, and an even better drive.\nDoesn't get much slicker than that"
+      }
+    ],
+    "cited": [
+      {
+        "id": "9197c1c8-0",
+        "tool": "google_search",
+        "docid": "292",
+        "title": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "url": "https://corpus.local/chunks/292"
+      },
+      {
+        "id": "5449094c-0",
+        "tool": "google_search",
+        "docid": "292",
+        "title": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "url": "https://corpus.local/chunks/292"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "5449094c-0",
+      "9197c1c8-0"
+    ],
+    "model_calls": 5,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

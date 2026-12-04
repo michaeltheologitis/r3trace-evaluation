@@ -1,0 +1,50 @@
+{
+  "task_id": "702",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 63.77774192392826,
+  "text": "The Minnesota Vikings are the team that meets these criteria. They were featured in both a CBSSports.com article (referencing Week 13 injuries) and multiple Sporting News articles (covering Monday Night Football, Sunday Night Football, and NFL power rankings). The Vikings recently adjusted their offensive strategy by decreasing their passing play percentage, specifically noting that in Week 4, they did not throw the ball on at least 69% of their snaps, and in a subsequent game, Kirk Cousins \"barely threw the ball\" while the team ran the ball. Additionally, the team has seen similar offensive results with their new quarterback, Joshua Dobbs, as they did with their previous quarterback, Kirk Cousins, due to increased help from the running game and the defense.\n\n**Reference Lines:**\n- 18569 (CBSSports.com article)\n- 7160, 7183, 30387, 34424, 36354, 49488, 22763 (Sporting News articles)\n- 26964 (\"The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores.\")\n- 4089 (\"Kirk Cousins barely threw the ball\")\n- 4094 (\"Week 4 was the first time all year the Vikings DIDN'T throw the ball on at least 69% of their snaps.\")",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 40395,
+        "completion": 460,
+        "total": 40855
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏈 Sports Analytics Agent",
+    "sub_queries": [
+      "Minnesota Vikings offensive results with Josh Dobbs vs Kirk Cousins Sporting News CBSSports"
+    ],
+    "searches": [
+      {
+        "query": "Which NFL team, featured in both CBSSports.com and Sporting News articles, has recently adjusted their offensive strategy by decreasing their passing play percentage and has seen similar offensive results with a new quarterback as they did with their previous one, thanks to contributions from their running game and defense?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 52791,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The Minnesota Vikings are the team that meets these criteria. They were featured in both a CBSSports.com article (referencing Week 13 injuries) and multiple Sporting News articles (covering Monday Night Football, Sunday Night Football, and NFL power rankings). The Vikings recently adjusted their offensive strategy by decreasing their passing play percentage, specifically noting that in Week 4, they did not throw the ball on at least 69% of their snaps, and in a subsequent game, Kirk Cousins \\\"barely threw the ball\\\" while the team ran the ball. Additionally, the team has seen similar offensive results with their new quarterback, Joshua Dobbs, as they did with their previous quarterback, Kirk Cousins, due to increased help from the running game and the defense.\\n\\n**Reference Lines:**\\n- 18569 (CBSSports.com article)\\n- 7160, 7183, 30387, 34424, 36354, 49488, 22763 (Sporting News articles)\\n- 26964 (\\\"The new man on the Vikings, Josh Dobbs, keeps producing the same results they were enjoying offensively with Kirk Cousins, thanks to more help from the running game for Kevin O'Connell and the defense overall under Brian Flores.\\\")\\n- 4089 (\\\"Kirk Cousins barely threw the ball\\\")\\n- 4094 (\\\"Week 4 was the first time all year the Vikings DIDN'T throw the ball on at least 69% of their snaps.\\\")\",\"lines\":[4089,4094,7160,7183,18569,22763,26964,30387,34424,36354,49488]}"
+}

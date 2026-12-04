@@ -1,0 +1,52 @@
+{
+  "task_id": "398",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 20.210430459002964,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 42343,
+        "completion": 141,
+        "total": 42484
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚾ Sports Statistician Agent",
+    "sub_queries": [
+      "['Sporting News Jung Hoo Lee 2022 batting average']",
+      "['Yardbarker Juan Soto batting average 2023']",
+      "['Jung Hoo Lee vs Juan Soto batting average Sporting News Yardbarker']"
+    ],
+    "searches": [
+      {
+        "query": "Did the Sporting News article report a higher batting average for Jung Hoo Lee in 2022 than Yardbarker reported for Juan Soto in the year referenced?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 45318,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

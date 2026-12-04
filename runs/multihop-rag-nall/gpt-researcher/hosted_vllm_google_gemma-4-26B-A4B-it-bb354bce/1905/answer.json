@@ -1,0 +1,52 @@
+{
+  "task_id": "1905",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 18.015999831957743,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 48180,
+        "completion": 158,
+        "total": 48338
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🎲 Sports Betting Analyst Agent",
+    "sub_queries": [
+      "Sporting News sportsbooks with welcome bonuses and NBA Rookie of the Year odds",
+      "sportsbooks that modify betting lines for injuries and roster changes according to Sporting News",
+      "how sportsbooks adjust odds to manage liability and tighten NBA ROTY lines Sporting News"
+    ],
+    "searches": [
+      {
+        "query": "What are the entities that, according to Sporting News, not only offer welcome bonuses with specific requirements but also modify their betting lines in response to events like injuries or roster changes, and tighten NBA Rookie of the Year odds, all while adjusting odds to manage their liability when heavy betting occurs on a particular team or individual?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.027
+      }
+    ],
+    "context_characters": 91175,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

@@ -1,0 +1,65 @@
+{
+  "task_id": "537",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 315.70141291304026,
+  "text": "The narrative that involves a family entangled in a murder scenario is found in the **'Polygon' article** detailing every movie and show coming to Netflix in November. Specifically, the article features the Netflix series **\"A Nearly Normal Family,\"** which is described as a story where the world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other. <cite id=\"bc6bba67-1\">The world of",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 169244,
+        "completion": 19188,
+        "total": 188432
+      },
+      "usd": null,
+      "calls": 15
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "answer_agent",
+    "stopped_reason": "max_tokens",
+    "tool_calls": {
+      "google_search": 10
+    },
+    "tool_calls_over_limit": 3,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"bc6bba67-1\">"
+    ],
+    "cited_ids": [],
+    "lenient_cited_ids": [
+      "bc6bba67-1"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Every movie and show coming to Netflix in November",
+        "text": ". 24\n\nA Nearly Normal Family (Netflix Series)\n\nFrom Netflix: The world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other.\n\nDOI BOY (Netflix Film)\n\nFrom Netflix: A refugee builds a new identity as a sex worker in Thailand and gets caught",
+        "start": 16773,
+        "end": 17091,
+        "document_text": ".\n24\nA Nearly Normal Family (Netflix Series)\nFrom Netflix: The world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other.\nDOI BOY (Netflix Film)\nFrom Netflix: A refugee builds a new identity as a sex worker in Thailand and gets caught"
+      }
+    ],
+    "cited": [
+      {
+        "id": "bc6bba67-1",
+        "tool": "google_search",
+        "docid": "4195",
+        "title": "Every movie and show coming to Netflix in November",
+        "url": "https://corpus.local/chunks/4195"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "bc6bba67-1"
+    ],
+    "model_calls": 15,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"The narrative that involves a family entangled in a murder scenario is found in the **'Polygon' article** detailing every movie and show coming to Netflix in November. Specifically, the article features the Netflix series **\\\"A Nearly Normal Family,\\\"** which is described as a story where the world of a seemingly perfect family shatters when a shocking murder proves that they’re willing to make desperate moves to protect each other. <cite id=\\\"bc6bba67-1\\\">The world of\",\"lines\":[]}"
+}

@@ -1,0 +1,50 @@
+{
+  "task_id": "276",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 48.80384101695381,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 24480,
+        "completion": 142,
+        "total": 24622
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Legal & Tech Policy Agent",
+    "sub_queries": [
+      "comparison of Google's influence on internet stakeholders in The Age The Verge and TechCrunch articles"
+    ],
+    "searches": [
+      {
+        "query": "After The Age reported on October 22, 2023, that Google manipulates Search to maximize ad revenue, and The Verge noted changes in the internet's appearance due to Google's efforts to make it easier to navigate, did TechCrunch's December 15, 2023, article on a class action antitrust suit against Google suggest a consistent or inconsistent portrayal of Google's influence on the internet and its stakeholders?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.017
+      }
+    ],
+    "context_characters": 42046,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

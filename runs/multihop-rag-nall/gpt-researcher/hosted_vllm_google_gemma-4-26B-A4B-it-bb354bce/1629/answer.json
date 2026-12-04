@@ -1,0 +1,52 @@
+{
+  "task_id": "1629",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 19.630352864973247,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 41477,
+        "completion": 113,
+        "total": 41590
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Fact-Check & Research Agent",
+    "sub_queries": [
+      "Polygon Microsoft Xbox controller Bluetooth connectivity report date",
+      "Engadget Steam Deck OLED Bluetooth functionality improvements discussion date",
+      "when did Polygon report on Xbox controller Bluetooth versus Engadget Steam Deck OLED Bluetooth"
+    ],
+    "searches": [
+      {
+        "query": "Did Polygon report on the Bluetooth connectivity of the Microsoft Xbox controller before Engadget discussed the Bluetooth functionality improvements in the Steam Deck OLED?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.004
+      }
+    ],
+    "context_characters": 90202,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

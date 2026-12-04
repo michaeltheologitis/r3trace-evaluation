@@ -1,0 +1,34 @@
+{
+  "task_id": "1285",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 111.98477384494618,
+  "text": "Sam Bankman-Fried is the individual described:\n\n*   He is on trial for seven counts of wire fraud and conspiracy [101, 126, 197].\n*   The government claimed that Bankman-Fried used Caroline Ellison, the CEO of Alameda Research, as a front to gain \"secret access\" to customer money [6].\n*   Regarding a financial discrepancy, Bankman-Fried did not know what the \"fiat@ftx\" account was until October 2022, and he admitted he had been told about the missing $8 billion after Judge Lewis Kaplan intervened to ask him about it [766, 1007].\n*   He is accused of using misappropriated FTX customer deposits to buy real estate for himself and make personal investments [35, 710].\n\nReferences: [6, 35, 766, 1007, 101, 126, 197]",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 100637,
+        "completion": 788,
+        "total": 101425
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 100637,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried is the individual described:\\n\\n*   He is on trial for seven counts of wire fraud and conspiracy [101, 126, 197].\\n*   The government claimed that Bankman-Fried used Caroline Ellison, the CEO of Alameda Research, as a front to gain \\\"secret access\\\" to customer money [6].\\n*   Regarding a financial discrepancy, Bankman-Fried did not know what the \\\"fiat@ftx\\\" account was until October 2022, and he admitted he had been told about the missing $8 billion after Judge Lewis Kaplan intervened to ask him about it [766, 1007].\\n*   He is accused of using misappropriated FTX customer deposits to buy real estate for himself and make personal investments [35, 710].\\n\\nReferences: [6, 35, 766, 1007, 101, 126, 197]\",\"lines\":[7969,7981,13405,16525,34489,43931,44806,57860],\"rag_lines\":[6,35,101,126,197,710,766,1007]}"
+}

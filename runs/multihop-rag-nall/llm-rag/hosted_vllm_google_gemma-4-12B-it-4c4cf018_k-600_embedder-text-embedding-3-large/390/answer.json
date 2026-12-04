@@ -1,0 +1,34 @@
+{
+  "task_id": "390",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 1234.6014978699386,
+  "text": "Epic Games is the company described.\n\nAccording to the context:\n*   **Legal defeat as reported by TechCrunch:** TechCrunch reported on the \"Epic v. Google\" case, noting that \"Epic lost its antitrust battle with Apple\" (Lines 1283, 1284, 1285) and \"Epic lost its antitrust battle with Apple\" (Line 261).\n*   **Period of intense labor as described by Polygon:** Polygon described the developers of \"Jedi: Survivor\" (an Epic-published game) as working through \"the kinetic set-pieces that remind you of the serials Star Wars was originally inspired by\" (Line 4319).\n*   **Reducing its workforce by 16% according to another report by TechCrunch:** TechCrunch reported that Epic Games \"announced on September 28 that the Fortnite maker is laying off 16% of its workforce, amounting to 870 people\" (Lines 34-35).\n*   **Casting itself as the underdog in a separate legal confrontation covered by The Verge:** The Verge reported that in the lawsuit against Google, Epic was able to \"paint a black-and-white picture of good and evil with itself as the clear underdog\" (Line 1334).\n\n**Reference:**\nLines 34-35, 1283-1285, 1334, 4319.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 205075,
+        "completion": 312,
+        "total": 205387
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 205075,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Epic Games is the company described.\\n\\nAccording to the context:\\n*   **Legal defeat as reported by TechCrunch:** TechCrunch reported on the \\\"Epic v. Google\\\" case, noting that \\\"Epic lost its antitrust battle with Apple\\\" (Lines 1283, 1284, 1285) and \\\"Epic lost its antitrust battle with Apple\\\" (Line 261).\\n*   **Period of intense labor as described by Polygon:** Polygon described the developers of \\\"Jedi: Survivor\\\" (an Epic-published game) as working through \\\"the kinetic set-pieces that remind you of the serials Star Wars was originally inspired by\\\" (Line 4319).\\n*   **Reducing its workforce by 16% according to another report by TechCrunch:** TechCrunch reported that Epic Games \\\"announced on September 28 that the Fortnite maker is laying off 16% of its workforce, amounting to 870 people\\\" (Lines 34-35).\\n*   **Casting itself as the underdog in a separate legal confrontation covered by The Verge:** The Verge reported that in the lawsuit against Google, Epic was able to \\\"paint a black-and-white picture of good and evil with itself as the clear underdog\\\" (Line 1334).\\n\\n**Reference:**\\nLines 34-35, 1283-1285, 1334, 4319.\",\"lines\":[10855,26194,26195,26196,53661,55907,56123,56124],\"rag_lines\":[34,35,261,1283,1284,1285,1334,4319]}"
+}

@@ -1,0 +1,34 @@
+{
+  "task_id": "2041",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 1230.8203564600553,
+  "text": "The individual is Sam Bankman-Fried. He was reported as the richest person under 30 who intended to use his wealth to save humanity from extinction (549, 650). The prosecution alleged that he stole billions of dollars to facilitate his lifestyle and influence (3, 56), and he was mentioned in The Verge for advising a trader on withdrawal limits (not found in context—this part of the query is not answerable).\n\nReference:\n549: He was the richest person in the world under 30 [and] he was going to spend it to save humanity from extinction,” he said.\n650: [CHUNK 500 | Founders, are events useful?]\n3: What followed was a roughly 30-minute story that repeatedly emphasized how Bankman-Fried allegedly stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets.\n56: Not a crypto “boy” genius, as so many in the media (Fortune included) have written, but a “man” who “stole billions of dollars from thousands of victims,” Rehn said.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 202304,
+        "completion": 241,
+        "total": 202545
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 202304,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried. He was reported as the richest person under 30 who intended to use his wealth to save humanity from extinction (549, 650). The prosecution alleged that he stole billions of dollars to facilitate his lifestyle and influence (3, 56), and he was mentioned in The Verge for advising a trader on withdrawal limits (not found in context—this part of the query is not answerable).\\n\\nReference:\\n549: He was the richest person in the world under 30 [and] he was going to spend it to save humanity from extinction,” he said.\\n650: [CHUNK 500 | Founders, are events useful?]\\n3: What followed was a roughly 30-minute story that repeatedly emphasized how Bankman-Fried allegedly stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets.\\n56: Not a crypto “boy” genius, as so many in the media (Fortune included) have written, but a “man” who “stole billions of dollars from thousands of victims,” Rehn said.\",\"lines\":[17251,32051,32057,40659],\"rag_lines\":[3,56,549,650]}"
+}

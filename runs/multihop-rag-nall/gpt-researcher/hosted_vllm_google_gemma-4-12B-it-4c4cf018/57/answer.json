@@ -1,0 +1,52 @@
+{
+  "task_id": "57",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 32.1702140920097,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 47967,
+        "completion": 137,
+        "total": 48104
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Investigative Journalist Agent",
+    "sub_queries": [
+      "Sporting News Caesars Sportsbook Vermont promo September 26 2023",
+      "CBSSports.com Caesars Sportsbook new customer offer October 13 2023",
+      "Caesars Sportsbook Vermont promotion inconsistency Sporting News vs CBSSports"
+    ],
+    "searches": [
+      {
+        "query": "Was there inconsistency in the promotional offers reported by Sporting News on September 26, 2023, regarding the Caesars Sportsbook promo for new sign-ups in Vermont, and by CBSSports.com on October 13, 2023, about the Caesars Sportsbook offer for new customers?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.007
+      }
+    ],
+    "context_characters": 90057,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

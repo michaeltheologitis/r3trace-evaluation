@@ -1,0 +1,280 @@
+{
+  "task_id": "245",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 5333.608297419952,
+  "text": "There is a discrepancy in how the documents report participation. The Sporting News article (Document ID: fef1b3) specifically expects T.J. Hockenson to play in the Vikings' game against the Raiders, and a separate Sporting News report (Document ID: b1bea2) confirms he played in a Sunday Night Football game against the Broncos. In contrast, The Guardian (Document ID: d204aa) reports that Cyril Baille and Jonathan Danty both started in the match against Italy, with Baille noted to have returned from injury.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 13051187,
+        "completion": 47954,
+        "total": 13099141
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+      "start": 4908,
+      "end": 4943,
+      "text": "2 T.J. Hockenson, Vikings @ Raiders",
+      "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+    },
+    {
+      "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "start": 8093,
+      "end": 8257,
+      "text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning.",
+      "document_text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning."
+    },
+    {
+      "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "start": 9263,
+      "end": 9426,
+      "text": "9:06 p.m.: Joshua Dobbs has some magic in him. In a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2.",
+      "document_text": "9:06 p.m.: Joshua Dobbs has some magic in him.\nIn a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2."
+    },
+    {
+      "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+      "start": 2472,
+      "end": 2636,
+      "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+      "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+    }
+  ],
+  "claims": [
+    {
+      "text": "There is a discrepancy in how the documents report participation.",
+      "start": 0,
+      "end": 65,
+      "documents": [
+        "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+          "start": 4908,
+          "end": 4943,
+          "text": "2 T.J. Hockenson, Vikings @ Raiders",
+          "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+        },
+        {
+          "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+          "start": 8093,
+          "end": 8257,
+          "text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning.",
+          "document_text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning."
+        },
+        {
+          "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+          "start": 9263,
+          "end": 9426,
+          "text": "9:06 p.m.: Joshua Dobbs has some magic in him. In a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2.",
+          "document_text": "9:06 p.m.: Joshua Dobbs has some magic in him.\nIn a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2."
+        },
+        {
+          "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+          "start": 2472,
+          "end": 2636,
+          "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+          "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+        }
+      ]
+    },
+    {
+      "text": "The Sporting News article (Document ID: fef1b3) specifically expects T.J. Hockenson to play in the Vikings' game against the Raiders",
+      "start": 66,
+      "end": 198,
+      "documents": [
+        "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+          "start": 4908,
+          "end": 4943,
+          "text": "2 T.J. Hockenson, Vikings @ Raiders",
+          "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+        }
+      ]
+    },
+    {
+      "text": "a separate Sporting News report (Document ID: b1bea2) confirms he played in a Sunday Night Football game against the Broncos.",
+      "start": 204,
+      "end": 329,
+      "documents": [
+        "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game"
+      ],
+      "quotes": [
+        {
+          "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+          "start": 8093,
+          "end": 8257,
+          "text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning.",
+          "document_text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning."
+        },
+        {
+          "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+          "start": 9263,
+          "end": 9426,
+          "text": "9:06 p.m.: Joshua Dobbs has some magic in him. In a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2.",
+          "document_text": "9:06 p.m.: Joshua Dobbs has some magic in him.\nIn a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2."
+        }
+      ]
+    },
+    {
+      "text": "In contrast, The Guardian (Document ID: d204aa) reports that Cyril Baille and Jonathan Danty both started in the match against Italy",
+      "start": 330,
+      "end": 462,
+      "documents": [
+        "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+      ],
+      "quotes": [
+        {
+          "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+          "start": 2472,
+          "end": 2636,
+          "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+          "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+        }
+      ]
+    },
+    {
+      "text": "with Baille noted to have returned from injury.",
+      "start": 464,
+      "end": 511,
+      "documents": [
+        "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+      ],
+      "quotes": [
+        {
+          "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+          "start": 2472,
+          "end": 2636,
+          "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+          "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+      "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+      "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "start": 1423,
+        "end": 1618,
+        "text": "As usual, Travis Kelce (vs. Bills in Week 14) tops our rankings, but T.J. Hockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs. Jaguars), and Dalton Kincaid (@ Chiefs) aren't far behind.",
+        "document_text": "As usual, Travis Kelce (vs.\nBills in Week 14) tops our rankings, but T.J.\nHockenson (@ Raiders), Sam LaPorta (@ Bears), David Njoku (vs.\nJaguars), and Dalton Kincaid (@ Chiefs) aren't far behind."
+      },
+      {
+        "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "start": 4908,
+        "end": 4943,
+        "text": "2 T.J. Hockenson, Vikings @ Raiders",
+        "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+      },
+      {
+        "document": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "start": 4814,
+        "end": 4867,
+        "text": "Hockenson goes up and gets Dobbs' pass for the score.",
+        "document_text": "Hockenson goes up and gets Dobbs' pass for the score."
+      },
+      {
+        "document": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "start": 4892,
+        "end": 4945,
+        "text": "The first TD of the game is a Dobbs dot to Hockenson!",
+        "document_text": "The first TD of the game is a Dobbs dot to Hockenson!"
+      },
+      {
+        "document": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "start": 8801,
+        "end": 8875,
+        "text": "Kevin O'Connell goes for it on 4th & 7, but Hockenson only gets six yards.",
+        "document_text": "Kevin O'Connell goes for it on 4th & 7, but Hockenson only gets six yards."
+      },
+      {
+        "document": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "start": 10051,
+        "end": 10110,
+        "text": "Kyler Gordon is called for interfering with T.J. Hockenson.",
+        "document_text": "Kyler Gordon is called for interfering with T.J.\nHockenson."
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 8093,
+        "end": 8257,
+        "text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning.",
+        "document_text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning."
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 9263,
+        "end": 9426,
+        "text": "9:06 p.m.: Joshua Dobbs has some magic in him. In a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2.",
+        "document_text": "9:06 p.m.: Joshua Dobbs has some magic in him.\nIn a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2."
+      },
+      {
+        "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+        "start": 2472,
+        "end": 2636,
+        "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+        "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+      "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "Damien Penaud leads historic rout of Italy as France confirm progress in style"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football TE PPR Rankings Week 14: Who to start, best sleepers at tight end",
+        "start": 4908,
+        "end": 4943,
+        "text": "2 T.J. Hockenson, Vikings @ Raiders",
+        "document_text": "2 T.J.\nHockenson, Vikings @ Raiders"
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 8093,
+        "end": 8257,
+        "text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning.",
+        "document_text": "9:24 p.m.: Joshua Dobbs connected on a 17-yard pass to Jordan Addison and a 10-yard pass to TJ Hockenson to bring Minnesota to its own 48 at the two-minute warning."
+      },
+      {
+        "document": "Vikings vs. Broncos live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "start": 9263,
+        "end": 9426,
+        "text": "9:06 p.m.: Joshua Dobbs has some magic in him. In a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2.",
+        "document_text": "9:06 p.m.: Joshua Dobbs has some magic in him.\nIn a cloud of smoke in the pocket, Dobbs found TE TJ Hockenson on a 29-yard gain to pick up a first down on 3rd & 2."
+      },
+      {
+        "document": "Damien Penaud leads historic rout of Italy as France confirm progress in style",
+        "start": 2472,
+        "end": 2636,
+        "text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy.",
+        "document_text": "But the prop Cyril Baille had returned from injury in the thrashing of Namibia, along with the estimable Jonathan Danty in midfield, and both started against Italy."
+      }
+    ]
+  },
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"There is a discrepancy in how the documents report participation. The Sporting News article (Document ID: fef1b3) specifically expects T.J. Hockenson to play in the Vikings' game against the Raiders, and a separate Sporting News report (Document ID: b1bea2) confirms he played in a Sunday Night Football game against the Broncos. In contrast, The Guardian (Document ID: d204aa) reports that Cyril Baille and Jonathan Danty both started in the match against Italy, with Baille noted to have returned from injury.\",\"lines\":[]}"
+}

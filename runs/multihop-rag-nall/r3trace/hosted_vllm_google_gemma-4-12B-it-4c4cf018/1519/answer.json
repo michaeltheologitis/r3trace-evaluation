@@ -1,0 +1,189 @@
+{
+  "task_id": "1519",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 2179.4604147559994,
+  "text": "No, the percentage changes do not match. The article from Globes English | Israel Business Arena reported an 80% decline in the market capitalization of Group Psagot for Finance and Investments. In contrast, The Age reported that the Dow Jones rose 0.4 per cent and the Nasdaq composite gained 1.4 per cent.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 8968714,
+        "completion": 22194,
+        "total": 8990908
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+      "start": 2344,
+      "end": 2439,
+      "text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far.",
+      "document_text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far."
+    },
+    {
+      "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+      "start": 2440,
+      "end": 2504,
+      "text": "The Nasdaq composite led the market with a gain of 1.4 per cent.",
+      "document_text": "The Nasdaq composite led the market with a gain of 1.4 per cent."
+    },
+    {
+      "document": "Psagot worth 80% less since Rani Zim bought it",
+      "start": 652,
+      "end": 908,
+      "text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition.",
+      "document_text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition."
+    }
+  ],
+  "claims": [
+    {
+      "text": "No, the percentage changes do not match.",
+      "start": 0,
+      "end": 40,
+      "documents": [
+        "ASX set to open higher as Wall Street rebounds; $A rises",
+        "Psagot worth 80% less since Rani Zim bought it"
+      ],
+      "quotes": [
+        {
+          "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+          "start": 2344,
+          "end": 2439,
+          "text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far.",
+          "document_text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far."
+        },
+        {
+          "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+          "start": 2440,
+          "end": 2504,
+          "text": "The Nasdaq composite led the market with a gain of 1.4 per cent.",
+          "document_text": "The Nasdaq composite led the market with a gain of 1.4 per cent."
+        },
+        {
+          "document": "Psagot worth 80% less since Rani Zim bought it",
+          "start": 652,
+          "end": 908,
+          "text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition.",
+          "document_text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition."
+        }
+      ]
+    },
+    {
+      "text": "The article from Globes English | Israel Business Arena reported an 80% decline in the market capitalization of Group Psagot for Finance and Investments.",
+      "start": 41,
+      "end": 194,
+      "documents": [
+        "Psagot worth 80% less since Rani Zim bought it"
+      ],
+      "quotes": [
+        {
+          "document": "Psagot worth 80% less since Rani Zim bought it",
+          "start": 652,
+          "end": 908,
+          "text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition.",
+          "document_text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition."
+        }
+      ]
+    },
+    {
+      "text": "In contrast, The Age reported that the Dow Jones rose 0.4 per cent",
+      "start": 195,
+      "end": 261,
+      "documents": [
+        "ASX set to open higher as Wall Street rebounds; $A rises"
+      ],
+      "quotes": [
+        {
+          "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+          "start": 2344,
+          "end": 2439,
+          "text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far.",
+          "document_text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far."
+        }
+      ]
+    },
+    {
+      "text": "and the Nasdaq composite gained 1.4 per cent.",
+      "start": 262,
+      "end": 307,
+      "documents": [
+        "ASX set to open higher as Wall Street rebounds; $A rises"
+      ],
+      "quotes": [
+        {
+          "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+          "start": 2440,
+          "end": 2504,
+          "text": "The Nasdaq composite led the market with a gain of 1.4 per cent.",
+          "document_text": "The Nasdaq composite led the market with a gain of 1.4 per cent."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "ASX set to open higher as Wall Street rebounds; $A rises",
+      "Psagot worth 80% less since Rani Zim bought it"
+    ],
+    "quotes": [
+      {
+        "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+        "start": 2344,
+        "end": 2439,
+        "text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far.",
+        "document_text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far."
+      },
+      {
+        "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+        "start": 2440,
+        "end": 2504,
+        "text": "The Nasdaq composite led the market with a gain of 1.4 per cent.",
+        "document_text": "The Nasdaq composite led the market with a gain of 1.4 per cent."
+      },
+      {
+        "document": "Psagot worth 80% less since Rani Zim bought it",
+        "start": 652,
+        "end": 908,
+        "text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition.",
+        "document_text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "ASX set to open higher as Wall Street rebounds; $A rises",
+      "Psagot worth 80% less since Rani Zim bought it"
+    ],
+    "quotes": [
+      {
+        "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+        "start": 2344,
+        "end": 2439,
+        "text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far.",
+        "document_text": "The Dow Jones rose 0.4 per cent, a day after erasing the last of its gains for the year so far."
+      },
+      {
+        "document": "ASX set to open higher as Wall Street rebounds; $A rises",
+        "start": 2440,
+        "end": 2504,
+        "text": "The Nasdaq composite led the market with a gain of 1.4 per cent.",
+        "document_text": "The Nasdaq composite led the market with a gain of 1.4 per cent."
+      },
+      {
+        "document": "Psagot worth 80% less since Rani Zim bought it",
+        "start": 652,
+        "end": 908,
+        "text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition.",
+        "document_text": "Group Psagot for Finance and Investments (TASE: GPST), which holds the investment house that was once the biggest in Israel, has a market cap of just NIS 97 million, after a 75% decline in its share price in the past year, and an 80% since the acquisition."
+      }
+    ]
+  },
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"No, the percentage changes do not match. The article from Globes English | Israel Business Arena reported an 80% decline in the market capitalization of Group Psagot for Finance and Investments. In contrast, The Age reported that the Dow Jones rose 0.4 per cent and the Nasdaq composite gained 1.4 per cent.\",\"lines\":[]}"
+}

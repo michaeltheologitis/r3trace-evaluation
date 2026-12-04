@@ -1,0 +1,31 @@
+{
+  "task_id": "123",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 65.24464198306669,
+  "text": "The individual is Sam Bankman-Fried, the former CEO and founder of FTX. He is alleged to have orchestrated fraud by diverting customer funds for personal gain, and his testimony included instances where he was questioned about financial discrepancies, such as the $8 billion hole, which he later seemed to deny (Lines 2, 174, 217, 341, 785, 985). Furthermore, he reportedly told investors that he planned to have a board composed of experts without including investors as directors (Lines 280, 723).\n\nReferences:\n*   Lines 2, 56, 126, 173, 174 (Allegations of fraud and misappropriation of funds)\n*   Lines 785-792, 985-986 (Information about being informed of financial discrepancies)\n*   Line 217 (Using misappropriated customer deposits for personal real estate and investments)\n*   Line 280 (Mention of planning a board with experts)\n*   Lines 19, 63, 100, 1118, 1331, 1600 (Mention of sources like Fortune, CNBC, The Verge, and TechCrunch related to his public persona and trial)",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 66464,
+        "completion": 765,
+        "total": 67229
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 66464,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried, the former CEO and founder of FTX. He is alleged to have orchestrated fraud by diverting customer funds for personal gain, and his testimony included instances where he was questioned about financial discrepancies, such as the $8 billion hole, which he later seemed to deny (Lines 2, 174, 217, 341, 785, 985). Furthermore, he reportedly told investors that he planned to have a board composed of experts without including investors as directors (Lines 280, 723).\\n\\nReferences:\\n*   Lines 2, 56, 126, 173, 174 (Allegations of fraud and misappropriation of funds)\\n*   Lines 785-792, 985-986 (Information about being informed of financial discrepancies)\\n*   Line 217 (Using misappropriated customer deposits for personal real estate and investments)\\n*   Line 280 (Mention of planning a board with experts)\\n*   Lines 19, 63, 100, 1118, 1331, 1600 (Mention of sources like Fortune, CNBC, The Verge, and TechCrunch related to his public persona and trial)\",\"lines\":[3873,9585,11648,14997,14998,14999,15000,15001,15002,15003,15004,15029,18507,21422,33063,33064,33065,33076,33082,36383,36393,36394,37716,37733,43457],\"rag_lines\":[2,19,56,63,100,126,173,174,217,280,341,723,785,786,787,788,789,790,791,792,985,986,1118,1331,1600]}"
+}

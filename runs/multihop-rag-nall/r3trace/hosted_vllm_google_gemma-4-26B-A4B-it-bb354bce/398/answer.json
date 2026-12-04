@@ -1,0 +1,125 @@
+{
+  "task_id": "398",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 528.56998439903,
+  "text": "Yes, the Sporting News article reported a higher batting average for Jung Hoo Lee in 2022 (.349) than the Yardbarker article reported for Juan Soto in 2023 (.275).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 6509203,
+        "completion": 20448,
+        "total": 6529651
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+      "start": 14741,
+      "end": 14870,
+      "text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs.",
+      "document_text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs."
+    },
+    {
+      "document": "Top 25 MLB offseason trade candidates",
+      "start": 2340,
+      "end": 2447,
+      "text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year.",
+      "document_text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes, the Sporting News article reported a higher batting average for Jung Hoo Lee in 2022 (.349) than the Yardbarker article reported for Juan Soto in 2023 (.275).\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "Yes, the Sporting News article reported a higher batting average for Jung Hoo Lee in 2022 (.349) than the Yardbarker article reported for Juan Soto in 2023 (.275).",
+      "start": 0,
+      "end": 163,
+      "documents": [
+        "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+        "Top 25 MLB offseason trade candidates"
+      ],
+      "quotes": [
+        {
+          "document": "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+          "start": 14741,
+          "end": 14870,
+          "text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs.",
+          "document_text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs."
+        },
+        {
+          "document": "Top 25 MLB offseason trade candidates",
+          "start": 2340,
+          "end": 2447,
+          "text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year.",
+          "document_text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "MLB free agency tracker: Live updates on news, rumors, signings and trades after 2023 Winter Meetings",
+      "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+      "Top 25 MLB offseason trade candidates"
+    ],
+    "quotes": [
+      {
+        "document": "MLB free agency tracker: Live updates on news, rumors, signings and trades after 2023 Winter Meetings",
+        "start": 14677,
+        "end": 14889,
+        "text": "The Giants have struggled to land big-name free agents over the last two offseasons, but they reeled in a pretty significant fish on Tuesday by inking Korean outfielder Jung-Hoo Lee to a six-year, $113M contract.",
+        "document_text": "The Giants have struggled to land big-name free agents over the last two offseasons, but they reeled in a pretty significant fish on Tuesday by inking Korean outfielder Jung-Hoo Lee to a six-year, $113M contract."
+      },
+      {
+        "document": "MLB free agency tracker: Live updates on news, rumors, signings and trades after 2023 Winter Meetings",
+        "start": 14918,
+        "end": 15001,
+        "text": "Lee is just 25 and was an on-base machine in Korea, batting .340 in his KBO career.",
+        "document_text": "Lee is just 25 and was an on-base machine in Korea, batting .340 in his KBO career."
+      },
+      {
+        "document": "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+        "start": 14741,
+        "end": 14870,
+        "text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs.",
+        "document_text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs."
+      },
+      {
+        "document": "Top 25 MLB offseason trade candidates",
+        "start": 2340,
+        "end": 2447,
+        "text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year.",
+        "document_text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+      "Top 25 MLB offseason trade candidates"
+    ],
+    "quotes": [
+      {
+        "document": "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+        "start": 14741,
+        "end": 14870,
+        "text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs.",
+        "document_text": "Lee was hampered by injury in 2023 but slashed .349/.421/.575 in 2022 with 36 doubles, 10 triples and a career-best 23 home runs."
+      },
+      {
+        "document": "Top 25 MLB offseason trade candidates",
+        "start": 2340,
+        "end": 2447,
+        "text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year.",
+        "document_text": "Soto overcame a relatively slow start (by his standards) to hit .275/.410/.519 with 35 home runs this year."
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "1943",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 103.94188313209452,
+  "text": "Based on the provided text, the company is Google. \n\nGoogle spent $26.3 billion in 2021 to make itself the default search engine across platforms (lines 9, 14, 38), a fact reported by The Verge (line 14). Additionally, Google is accused by news publisher Helena World Chronicle of using anticompetitive means to \"siphon off\" readers and ad revenue, which \"starves the free press\" and results in the loss of \"billions of dollars\" (lines 48, 50).\n\n(Note: The provided context does not mention TechCrunch).\n\nReference: lines 9, 14, 48, 50",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 3453,
+        "completion": 152,
+        "total": 3605
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 3453,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Based on the provided text, the company is Google. \\n\\nGoogle spent $26.3 billion in 2021 to make itself the default search engine across platforms (lines 9, 14, 38), a fact reported by The Verge (line 14). Additionally, Google is accused by news publisher Helena World Chronicle of using anticompetitive means to \\\"siphon off\\\" readers and ad revenue, which \\\"starves the free press\\\" and results in the loss of \\\"billions of dollars\\\" (lines 48, 50).\\n\\n(Note: The provided context does not mention TechCrunch).\\n\\nReference: lines 9, 14, 48, 50\",\"lines\":[10573,10575,13073,13075,24839],\"rag_lines\":[9,14,38,48,50]}"
+}

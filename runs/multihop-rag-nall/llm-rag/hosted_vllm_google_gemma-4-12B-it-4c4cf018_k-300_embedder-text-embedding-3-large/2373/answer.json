@@ -1,0 +1,34 @@
+{
+  "task_id": "2373",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 351.06886563287117,
+  "text": "Sam Bankman-Fried is the individual at the center of this legal case.\n\nThe jury must decide between two very different stories regarding his actions: the prosecution's narrative that he was a \"man\" who \"stole billions of dollars from thousands of victims\" (lines 9, 21, 47, 100) and the defense's narrative that he was a \"nerdy startup founder who acted in ‘good faith’\" and was \"building the plane as they were flying it\" (lines 24, 32, 550). The allegations include using Caroline Ellison as a front to have \"secret access\" to customer money (line 6) and committing fraud to finance a \"jet-setting lifestyle\" (line 3) and \"personal wealth\" (line 35). The defense countered that he was \"in over his head\" and that the collapse was due to the company \"not having a chief risk officer\" while growing rapidly (lines 13, 34, 596, 97, 1241).\n\n**Reference:**\nLines 3, 6, 9, 13, 21, 24, 32, 34, 47, 550, 97, 100, 1241",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 100419,
+        "completion": 289,
+        "total": 100708
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 100419,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Sam Bankman-Fried is the individual at the center of this legal case.\\n\\nThe jury must decide between two very different stories regarding his actions: the prosecution's narrative that he was a \\\"man\\\" who \\\"stole billions of dollars from thousands of victims\\\" (lines 9, 21, 47, 100) and the defense's narrative that he was a \\\"nerdy startup founder who acted in ‘good faith’\\\" and was \\\"building the plane as they were flying it\\\" (lines 24, 32, 550). The allegations include using Caroline Ellison as a front to have \\\"secret access\\\" to customer money (line 6) and committing fraud to finance a \\\"jet-setting lifestyle\\\" (line 3) and \\\"personal wealth\\\" (line 35). The defense countered that he was \\\"in over his head\\\" and that the collapse was due to the company \\\"not having a chief risk officer\\\" while growing rapidly (lines 13, 34, 596, 97, 1241).\\n\\n**Reference:**\\nLines 3, 6, 9, 13, 21, 24, 32, 34, 47, 550, 97, 100, 1241\",\"lines\":[3600,9154,14532,14540,14543,14546,14549,14554,14556,14557,52033,54233,54236,54241],\"rag_lines\":[3,6,9,13,21,24,32,34,35,47,97,100,550,596,1241]}"
+}

@@ -1,0 +1,52 @@
+{
+  "task_id": "2448",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 25.35550618194975,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 51457,
+        "completion": 134,
+        "total": 51591
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Fact-Check Agent",
+    "sub_queries": [
+      "['CBSSports.com Caesars Sportsbook welcome bonus amount']",
+      "['Sporting News Caesars Sportsbook welcome bonus amount articles']",
+      "['Do CBSSports and Sporting News agree on Caesars Sportsbook $1000 welcome bonus']"
+    ],
+    "searches": [
+      {
+        "query": "Do the articles from CBSSports.com and both articles from Sporting News agree on the amount of the welcome bonus offered by Caesars Sportsbook to new sign-ups, with all mentioning up to $1000?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.005
+      }
+    ],
+    "context_characters": 103802,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

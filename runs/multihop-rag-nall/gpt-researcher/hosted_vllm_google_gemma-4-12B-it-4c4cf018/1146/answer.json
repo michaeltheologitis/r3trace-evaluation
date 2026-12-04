@@ -1,0 +1,52 @@
+{
+  "task_id": "1146",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 55.65792879892979,
+  "text": "The individual is Sam Bankman-Fried.\n\n**References:**\n*   **Criminal trial on charges of fraud and conspiracy (TechCrunch):** \"The highly anticipated criminal trial for Sam Bankman-Fried, former CEO of bankrupt crypto exchange FTX, started Tuesday to determine whether he’s guilty of seven counts of fraud and conspiracy.\" (48575) and \"SBF taking to the stand in his own trial is a “Hail Mary” ahead of a verdict and potential sentencing for seven counts tied to fraud and money laundering.\" (31941)\n*   **Intentions to establish a board with experts/resisted investors as directors (Cnbc | World Business News Leader):** \"During cross-examination, Huang said Paradigm pressed Bankman-Fried on the board issue and was told he didn't want investors as directors but he did plan on having a board with experts. — CNBC's Dawn Giel contributed to this report.\" (24237)\n*   **Accused by prosecution of committing fraud for personal gain:** \"The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence...\" (24335) and \"FTX was a fraud “from the start,” the Securities and Exchange Commission alleges — with a “multi-billion-dollar deficiency caused by his own misappropriation of customer funds.”\" (240, 54398, 18853)",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 40557,
+        "completion": 444,
+        "total": 41001
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Legal & Investigative Agent",
+    "sub_queries": [
+      "Sam Bankman-Fried TechCrunch fraud conspiracy trial",
+      "Sam Bankman-Fried board of experts investors directors CNBC",
+      "who is accused by the prosecution of committing fraud for personal gain Sam Bankman-Fried"
+    ],
+    "searches": [
+      {
+        "query": "Who is the individual facing a criminal trial on charges of fraud and conspiracy, as reported by TechCrunch, and is the same person who, according to a Cnbc | World Business News Leader article, expressed intentions to establish a board with experts for a company but resisted having investors as directors, and is also accused by the prosecution of committing fraud for personal gain?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 87722,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried.\\n\\n**References:**\\n*   **Criminal trial on charges of fraud and conspiracy (TechCrunch):** \\\"The highly anticipated criminal trial for Sam Bankman-Fried, former CEO of bankrupt crypto exchange FTX, started Tuesday to determine whether he’s guilty of seven counts of fraud and conspiracy.\\\" (48575) and \\\"SBF taking to the stand in his own trial is a “Hail Mary” ahead of a verdict and potential sentencing for seven counts tied to fraud and money laundering.\\\" (31941)\\n*   **Intentions to establish a board with experts/resisted investors as directors (Cnbc | World Business News Leader):** \\\"During cross-examination, Huang said Paradigm pressed Bankman-Fried on the board issue and was told he didn't want investors as directors but he did plan on having a board with experts. — CNBC's Dawn Giel contributed to this report.\\\" (24237)\\n*   **Accused by prosecution of committing fraud for personal gain:** \\\"The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence...\\\" (24335) and \\\"FTX was a fraud “from the start,” the Securities and Exchange Commission alleges — with a “multi-billion-dollar deficiency caused by his own misappropriation of customer funds.”\\\" (240, 54398, 18853)\",\"lines\":[240,18853,24237,24335,31941,48575,54398]}"
+}

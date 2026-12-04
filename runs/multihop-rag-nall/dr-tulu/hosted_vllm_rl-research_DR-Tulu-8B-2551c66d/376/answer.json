@@ -1,0 +1,100 @@
+{
+  "task_id": "376",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 75.94264470005874,
+  "text": "No",
+  "usage": {
+    "hosted_vllm/rl-research/DR-Tulu-8B": {
+      "tokens": {
+        "prompt": 61718,
+        "completion": 2327,
+        "total": 64045
+      },
+      "usd": null,
+      "calls": 9
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted). But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+      "start": 13897,
+      "end": 14128,
+      "document_text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted).\nBut they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+    },
+    {
+      "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+      "text": ". Again, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\n\nStart: WR Tyler Lockett\n\nWhile Metcalf is WR34 in terms of",
+      "start": 2100,
+      "end": 2262,
+      "document_text": ".\nAgain, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\nStart: WR Tyler Lockett\nWhile Metcalf is WR34 in terms of"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 8
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"af656e46-1\">",
+      "<cite id=\"062adecb-5\">"
+    ],
+    "cited_ids": [
+      "af656e46-1",
+      "062adecb-5"
+    ],
+    "lenient_cited_ids": [
+      "af656e46-1",
+      "062adecb-5"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted). But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+        "start": 13897,
+        "end": 14128,
+        "document_text": "offensive scheme last week involved Kenny Pickett throwing over the middle much more than before (Pat Freiermuth benefitted).\nBut they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+      },
+      {
+        "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "text": ". Again, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\n\nStart: WR Tyler Lockett\n\nWhile Metcalf is WR34 in terms of",
+        "start": 2100,
+        "end": 2262,
+        "document_text": ".\nAgain, you can't expect more than WR3 production, which is where his overall scoring has been in 2023.\nStart: WR Tyler Lockett\nWhile Metcalf is WR34 in terms of"
+      }
+    ],
+    "cited": [
+      {
+        "id": "af656e46-1",
+        "tool": "google_search",
+        "docid": "601",
+        "title": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "url": "https://corpus.local/chunks/601"
+      },
+      {
+        "id": "062adecb-5",
+        "tool": "google_search",
+        "docid": "4210",
+        "title": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "url": "https://corpus.local/chunks/4210"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "062adecb-5",
+      "af656e46-1"
+    ],
+    "model_calls": 9,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"No\",\"lines\":[]}"
+}

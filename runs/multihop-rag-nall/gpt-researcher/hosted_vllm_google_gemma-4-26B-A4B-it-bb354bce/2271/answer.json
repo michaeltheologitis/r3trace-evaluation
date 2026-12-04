@@ -1,0 +1,50 @@
+{
+  "task_id": "2271",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 16.60096446692478,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 39923,
+        "completion": 133,
+        "total": 40056
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Fact-Checking Agent",
+    "sub_queries": [
+      "Steam Deck OLED release date Engadget report vs review inconsistency"
+    ],
+    "searches": [
+      {
+        "query": "Was there inconsistency in the reporting of the release date or immediate availability of the Steam Deck OLED from Valve between the Engadget report on the Steam Deck OLED published on November 9, 2023, at 18:00:32, and the Engadget review of the Steam Deck OLED published shortly after on November 9, 2023, at 18:00:38?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.022
+      }
+    ],
+    "context_characters": 49105,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

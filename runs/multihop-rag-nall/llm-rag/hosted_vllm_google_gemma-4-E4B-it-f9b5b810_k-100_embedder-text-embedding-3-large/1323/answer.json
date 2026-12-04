@@ -1,0 +1,31 @@
+{
+  "task_id": "1323",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 350.9829147539567,
+  "text": "Gary Wang was 30 years old (260) and his testimony detailed that Alameda Research received special privileges in FTX's code, which allowed for unlimited withdrawals and a negative balance (712, 817, 820, 823, 888).\n\n**References:**\n*   260: Wang, 30, was technology chief for FTX, which spiraled into bankruptcy in November.\n*   351: Born in China, Wang moved to the U.S. at age 7, and grew up in Minnesota before going to the Massachusetts Institute of Technology to study math and computer science.\n*   712: In another part of the chat, Bankman-Fried noted that the Bahamian prime minister was at the FTX arena in FTX seats with his wife. (This reference is contextually weak, but Wang's testimony is the source for the privileges).\n*   817: Wang told the court about the advantages that Alameda received by having code baked into FTX's software that allowed special access to the crypto exchange.\n*   820: Alameda was allowed to withdraw and transfer those funds and had a $65 billion line of credit.\n*   823: That \"bug\" in the code was written by Nishad Singh, who was FTX's director of engineering, and reviewed by Wang.\n*   888: Alameda could withdraw money even when its accounts didn’t have any, and it had an enormous line of credit.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 32866,
+        "completion": 2242,
+        "total": 35108
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 131072,
+    "budget": 117964,
+    "tokenizer": "server",
+    "request_tokens": 32866,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Gary Wang was 30 years old (260) and his testimony detailed that Alameda Research received special privileges in FTX's code, which allowed for unlimited withdrawals and a negative balance (712, 817, 820, 823, 888).\\n\\n**References:**\\n*   260: Wang, 30, was technology chief for FTX, which spiraled into bankruptcy in November.\\n*   351: Born in China, Wang moved to the U.S. at age 7, and grew up in Minnesota before going to the Massachusetts Institute of Technology to study math and computer science.\\n*   712: In another part of the chat, Bankman-Fried noted that the Bahamian prime minister was at the FTX arena in FTX seats with his wife. (This reference is contextually weak, but Wang's testimony is the source for the privileges).\\n*   817: Wang told the court about the advantages that Alameda received by having code baked into FTX's software that allowed special access to the crypto exchange.\\n*   820: Alameda was allowed to withdraw and transfer those funds and had a $65 billion line of credit.\\n*   823: That \\\"bug\\\" in the code was written by Nishad Singh, who was FTX's director of engineering, and reviewed by Wang.\\n*   888: Alameda could withdraw money even when its accounts didn’t have any, and it had an enormous line of credit.\",\"lines\":[15323,18735,18762,18765,18768,18771,47009],\"rag_lines\":[260,351,712,817,820,823,888]}"
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "847",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 225.68236469395924,
+  "text": "The individual is Sam Bankman-Fried. He is described as the former CEO of the crypto exchange FTX, whose trial featured \"two very different stories\" told by lawyers for the government and for Bankman-Fried (4, 7). He faces allegations that he \"stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets\" (13), and is accused of \"orchestrating ‘one of the biggest financial frauds in American history’\" (21). The context also mentions his fall from grace as the \"Good Boy of crypto\" (194, 199) and includes coverage/reporting from TechCrunch (155, 351, 353) and Fortune (19).\n\nReference: 4, 7, 13, 19, 21, 155, 194, 199, 351, 353",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 16632,
+        "completion": 207,
+        "total": 16839
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 16632,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The individual is Sam Bankman-Fried. He is described as the former CEO of the crypto exchange FTX, whose trial featured \\\"two very different stories\\\" told by lawyers for the government and for Bankman-Fried (4, 7). He faces allegations that he \\\"stole customer funds to facilitate his jet-setting lifestyle, donate millions to political candidates, and finance risky bets\\\" (13), and is accused of \\\"orchestrating ‘one of the biggest financial frauds in American history’\\\" (21). The context also mentions his fall from grace as the \\\"Good Boy of crypto\\\" (194, 199) and includes coverage/reporting from TechCrunch (155, 351, 353) and Fortune (19).\\n\\nReference: 4, 7, 13, 19, 21, 155, 194, 199, 351, 353\",\"lines\":[13155,35171,35176,42207,42210,42214,42220,44565,44567,53932],\"rag_lines\":[4,7,13,19,21,155,194,199,351,353]}"
+}

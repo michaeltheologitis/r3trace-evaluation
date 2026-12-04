@@ -1,0 +1,100 @@
+{
+  "task_id": "1781",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 18.499664852046408,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 8095,
+        "completion": 553,
+        "total": 8648
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Amazon’s latest Echo Frames are more style than substance",
+      "text": "On the flip side, you don’t have much offline usability on that front. Plus, you need to make sure the Alexa app is always open and running in the background.\n\nIt says to just ask Alexa, but I didn’t find much to ask beyond the weather and timers.\n\nEven so, it’s just weird to say",
+      "start": 8348,
+      "end": 8626,
+      "document_text": "On the flip side, you don’t have much offline usability on that front.\nPlus, you need to make sure the Alexa app is always open and running in the background.\nIt says to just ask Alexa, but I didn’t find much to ask beyond the weather and timers.\nEven so, it’s just weird to say"
+    },
+    {
+      "document": "Amazon brings conversational AI to kids with launch of ‘Explore with Alexa’",
+      "text": "Amazon’s Echo devices will now allow kids to have interactive conversations with an AI-powered Alexa via a new feature called “Explore with Alexa.” First announced in September, the addition to the Amazon Kids+ content subscription allows children to have kid-friendly conversations with Alexa, powered by generative AI, but in a",
+      "start": 108,
+      "end": 437,
+      "document_text": "Amazon’s Echo devices will now allow kids to have interactive conversations with an AI-powered Alexa via a new feature called “Explore with Alexa.” First announced in September, the addition to the Amazon Kids+ content subscription allows children to have kid-friendly conversations with Alexa, powered by generative AI, but in a"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 2
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"59d1fa55-5\">",
+      "<cite id=\"259dbb72-3\">"
+    ],
+    "cited_ids": [
+      "59d1fa55-5",
+      "259dbb72-3"
+    ],
+    "lenient_cited_ids": [
+      "59d1fa55-5",
+      "259dbb72-3"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Amazon’s latest Echo Frames are more style than substance",
+        "text": "On the flip side, you don’t have much offline usability on that front. Plus, you need to make sure the Alexa app is always open and running in the background.\n\nIt says to just ask Alexa, but I didn’t find much to ask beyond the weather and timers.\n\nEven so, it’s just weird to say",
+        "start": 8348,
+        "end": 8626,
+        "document_text": "On the flip side, you don’t have much offline usability on that front.\nPlus, you need to make sure the Alexa app is always open and running in the background.\nIt says to just ask Alexa, but I didn’t find much to ask beyond the weather and timers.\nEven so, it’s just weird to say"
+      },
+      {
+        "document": "Amazon brings conversational AI to kids with launch of ‘Explore with Alexa’",
+        "text": "Amazon’s Echo devices will now allow kids to have interactive conversations with an AI-powered Alexa via a new feature called “Explore with Alexa.” First announced in September, the addition to the Amazon Kids+ content subscription allows children to have kid-friendly conversations with Alexa, powered by generative AI, but in a",
+        "start": 108,
+        "end": 437,
+        "document_text": "Amazon’s Echo devices will now allow kids to have interactive conversations with an AI-powered Alexa via a new feature called “Explore with Alexa.” First announced in September, the addition to the Amazon Kids+ content subscription allows children to have kid-friendly conversations with Alexa, powered by generative AI, but in a"
+      }
+    ],
+    "cited": [
+      {
+        "id": "59d1fa55-5",
+        "tool": "google_search",
+        "docid": "4557",
+        "title": "Amazon’s latest Echo Frames are more style than substance",
+        "url": "https://corpus.local/chunks/4557"
+      },
+      {
+        "id": "259dbb72-3",
+        "tool": "google_search",
+        "docid": "2164",
+        "title": "Amazon brings conversational AI to kids with launch of ‘Explore with Alexa’",
+        "url": "https://corpus.local/chunks/2164"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "259dbb72-3",
+      "59d1fa55-5"
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

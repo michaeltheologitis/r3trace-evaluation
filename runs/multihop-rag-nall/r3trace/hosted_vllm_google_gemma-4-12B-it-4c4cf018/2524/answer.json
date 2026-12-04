@@ -1,0 +1,121 @@
+{
+  "task_id": "2524",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 3918.025636365945,
+  "text": "The reports are inconsistent because the article at 09:35 AM describes Prince William as being depicted as \"heartbroken and angry\" and going missing for 14 hours in the grounds of Balmoral, whereas the later article at 19:32 PM contains no such description of his portrayal or reaction.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 9520509,
+        "completion": 43334,
+        "total": 9563843
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "The Crown: What is fact and what is fiction on season 6?",
+      "start": 9643,
+      "end": 9790,
+      "text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says.",
+      "document_text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The reports are inconsistent",
+      "start": 0,
+      "end": 28,
+      "documents": [],
+      "quotes": []
+    },
+    {
+      "text": "the article at 09:35 AM describes Prince William as being depicted as \"heartbroken and angry\"",
+      "start": 37,
+      "end": 130,
+      "documents": [],
+      "quotes": []
+    },
+    {
+      "text": "and going missing for 14 hours in the grounds of Balmoral",
+      "start": 131,
+      "end": 188,
+      "documents": [
+        "The Crown: What is fact and what is fiction on season 6?"
+      ],
+      "quotes": [
+        {
+          "document": "The Crown: What is fact and what is fiction on season 6?",
+          "start": 9643,
+          "end": 9790,
+          "text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says.",
+          "document_text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says."
+        }
+      ]
+    },
+    {
+      "text": "whereas the later article at 19:32 PM contains no such description of his portrayal or reaction.",
+      "start": 190,
+      "end": 286,
+      "documents": [],
+      "quotes": []
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "The Crown: What is fact and what is fiction on season 6?"
+    ],
+    "quotes": [
+      {
+        "document": "The Crown: What is fact and what is fiction on season 6?",
+        "start": 9178,
+        "end": 9237,
+        "text": "Prince William goes missing in Balmoral after Diana’s death",
+        "document_text": "Prince William goes missing in Balmoral after Diana’s death"
+      },
+      {
+        "document": "The Crown: What is fact and what is fiction on season 6?",
+        "start": 9429,
+        "end": 9642,
+        "text": "At one point, Charles is informed that the prince is not in his room and that “no one can find him”, prompting Charles and Prince Harry to look for him and a subsequent hunt across the grounds for the young royal.",
+        "document_text": "At one point, Charles is informed that the prince is not in his room and that “no one can find him”, prompting Charles and Prince Harry to look for him and a subsequent hunt across the grounds for the young royal."
+      },
+      {
+        "document": "The Crown: What is fact and what is fiction on season 6?",
+        "start": 9643,
+        "end": 9790,
+        "text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says.",
+        "document_text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says."
+      },
+      {
+        "document": "The Crown: What is fact and what is fiction on season 6?",
+        "start": 9978,
+        "end": 10142,
+        "text": "While it’s not known whether he went missing, during a visit to Scotland in 2021, William recalled how that experience was one of the “saddest” moments of his life.",
+        "document_text": "While it’s not known whether he went missing, during a visit to Scotland in 2021, William recalled how that experience was one of the “saddest” moments of his life."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "The Crown: What is fact and what is fiction on season 6?"
+    ],
+    "quotes": [
+      {
+        "document": "The Crown: What is fact and what is fiction on season 6?",
+        "start": 9643,
+        "end": 9790,
+        "text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says.",
+        "document_text": "He is not located, but later walks back to the house on his own accord, drenched in rain. “14 hours, that poor boy was gone,” the Queen later says."
+      }
+    ]
+  },
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The reports are inconsistent because the article at 09:35 AM describes Prince William as being depicted as \\\"heartbroken and angry\\\" and going missing for 14 hours in the grounds of Balmoral, whereas the later article at 19:32 PM contains no such description of his portrayal or reaction.\",\"lines\":[]}"
+}

@@ -1,0 +1,984 @@
+{
+  "task_id": "1491",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 4589.104032340933,
+  "text": "No, in the records provided, instances where 'Sport Grill' reported on Tessa Wullaert scoring a decisive penalty appear alongside records where 'The Roar | Sports Writers Blog' reported on Cole Palmer's penalty, but the parse does not indicate that the former report preceded the latter.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 35714629,
+        "completion": 253871,
+        "total": 35968500
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+      "start": 116,
+      "end": 245,
+      "text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League.",
+      "document_text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League."
+    },
+    {
+      "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+      "start": 246,
+      "end": 400,
+      "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+      "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+    },
+    {
+      "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+      "start": 3962,
+      "end": 4119,
+      "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+      "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"No, in the records provided, instances where 'Sport Grill' reported on Tessa Wullaert scoring a decisive penalty appear alongside records where 'The Roar | Sports Writers Blog' reported on Cole Palmer's penalty, but the parse does not indicate that the former report preceded the latter.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "instances where 'Sport Grill' reported on Tessa Wullaert scoring a decisive penalty appear alongside records where 'The Roar | Sports Writers Blog' reported on Cole Palmer's penalty",
+      "start": 29,
+      "end": 210,
+      "documents": [
+        "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League"
+      ],
+      "quotes": [
+        {
+          "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+          "start": 116,
+          "end": 245,
+          "text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League.",
+          "document_text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League."
+        },
+        {
+          "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+          "start": 246,
+          "end": 400,
+          "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+          "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+        },
+        {
+          "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+          "start": 3962,
+          "end": 4119,
+          "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+          "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+        }
+      ]
+    },
+    {
+      "text": "the parse does not indicate that the former report preceded the latter.",
+      "start": 216,
+      "end": 287,
+      "documents": [],
+      "quotes": []
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+      "Chicago Fire vs Inter Miami live score, result, updates, highlights from Lionel Messi in MLS match",
+      "X plans to use payment, phone and ID verification to stop bots, in addition to the new $1/yr fee",
+      "Chelsea and England star Cole Palmer: ‘The most annoying thing about moving down south? The traffic’",
+      "Fantasy Football RB Rankings Week 14: Who to start, best sleepers at running back",
+      "Is Google Search better than the rest? And is that fair?",
+      "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+      "Jamaica vs Canada live score, result, updates, highlights from CONCACAF Nations League quarterfinal first leg",
+      "U.S.-China relations are now more about crisis prevention",
+      "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+      "Major NASCAR Snubs as Autosport Releases the Top 50 Motorsport Drivers in 2023",
+      "Tottenham’s Unbeaten Run Ends With 4-1 Home Loss to Chelsea",
+      "The best movies of 2023 so far",
+      "Deepfake election risks trigger EU call for more generative AI safeguards",
+      "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+      "Cowboys vs. 49ers live score, updates, highlights from NFL 'Sunday Night Football' game",
+      "Meta to offer ad-free subscription in Europe in bid to keep tracking other users",
+      "Today the FTX jury suffered through a code review",
+      "Liverpool vs Everton begins epic Saturday with World Cup semi-final as well as Chelsea vs Arsenal – and it could end with a bang",
+      "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+      "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+      "Colorado vs. UCLA live score, updates, highlights from Week 9 college football game",
+      "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "Patterns of Surface Warming Matter for Climate Sensitivity",
+      "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+      "The best Prime Day smart home deals",
+      "Man United vs Chelsea final score, result and highlights as Scott McTominay brace gives Ten Hag vital win",
+      "41 Best Prime Day Apple Deals (2023)",
+      "The best video games of the year so far",
+      "When pop culture and sport collide: A timeline of Taylor Swift’s NFL takeover",
+      "Ground-breaking Gold Coast: Suns make AFLW finals for a second time",
+      "Chelsea secure last-eight spot after Raheem Sterling sinks Blackburn",
+      "Comeback kings Richmond take the AFLW points in Cairns",
+      "Daye now offers tampon-based STI screening — starting in the UK",
+      "Breaking down each VAR intervention from wild first half of Tottenham vs Chelsea officiated by Michael Oliver",
+      "Leaky defence ‘isn’t good enough’ and ‘scars’ grow from throwing away leads – It’s all going wrong for Manchester United in Europe",
+      "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+      "Taylor Swift-Travis Kelce timeline: Everything to know about rumored romance between pop star, Chiefs TE"
+    ],
+    "quotes": [
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 1199,
+        "end": 1256,
+        "text": "MVP (1.5x points) RB Ezekiel Elliott, Patriots ($12,000).",
+        "document_text": "MVP (1.5x points) RB Ezekiel Elliott, Patriots ($12,000)."
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 1933,
+        "end": 1974,
+        "text": "FLEX RB Najee Harris, Steelers ($14,000).",
+        "document_text": "FLEX RB Najee Harris, Steelers ($14,000)."
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 2684,
+        "end": 2713,
+        "text": "FLEX D/ST Steelers ($10,000).",
+        "document_text": "FLEX D/ST Steelers ($10,000)."
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 3224,
+        "end": 3252,
+        "text": "FLEX D/ST Patriots ($9,000).",
+        "document_text": "FLEX D/ST Patriots ($9,000)."
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 3683,
+        "end": 3723,
+        "text": "FLEX K Chris Boswell, Steelers ($8,500).",
+        "document_text": "FLEX K Chris Boswell, Steelers ($8,500)."
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 4956,
+        "end": 5023,
+        "text": "Champion (+50% points): RB Najee Harris, Steelers (Multiplier 1.9x)",
+        "document_text": "Champion (+50% points): RB Najee Harris, Steelers (Multiplier 1.9x)"
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 5024,
+        "end": 5094,
+        "text": "Co-Champ (+25% points): RB Ezekiel Elliott, Patriots (Multiplier 1.4x)",
+        "document_text": "Co-Champ (+25% points): RB Ezekiel Elliott, Patriots (Multiplier 1.4x)"
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 5095,
+        "end": 5153,
+        "text": "Super FLEX: QB Mitch Trubisky, Steelers (Multiplier 1.15x)",
+        "document_text": "Super FLEX: QB Mitch Trubisky, Steelers (Multiplier 1.15x)"
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 5154,
+        "end": 5212,
+        "text": "Super FLEX: TE Pat Freiermuth, Steelers (Multiplier 1.35x)",
+        "document_text": "Super FLEX: TE Pat Freiermuth, Steelers (Multiplier 1.35x)"
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 5213,
+        "end": 5268,
+        "text": "Super FLEX: K Chris Boswell, Steelers (Multiplier 1.8x)",
+        "document_text": "Super FLEX: K Chris Boswell, Steelers (Multiplier 1.8x)"
+      },
+      {
+        "document": "Patriots vs. Steelers FanDuel Picks: NFL DFS lineup advice for Week 14 TNF single-game tournaments",
+        "start": 5269,
+        "end": 5322,
+        "text": "Super FLEX: K Chad Ryland, Patriots (Multiplier 1.8x)",
+        "document_text": "Super FLEX: K Chad Ryland, Patriots (Multiplier 1.8x)"
+      },
+      {
+        "document": "Chicago Fire vs Inter Miami live score, result, updates, highlights from Lionel Messi in MLS match",
+        "start": 200,
+        "end": 387,
+        "text": "They put in a 90-minute performance littered with individual mistakes, and the Chicago Fire made them pay, winning 4-1 via braces from Xherdan Shaqiri and substitute Maren Haile-Selassie.",
+        "document_text": "They put in a 90-minute performance littered with individual mistakes, and the Chicago Fire made them pay, winning 4-1 via braces from Xherdan Shaqiri and substitute Maren Haile-Selassie."
+      },
+      {
+        "document": "Chicago Fire vs Inter Miami live score, result, updates, highlights from Lionel Messi in MLS match",
+        "start": 783,
+        "end": 842,
+        "text": "Shaqiri’s brace was the biggest talking point for the hosts",
+        "document_text": "Shaqiri’s brace was the biggest talking point for the hosts"
+      },
+      {
+        "document": "Chicago Fire vs Inter Miami live score, result, updates, highlights from Lionel Messi in MLS match",
+        "start": 1199,
+        "end": 1310,
+        "text": "Score Goal scorers Chicago Fire 4 Shaqiri (50', 73'), Haile-Selassie (62', 66') Inter Miami 1 J. Martinez (53')",
+        "document_text": "Score Goal scorers Chicago Fire 4 Shaqiri (50', 73'),\nHaile-Selassie (62', 66') Inter Miami 1 J.\nMartinez (53')"
+      },
+      {
+        "document": "X plans to use payment, phone and ID verification to stop bots, in addition to the new $1/yr fee",
+        "start": 736,
+        "end": 923,
+        "text": "Instead, it’s only one piece of a broader plan to stop bots that may also include payment, phone and ID verification, in addition to traditional bot-catching methods involving heuristics.",
+        "document_text": "Instead, it’s only one piece of a broader plan to stop bots that may also include payment, phone and ID verification, in addition to traditional bot-catching methods involving heuristics."
+      },
+      {
+        "document": "X plans to use payment, phone and ID verification to stop bots, in addition to the new $1/yr fee",
+        "start": 2884,
+        "end": 3013,
+        "text": "At X, we’re exploring using payment & phone verification, as well as ID verification, as part of a larger strategy to fight bots.",
+        "document_text": "At X, we’re exploring using payment & phone verification, as well as ID verification, as part of a larger strategy to fight bots."
+      },
+      {
+        "document": "X plans to use payment, phone and ID verification to stop bots, in addition to the new $1/yr fee",
+        "start": 3014,
+        "end": 3127,
+        "text": "We of course use more traditional heuristics and models to detect fake accounts [and] engagement on the platform.",
+        "document_text": "We of course use more traditional heuristics and models to detect fake accounts [and] engagement on the platform."
+      },
+      {
+        "document": "Chelsea and England star Cole Palmer: ‘The most annoying thing about moving down south? The traffic’",
+        "start": 1246,
+        "end": 1491,
+        "text": "He was calm enough to score an injury-time penalty for his new club against his old on Sunday, completing a 4-4 draw, and cheeky enough to poke his head into a City huddle when they were lining up a free-kick, to the amusement of Erling Haaland.",
+        "document_text": "He was calm enough to score an injury-time penalty for his new club against his old on Sunday, completing a 4-4 draw, and cheeky enough to poke his head into a City huddle when they were lining up a free-kick, to the amusement of Erling Haaland."
+      },
+      {
+        "document": "Chelsea and England star Cole Palmer: ‘The most annoying thing about moving down south? The traffic’",
+        "start": 1831,
+        "end": 1957,
+        "text": "The alternative explanation is that Palmer has scored so many major goals in the last few months that this was merely another.",
+        "document_text": "The alternative explanation is that Palmer has scored so many major goals in the last few months that this was merely another."
+      },
+      {
+        "document": "Chelsea and England star Cole Palmer: ‘The most annoying thing about moving down south? The traffic’",
+        "start": 2158,
+        "end": 2196,
+        "text": "So, too, his nerveless penalty-taking.",
+        "document_text": "So, too, his nerveless penalty-taking."
+      },
+      {
+        "document": "Chelsea and England star Cole Palmer: ‘The most annoying thing about moving down south? The traffic’",
+        "start": 2251,
+        "end": 2386,
+        "text": "He has, in effect, anointed himself as the spot-kick taker for the £1bn team, taking the ball at Turf Moor to open his Chelsea account.",
+        "document_text": "He has, in effect, anointed himself as the spot-kick taker for the £1bn team, taking the ball at Turf Moor to open his Chelsea account."
+      },
+      {
+        "document": "Chelsea and England star Cole Palmer: ‘The most annoying thing about moving down south? The traffic’",
+        "start": 2528,
+        "end": 2727,
+        "text": "If penalties have been the English disease, Palmer has no hesitation when asked if he would be willing to come off the bench as a specialist from 12 yards for a shootout. “Yeah, I would be,” he said.",
+        "document_text": "If penalties have been the English disease, Palmer has no hesitation when asked if he would be willing to come off the bench as a specialist from 12 yards for a shootout. “Yeah, I would be,” he said."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 86,
+        "end": 368,
+        "text": "The process of this test did remind me how much data Google collects — not just my searches but anything I say to a smart speaker, any search result or ad that I click — which will be a point in favour of DuckDuckGo for some, even if it didn’t perform as well and is harder to read.",
+        "document_text": "The process of this test did remind me how much data Google collects — not just my searches but anything I say to a smart speaker, any search result or ad that I click — which will be a point in favour of DuckDuckGo for some, even if it didn’t perform as well and is harder to read."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 369,
+        "end": 513,
+        "text": "The data collection does also mean that Google (not just search but also mobile widgets and other services) personalises to me more effectively.",
+        "document_text": "The data collection does also mean that Google (not just search but also mobile widgets and other services) personalises to me more effectively."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 514,
+        "end": 652,
+        "text": "Loading Bing has overhauled its layout over the past year to be very graphic and augmented by generative AI explanations from its chatbot.",
+        "document_text": "Loading Bing has overhauled its layout over the past year to be very graphic and augmented by generative AI explanations from its chatbot."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 775,
+        "end": 963,
+        "text": "In a search for “kids BMX bike green” (Google did pretty well and DuckDuckGo ignored the green part), Bing Chat offered a comparison of a few different options but they were too expensive.",
+        "document_text": "In a search for “kids BMX bike green” (Google did pretty well and DuckDuckGo ignored the green part), Bing Chat offered a comparison of a few different options but they were too expensive."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 2120,
+        "end": 2201,
+        "text": "When Mozilla made Yahoo! the default on Firefox, most users changed it to Google.",
+        "document_text": "When Mozilla made Yahoo! the default on Firefox, most users changed it to Google."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 2609,
+        "end": 2720,
+        "text": "But all of these arguments do ignore the fact that Google and its competitors are not on an even playing field.",
+        "document_text": "But all of these arguments do ignore the fact that Google and its competitors are not on an even playing field."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 3470,
+        "end": 3681,
+        "text": "Wired posted an opinion article by lawyer and privacy advocate Megan Gray, which alleged that Google had accidentally revealed during the trial that it manipulates people’s search queries for maximum ad revenue.",
+        "document_text": "Wired posted an opinion article by lawyer and privacy advocate Megan Gray, which alleged that Google had accidentally revealed during the trial that it manipulates people’s search queries for maximum ad revenue."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 4504,
+        "end": 4528,
+        "text": "So what does Google say?",
+        "document_text": "So what does Google say?"
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 4529,
+        "end": 4715,
+        "text": "In a post on X, Google’s official search liaison, Danny Sullivan, said ad systems do not affect the organic results, i.e. the list of blue links in search results that are not sponsored.",
+        "document_text": "In a post on X, Google’s official search liaison, Danny Sullivan, said ad systems do not affect the organic results, i.e. the list of blue links in search results that are not sponsored."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 6544,
+        "end": 6696,
+        "text": "When you enter a query, Search uses a few quick processes to decide the meaning of your question, including what kind of information you might be after.",
+        "document_text": "When you enter a query, Search uses a few quick processes to decide the meaning of your question, including what kind of information you might be after."
+      },
+      {
+        "document": "Is Google Search better than the rest? And is that fair?",
+        "start": 6908,
+        "end": 7049,
+        "text": "If you allow it, Google does bring in some information it knows about you to further refine results, including your location and web history.",
+        "document_text": "If you allow it, Google does bring in some information it knows about you to further refine results, including your location and web history."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 1423,
+        "end": 1488,
+        "text": "Apparently desperate for any measures, they resorted to cheating.",
+        "document_text": "Apparently desperate for any measures, they resorted to cheating."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 1579,
+        "end": 1678,
+        "text": "As it turned out, the Astros had stolen signs throughout the 2017 season and the beginning of 2018.",
+        "document_text": "As it turned out, the Astros had stolen signs throughout the 2017 season and the beginning of 2018."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 2398,
+        "end": 2520,
+        "text": "The Stros installed cameras in center field at Minute Maid Park to record the opposing team’s catcher and pitcher’s signs.",
+        "document_text": "The Stros installed cameras in center field at Minute Maid Park to record the opposing team’s catcher and pitcher’s signs."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 2930,
+        "end": 3005,
+        "text": "Then-bench coach Alex Cora decided to get a screen installed in the dugout.",
+        "document_text": "Then-bench coach Alex Cora decided to get a screen installed in the dugout."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 3241,
+        "end": 3350,
+        "text": "Having tried out different methods of shouting and calling, the Astros landed on, of all things, a trash can.",
+        "document_text": "Having tried out different methods of shouting and calling, the Astros landed on, of all things, a trash can."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 3596,
+        "end": 3689,
+        "text": "It worked like a charm, and the Astros had their first World Series trophy in a long history.",
+        "document_text": "It worked like a charm, and the Astros had their first World Series trophy in a long history."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 4288,
+        "end": 4379,
+        "text": "Jan. 13, 2020, was when MLB suspended the disgraced GM and the skipper for the 2020 season.",
+        "document_text": "Jan.\n13, 2020, was when MLB suspended the disgraced GM and the skipper for the 2020 season."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 4480,
+        "end": 4708,
+        "text": "Why Were the Astros Allowed to Keep Their World Series Trophy? In the words of MLB Commissioner Robert Manfred, “Once you go down that road of changing what happens on the field, I just don’t know how you decide where you stop.”",
+        "document_text": "Why Were the Astros Allowed to Keep Their World Series Trophy?\nIn the words of MLB Commissioner Robert Manfred, “Once you go down that road of changing what happens on the field, I just don’t know how you decide where you stop.”"
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 7934,
+        "end": 8040,
+        "text": "After this fiasco, new restrictions in 2020 prevented the video replay from including the catcher’s signs.",
+        "document_text": "After this fiasco, new restrictions in 2020 prevented the video replay from including the catcher’s signs."
+      },
+      {
+        "document": "How Did the Houston Astros Cheat in 2017? Everything to Know About a Dark Moment in MLB History",
+        "start": 8041,
+        "end": 8080,
+        "text": "In 2022, PitchCom devices also debuted.",
+        "document_text": "In 2022, PitchCom devices also debuted."
+      },
+      {
+        "document": "Jamaica vs Canada live score, result, updates, highlights from CONCACAF Nations League quarterfinal first leg",
+        "start": 5412,
+        "end": 5466,
+        "text": "85 mins: GOAL – Jamaica 1-2 Canada (Stephen Eustaquio)",
+        "document_text": "85 mins: GOAL – Jamaica 1-2 Canada (Stephen Eustaquio)"
+      },
+      {
+        "document": "Jamaica vs Canada live score, result, updates, highlights from CONCACAF Nations League quarterfinal first leg",
+        "start": 5499,
+        "end": 5678,
+        "text": "Richie Laryea charges clear on the right, approaches the penalty area and cuts a perceptive low pass back into the path of the onrushing, unmarked Stephen Eustaquio, who slots in!",
+        "document_text": "Richie Laryea charges clear on the right, approaches the penalty area and cuts a perceptive low pass back into the path of the onrushing, unmarked Stephen Eustaquio, who slots in!"
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 270,
+        "end": 489,
+        "text": "With two matches remaining in the season, Inter Miami have been officially eliminated from the MLS playoff race, with Supporters’ Shield winners FC Cincinnati dealing the deathblow with a 1-0 victory at DRV PNK Stadium.",
+        "document_text": "With two matches remaining in the season, Inter Miami have been officially eliminated from the MLS playoff race, with Supporters’ Shield winners FC Cincinnati dealing the deathblow with a 1-0 victory at DRV PNK Stadium."
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 958,
+        "end": 1160,
+        "text": "Messi, who had missed the last four games due to injury, returned to play 35 minutes off the bench, but by the time he stepped on the pitch, Inter Miami’s early dominance in the match had come and gone.",
+        "document_text": "Messi, who had missed the last four games due to injury, returned to play 35 minutes off the bench, but by the time he stepped on the pitch, Inter Miami’s early dominance in the match had come and gone."
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 1010,
+        "end": 1160,
+        "text": "Messi returned to play 35 minutes off the bench, but by the time he stepped on the pitch, Inter Miami’s early dominance in the match had come and gone.",
+        "document_text": "ury, returned to play 35 minutes off the bench, but by the time he stepped on the pitch, Inter Miami’s early dominance in the match had come and gone."
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 1238,
+        "end": 1494,
+        "text": "Eventually, Alvaro Barreal’s 78th-minute goal ended any hope that Inter Miami had to complete a stunning playoff charge, and the defeat coupled with CF Montreal’s big 4-1 victory over Portland means Inter Miami are officially out of the postseason running.",
+        "document_text": "Eventually, Alvaro Barreal’s 78th-minute goal ended any hope that Inter Miami had to complete a stunning playoff charge, and the defeat coupled with CF Montreal’s big 4-1 victory over Portland means Inter Miami are officially out of the postseason running."
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 1769,
+        "end": 1833,
+        "text": "Score Goal scorers Inter Miami 0 – FC Cincinnati 1 Barreal (78')",
+        "document_text": "Score Goal scorers Inter Miami 0 – FC Cincinnati 1 Barreal (78')"
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 2516,
+        "end": 2555,
+        "text": "FULLTIME: Inter Miami 0-1 FC Cincinnati",
+        "document_text": "FULLTIME: Inter Miami 0-1 FC Cincinnati"
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 2556,
+        "end": 2695,
+        "text": "Inter Miami are made to rue their early missed chances, as Alvaro Barreal's 78th-minute goal is enough to secure victory for FC Cincinnati.",
+        "document_text": "Inter Miami are made to rue their early missed chances, as Alvaro Barreal's 78th-minute goal is enough to secure victory for FC Cincinnati."
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 3304,
+        "end": 3474,
+        "text": "90+3 min: With five minutes of added time on the board, Lionel Messi draws another foul in a very dangerous position, this one much more obvious for the official to make.",
+        "document_text": "90+3 min: With five minutes of added time on the board, Lionel Messi draws another foul in a very dangerous position, this one much more obvious for the official to make."
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 7074,
+        "end": 7107,
+        "text": "55 mins: HERE COMES LIONEL MESSI!",
+        "document_text": "5th min: HERE COMES LIONEL MESSI!"
+      },
+      {
+        "document": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "start": 7108,
+        "end": 7225,
+        "text": "He will enter with around 35 minutes to save Inter Miami's season, replacing Tomas Aviles in a very attacking change.",
+        "document_text": "He will enter with around 35 minutes to save Inter Miami's season, replacing Tomas Aviles in a very attacking change."
+      },
+      {
+        "document": "Tottenham’s Unbeaten Run Ends With 4-1 Home Loss to Chelsea",
+        "start": 576,
+        "end": 770,
+        "text": "Dejan Kulusevski had earlier put Tottenham ahead in the sixth minute but Cole Palmer equalised from a 35th minute penalty, after Cristian Romero had been red carded for a foul on Enzo Fernandez.",
+        "document_text": "Dejan Kulusevski had earlier put Tottenham ahead in the sixth minute but Cole Palmer equalised from a 35th minute penalty, after Cristian Romero had been red carded for a foul on Enzo Fernandez."
+      },
+      {
+        "document": "Tottenham’s Unbeaten Run Ends With 4-1 Home Loss to Chelsea",
+        "start": 3497,
+        "end": 3741,
+        "text": "Palmer eventually stepped up in the 35th minute and Vicario got a touch on the Englishman’s penalty, yet could only deflect it onto the right post, which saw the ball ricochet into the bottom-right corner to pull the West London visitors level.",
+        "document_text": "Palmer eventually stepped up in the 35th minute and Vicario got a touch on the Englishman’s penalty, yet could only deflect it onto the right post, which saw the ball ricochet into the bottom-right corner to pull the West London visitors level."
+      },
+      {
+        "document": "Tottenham’s Unbeaten Run Ends With 4-1 Home Loss to Chelsea",
+        "start": 5418,
+        "end": 5672,
+        "text": "Chelsea continued to press and eventually got their reward as Sterling broke forward up the right flank at the start of the 75th minute, and found Jackson unmarked to rifle his pass into the left corner to put the Blues ahead at Pochettino’s former team.",
+        "document_text": "Chelsea continued to press and eventually got their reward as Sterling broke forward up the right flank at the start of the 75th minute, and found Jackson unmarked to rifle his pass into the left corner to put the Blues ahead at Pochettino’s former team."
+      },
+      {
+        "document": "Tottenham’s Unbeaten Run Ends With 4-1 Home Loss to Chelsea",
+        "start": 6150,
+        "end": 6397,
+        "text": "Jackson subsequently rounded off Tottenham’s nightmare evening a minute later as he turned Gallagher’s pass into the net to seal a triumphant return to North London for Pochettino and his Blues, before he completed his hat-trick two minutes later.",
+        "document_text": "Jackson subsequently rounded off Tottenham’s nightmare evening a minute later as he turned Gallagher’s pass into the net to seal a triumphant return to North London for Pochettino and his Blues, before he completed his hat-trick two minutes later."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 106,
+        "end": 480,
+        "text": "The European Union has warned more needs to be done to address the risks that widely accessible generative AI tools may pose to free and fair debate in democratic societies, with the bloc’s values and transparency commissioner highlighting AI-generated disinformation as a potential threat to elections ahead of the pan-EU vote to choose a new European Parliament next year.",
+        "document_text": "The European Union has warned more needs to be done to address the risks that widely accessible generative AI tools may pose to free and fair debate in democratic societies, with the bloc’s values and transparency commissioner highlighting AI-generated disinformation as a potential threat to elections ahead of the pan-EU vote to choose a new European Parliament next year."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 1048,
+        "end": 1161,
+        "text": "I therefore urge platforms to be vigilant and provide efficient safeguards for this in the context of elections.”",
+        "document_text": "I therefore urge platforms to be vigilant and provide efficient safeguards for this in the context of elections.”"
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 2373,
+        "end": 2907,
+        "text": "Following efforts to beef up the anti-disinformation Code last year the Commission also made it clear it would treat adherence to the non-legally binding Code as a favorable signal for compliance with (hard legal) requirements hitting larger platforms which are subject to the Digital Services Act (DSA) — another major piece of pan-EU digital regulation that obliges so called very-large-online-platforms (VLOPs) and search engines (VLOSEs) to assess and mitigate societal risks attached to their algorithms (such as disinformation).",
+        "document_text": "Following efforts to beef up the anti-disinformation Code last year the Commission also made it clear it would treat adherence to the non-legally binding Code as a favorable signal for compliance with (hard legal) requirements hitting larger platforms which are subject to the Digital Services Act (DSA) — another major piece of pan-EU digital regulation that obliges so called very-large-online-platforms (VLOPs) and search engines (VLOSEs) to assess and mitigate societal risks attached to their algorithms (such as disinformation)."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 2908,
+        "end": 3230,
+        "text": "“Upcoming national elections and the EU elections will be an important test for the Code that platforms signatories should not fail,” said Jourova today, warning: “Platforms will need to take their responsibility seriously, in particular in view of the DSA that requires them to mitigate the risks they pose for elections.",
+        "document_text": "“Upcoming national elections and the EU elections will be an important test for the Code that platforms signatories should not fail,” said Jourova today, warning: “Platforms will need to take their responsibility seriously, in particular in view of the DSA that requires them to mitigate the risks they pose for elections."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 3231,
+        "end": 3297,
+        "text": "“The DSA is now binding, and all the VLOPs have to comply with it.",
+        "document_text": "“The DSA is now binding, and all the VLOPs have to comply with it."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 15361,
+        "end": 15492,
+        "text": "Both are areas where X/Twitter under new owner, Elon Musk, has moved out of step with EU expectations on countering disinformation.",
+        "document_text": "Both are areas where X/Twitter under new owner, Elon Musk, has moved out of step with EU expectations on countering disinformation."
+      },
+      {
+        "document": "Deepfake election risks trigger EU call for more generative AI safeguards",
+        "start": 15682,
+        "end": 15883,
+        "text": "And also today, as we reported earlier, Jourova drew attention to early analysis conducted by some of the remaining signatories which she said had found X performed the worst for disinformation ratios.",
+        "document_text": "And also today, as we reported earlier, Jourova drew attention to early analysis conducted by some of the remaining signatories which she said had found X performed the worst for disinformation ratios."
+      },
+      {
+        "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+        "start": 151,
+        "end": 370,
+        "text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge.",
+        "document_text": "Former Manchester City player Cole Palmer has scored a penalty in the fifth minute of stoppage time as Chelsea came back to claim a 4-4 with the defending Premier League champions in a stunning match at Stamford Bridge."
+      },
+      {
+        "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+        "start": 371,
+        "end": 519,
+        "text": "Palmer left City for Chelsea in a deal worth around $A82 million in September and showed supreme composure to fire past Ederson in the dying stages.",
+        "document_text": "Palmer left City for Chelsea in a deal worth around $A82 million in September and showed supreme composure to fire past Ederson in the dying stages."
+      },
+      {
+        "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+        "start": 5104,
+        "end": 5199,
+        "text": "The Reds break the deadlock against Brentford after two earlier efforts were disallowed by VAR.",
+        "document_text": "The Reds break the deadlock against Brentford after two earlier efforts were disallowed by VAR."
+      },
+      {
+        "document": "City old boy has final say for Chelsea in eight-goal thriller, supreme Salah leads Liverpool surge",
+        "start": 5341,
+        "end": 5559,
+        "text": "Only Haaland – 13 – has scored more in the Premier League this season than the Egypt international, who took his tally to 10 by scoring for the sixth successive home game to write another entry in club’s history books.",
+        "document_text": "Only Haaland – 13 – has scored more in the Premier League this season than the Egypt international, who took his tally to 10 by scoring for the sixth successive home game to write another entry in club’s history books."
+      },
+      {
+        "document": "Meta to offer ad-free subscription in Europe in bid to keep tracking other users",
+        "start": 113,
+        "end": 319,
+        "text": "Meta is to offer an ad-free subscription version of Facebook and Instagram in the European Union, EEA (European Economic Area) and Switzerland, confirming the core of a report in the WSJ earlier this month.",
+        "document_text": "Meta is to offer an ad-free subscription version of Facebook and Instagram in the European Union, EEA (European Economic Area) and Switzerland, confirming the core of a report in the WSJ earlier this month."
+      },
+      {
+        "document": "Meta to offer ad-free subscription in Europe in bid to keep tracking other users",
+        "start": 406,
+        "end": 653,
+        "text": "The move follows years of privacy litigation, enforcements and court rulings in the EU — which have culminated in a situation where Meta can no longer claim a contractual right (nor legitimate interest) to track and profile users for ad targeting.",
+        "document_text": "The move follows years of privacy litigation, enforcements and court rulings in the EU — which have culminated in a situation where Meta can no longer claim a contractual right (nor legitimate interest) to track and profile users for ad targeting."
+      },
+      {
+        "document": "Meta to offer ad-free subscription in Europe in bid to keep tracking other users",
+        "start": 1010,
+        "end": 1269,
+        "text": "However the adtech giant’s interpretation of free consent with this ‘pay us or be tracked’ subscription proposal will, justifiably, leave privacy advocates fuming — since the choice it’s offering here boils down to ‘pay us money; or pay us with your privacy’.",
+        "document_text": "However the adtech giant’s interpretation of free consent with this ‘pay us or be tracked’ subscription proposal will, justifiably, leave privacy advocates fuming — since the choice it’s offering here boils down to ‘pay us money; or pay us with your privacy’."
+      },
+      {
+        "document": "Meta to offer ad-free subscription in Europe in bid to keep tracking other users",
+        "start": 1270,
+        "end": 1521,
+        "text": "Per Meta’s blog post, the fee it plans to charge users to escape its tracking and targeting (i.e. the ad-free subscription) is €9.99/month on web or €12.99/month on iOS or Android per linked Facebook and Instagram accounts in a user’s Accounts Center.",
+        "document_text": "Per Meta’s blog post, the fee it plans to charge users to escape its tracking and targeting (i.e. the ad-free subscription) is €9.99/month on web or €12.99/month on iOS or Android per linked Facebook and Instagram accounts in a user’s Accounts Center."
+      },
+      {
+        "document": "Meta to offer ad-free subscription in Europe in bid to keep tracking other users",
+        "start": 6923,
+        "end": 7195,
+        "text": "In its blog post Meta claims the choice to offer people to pay it for their privacy or else agree to being tracked “balances the requirements of European regulators while giving users choice and allowing Meta to continue serving all people in the EU, EEA and Switzerland”.",
+        "document_text": "In its blog post Meta claims the choice to offer people to pay it for their privacy or else agree to being tracked “balances the requirements of European regulators while giving users choice and allowing Meta to continue serving all people in the EU, EEA and Switzerland”."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 1676,
+        "end": 1721,
+        "text": "And just like that, their target will be met.",
+        "document_text": "And just like that, their target will be met."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 2017,
+        "end": 2216,
+        "text": "And while analysts like Stephen A. Smith may go around telling people they should be embarrassed of themselves for getting so invested in someone else’s relationship, it is good business for the NFL.",
+        "document_text": "And while analysts like Stephen A.\nSmith may go around telling people they should be embarrassed of themselves for getting so invested in someone else’s relationship, it is good business for the NFL."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 2217,
+        "end": 2307,
+        "text": "TMZ reported that #87’s jersey sales skyrocketed 400% and his Instagram followers by 276%.",
+        "document_text": "TMZ reported that #87’s jersey sales skyrocketed 400% and his Instagram followers by 276%."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 2308,
+        "end": 2373,
+        "text": "Yahoo Finance reported a 53% rise in viewership among teen girls.",
+        "document_text": "Yahoo Finance reported a 53% rise in viewership among teen girls."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 2487,
+        "end": 2565,
+        "text": "The October 1 matchup between the Chiefs and the Jets drew 27 million viewers.",
+        "document_text": "The October 1 matchup between the Chiefs and the Jets drew 27 million viewers."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 3039,
+        "end": 3088,
+        "text": "The NFL has scheduled 5 games abroad this season.",
+        "document_text": "The NFL has scheduled 5 games abroad this season."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 3859,
+        "end": 4038,
+        "text": "Consider this: the English Premier League, which is broadcast in over 212 territories, has a revenue of just $6 billion, while football games are primarily viewed in America only.",
+        "document_text": "Consider this: the English Premier League, which is broadcast in over 212 territories, has a revenue of just $6 billion, while football games are primarily viewed in America only."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 4099,
+        "end": 4150,
+        "text": "It wants to become a $27 billion league in 4 years.",
+        "document_text": "It wants to become a $27 billion league in 4 years."
+      },
+      {
+        "document": "Is the Coverage on Taylor Swift and Travis Kelce’s Romance Nothing but Hype or a Pivotal Shift in NFL’s Century-Old Game Plan Towards Global Recognition?",
+        "start": 6714,
+        "end": 6888,
+        "text": "The NFL is already way past other leagues in terms of revenue, and now with the pivotal shift in its strategy, “America’s favorite pastime” is on its way to world domination.",
+        "document_text": "The NFL is already way past other leagues in terms of revenue, and now with the pivotal shift in its strategy, “America’s favorite pastime” is on its way to world domination."
+      },
+      {
+        "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "start": 5099,
+        "end": 5122,
+        "text": "Start: TE Jake Ferguson",
+        "document_text": "Start: TE Jake Ferguson"
+      },
+      {
+        "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "start": 5123,
+        "end": 5266,
+        "text": "Ferguson has slumped the past two weeks, catching a combined four-of-eight targets for 67 yards and no TDs against the Commanders and Panthers.",
+        "document_text": "Ferguson has slumped the past two weeks, catching a combined four-of-eight targets for 67 yards and no TDs against the Commanders and Panthers."
+      },
+      {
+        "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "start": 5267,
+        "end": 5391,
+        "text": "He should be more active here working the middle of the field, as the Seahawks' TE defense is a bit inflated by the numbers.",
+        "document_text": "He should be more active here working the middle of the field, as the Seahawks' TE defense is a bit inflated by the numbers."
+      },
+      {
+        "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "start": 5392,
+        "end": 5466,
+        "text": "This is definitely set up to be more of a Ferguson game than a Cooks game.",
+        "document_text": "This is definitely set up to be more of a Ferguson game than a Cooks game."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 116,
+        "end": 245,
+        "text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League.",
+        "document_text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 246,
+        "end": 400,
+        "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+        "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 3765,
+        "end": 3961,
+        "text": "Sarina Wiegman’s Lionesses were eventually made to pay for their wasted chances as Stanway handballed Daniels’ 83rd minute spot, which led referee – Esther Staubli to award a penalty to the hosts.",
+        "document_text": "Sarina Wiegman’s Lionesses were eventually made to pay for their wasted chances as Stanway handballed Daniels’ 83rd minute spot, which led referee – Esther Staubli to award a penalty to the hosts."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 3962,
+        "end": 4119,
+        "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+        "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+      },
+      {
+        "document": "Man United vs Chelsea final score, result and highlights as Scott McTominay brace gives Ten Hag vital win",
+        "start": 1213,
+        "end": 1367,
+        "text": "United led for the majority of the first 45 minutes but failed to build on their lead and were pegged back by the former Manchester City man, Cole Palmer.",
+        "document_text": "United led for the majority of the first 45 minutes but failed to build on their lead and were pegged back by the former Manchester City man, Cole Palmer."
+      },
+      {
+        "document": "Man United vs Chelsea final score, result and highlights as Scott McTominay brace gives Ten Hag vital win",
+        "start": 1368,
+        "end": 1519,
+        "text": "The 21-year-old, who made the transfer from the Etihad Stadium to Stamford Bridge in August, stroked the ball into the far corner with deadly accuracy.",
+        "document_text": "The 21-year-old, who made the transfer from the Etihad Stadium to Stamford Bridge in August, stroked the ball into the far corner with deadly accuracy."
+      },
+      {
+        "document": "Man United vs Chelsea final score, result and highlights as Scott McTominay brace gives Ten Hag vital win",
+        "start": 1601,
+        "end": 1741,
+        "text": "But United continued to put Chelsea under pressure in the second half and after numerous attempts, McTominay headed powerfully past Sanchez.",
+        "document_text": "But United continued to put Chelsea under pressure in the second half and after numerous attempts, McTominay headed powerfully past Sanchez."
+      },
+      {
+        "document": "Man United vs Chelsea final score, result and highlights as Scott McTominay brace gives Ten Hag vital win",
+        "start": 3020,
+        "end": 3096,
+        "text": "Final score Goalscorers Man United 2 McTominay 19', 70' Chelsea 1 Palmer 45'",
+        "document_text": "Final score Goalscorers Man United 2 McTominay 19', 70' Chelsea 1 Palmer 45'"
+      },
+      {
+        "document": "Ground-breaking Gold Coast: Suns make AFLW finals for a second time",
+        "start": 11010,
+        "end": 11159,
+        "text": "Suns secure finals spot AAP Unsung hero Lucy Single has helped Gold Coast book their second AFLW finals appearance with a 14-point win over Essendon.",
+        "document_text": "Suns secure finals spot AAP Unsung hero Lucy Single has helped Gold Coast book their second AFLW finals appearance with a 14-point win over Essendon."
+      },
+      {
+        "document": "Ground-breaking Gold Coast: Suns make AFLW finals for a second time",
+        "start": 11160,
+        "end": 11436,
+        "text": "Losing midfield powerhouse Charlie Rowbottom to an ankle injury proved no obstacle in the Suns’ maiden clash with the Bombers, as they finished the regular season in fifth spot after a 6.3 (39) to 3.7 (25) victory to kick off pride round at Great Barrier Reef Arena on Friday.",
+        "document_text": "Losing midfield powerhouse Charlie Rowbottom to an ankle injury proved no obstacle in the Suns’ maiden clash with the Bombers, as they finished the regular season in fifth spot after a 6.3 (39) to 3.7 (25) victory to kick off pride round at Great Barrier Reef Arena on Friday."
+      },
+      {
+        "document": "Ground-breaking Gold Coast: Suns make AFLW finals for a second time",
+        "start": 11437,
+        "end": 11621,
+        "text": "While their men’s side have yet to make a finals appearance, this is the second time Gold Coast’s women have clinched a play-off spot, having also done so in the cancelled 2020 season.",
+        "document_text": "While their men’s side have yet to make a finals appearance, this is the second time Gold Coast’s women have clinched a play-off spot, having also done so in the cancelled 2020 season."
+      },
+      {
+        "document": "Chelsea secure last-eight spot after Raheem Sterling sinks Blackburn",
+        "start": 896,
+        "end": 1167,
+        "text": "Having played his part in Badiashile’s opening goal in the defender’s first appearance of the season with a cheeky nutmeg to combine with Conor Gallagher from a quickly-taken corner, Palmer was also involved in Sterling’s goal that sealed this victory in the second half.",
+        "document_text": "Having played his part in Badiashile’s opening goal in the defender’s first appearance of the season with a cheeky nutmeg to combine with Conor Gallagher from a quickly-taken corner, Palmer was also involved in Sterling’s goal that sealed this victory in the second half."
+      },
+      {
+        "document": "Chelsea secure last-eight spot after Raheem Sterling sinks Blackburn",
+        "start": 5736,
+        "end": 5877,
+        "text": "Brittain’s pass was intercepted by Palmer and Sterling curled home from the edge of the area to give Pochettino some welcome breathing space.",
+        "document_text": "Brittain’s pass was intercepted by Palmer and Sterling curled home from the edge of the area to give Pochettino some welcome breathing space."
+      },
+      {
+        "document": "Chelsea secure last-eight spot after Raheem Sterling sinks Blackburn",
+        "start": 5878,
+        "end": 6036,
+        "text": "Jackson should have made it even more comfortable but blazed over from close range before the post denied the outstanding Palmer a goal with a deflected shot.",
+        "document_text": "Jackson should have made it even more comfortable but blazed over from close range before the post denied the outstanding Palmer a goal with a deflected shot."
+      },
+      {
+        "document": "Breaking down each VAR intervention from wild first half of Tottenham vs Chelsea officiated by Michael Oliver",
+        "start": 4753,
+        "end": 4900,
+        "text": "Chelsea were ultimately awarded a penalty after a wild passage of play in the 31st minute where they initially put the ball in the back of the net.",
+        "document_text": "Chelsea were ultimately awarded a penalty after a wild passage of play in the 31st minute where they initially put the ball in the back of the net."
+      },
+      {
+        "document": "Breaking down each VAR intervention from wild first half of Tottenham vs Chelsea officiated by Michael Oliver",
+        "start": 5767,
+        "end": 5931,
+        "text": "After a few looks, Oliver produced a straight red card for Romero's tackle and awarded Chelsea a penalty, which Cole Palmer dispatched to even the scoreline at 1-1.",
+        "document_text": "After a few looks, Oliver produced a straight red card for Romero's tackle and awarded Chelsea a penalty, which Cole Palmer dispatched to even the scoreline at 1-1."
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 961,
+        "end": 1141,
+        "text": "The Professional Game Match Officials Limited (PGMOL), the body responsible for referees in English football, has apologised on multiple occasions for mistakes made during matches.",
+        "document_text": "The Professional Game Match Officials Limited (PGMOL), the body responsible for referees in English football, has apologised on multiple occasions for mistakes made during matches."
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 1397,
+        "end": 1440,
+        "text": "Tottenham 2-1 Liverpool: September 30, 2023",
+        "document_text": "Tottenham 2-1 Liverpool: September 30, 2023"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 2224,
+        "end": 2269,
+        "text": "Manchester United 1-0 Wolves: August 14, 2023",
+        "document_text": "Manchester United 1-0 Wolves: August 14, 2023"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 2561,
+        "end": 2598,
+        "text": "Tottenham 2-1 Brighton: April 8, 2023",
+        "document_text": "Tottenham 2-1 Brighton: April 8, 2023"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 3018,
+        "end": 3058,
+        "text": "Arsenal 1-1 Brentford: February 11, 2023",
+        "document_text": "Arsenal 1-1 Brentford: February 11, 2023"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 3368,
+        "end": 3414,
+        "text": "Crystal Palace 1-1 Brighton: February 11, 2023",
+        "document_text": "Crystal Palace 1-1 Brighton: February 11, 2023"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 3637,
+        "end": 3688,
+        "text": "Aston Villa 3-1 Manchester United: November 6, 2022",
+        "document_text": "Aston Villa 3-1 Manchester United: November 6, 2022"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 3997,
+        "end": 4046,
+        "text": "Nottingham Forest 2-2 Brentford: November 5, 2022",
+        "document_text": "Nottingham Forest 2-2 Brentford: November 5, 2022"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 4290,
+        "end": 4330,
+        "text": "Fulham 3-0 Aston Villa: October 20, 2022",
+        "document_text": "Fulham 3-0 Aston Villa: October 20, 2022"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 4511,
+        "end": 4559,
+        "text": "Manchester United 3-1 Arsenal: September 4, 2022",
+        "document_text": "Manchester United 3-1 Arsenal: September 4, 2022"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 4902,
+        "end": 4949,
+        "text": "Newcastle 0-0 Crystal Palace: September 3, 2022",
+        "document_text": "Newcastle 0-0 Crystal Palace: September 3, 2022"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 5194,
+        "end": 5233,
+        "text": "Chelsea 2-1 West Ham: September 3, 2022",
+        "document_text": "Chelsea 2-1 West Ham: September 3, 2022"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 5458,
+        "end": 5505,
+        "text": "Crystal Palace 3-1 Aston Villa: August 20, 2022",
+        "document_text": "Crystal Palace 3-1 Aston Villa: August 20, 2022"
+      },
+      {
+        "document": "VAR apology list in Premier League: Updated list of PGMOL apologies for referee mistakes in English football",
+        "start": 5723,
+        "end": 5769,
+        "text": "Everton 0-1 Manchester City: February 26, 2022",
+        "document_text": "Everton 0-1 Manchester City: February 26, 2022"
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League"
+    ],
+    "quotes": [
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 116,
+        "end": 245,
+        "text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League.",
+        "document_text": "Tessa Wullaert’s brace fired Belgium to a dramatic 3-2 home win over England in League A1 of 2023-24 UEFA Women’s Nations League."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 246,
+        "end": 400,
+        "text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty.",
+        "document_text": "Wullaert equalised for Belgium in first-half injury time before she took advantage of Georgia Stanway’s handball to fire in a 85th minute winning penalty."
+      },
+      {
+        "document": "Wullaert Fires Belgium to 3-2 Home Win over England In UEFA Women’s Nations League",
+        "start": 3962,
+        "end": 4119,
+        "text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save.",
+        "document_text": "Wullaert stepped up and fired the penalty into the bottom-left corner to put Belgium in front, despite Earps diving the correct way to try and make the save."
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "task_id": "481",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 29.779088311013766,
+  "text": "Bettors can make money by engaging in these activities:\n\n*   **Prop bets on team performance:** Prop bets are side wagers on aspects of a game, such as statistical accomplishments or in-game events (40644, 40638), and can include team props (21893, 21951) or player props (21893, 21952) that focus on performance (57070).\n*   **Deciding on individual matches or winning teams in golf:** In team golf events like the Ryder Cup or Presidents Cup, bettors can choose from various options including betting on the winning team or the outcomes of individual matches (29491). \n*   **Taking advantage of bonus offers on moneyline wins:** Using a FanDuel promo code, a bettor can bet $5 on any moneyline and receive $150 in bonus bets if their team wins (56931, 56933, 52355).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 51478,
+        "completion": 357,
+        "total": 51835
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🎰 Sports Betting Analyst Agent",
+    "sub_queries": [
+      "['who can make money with prop bets golf and moneyline bets Sporting News']",
+      "['Sporting News articles about making money through sports betting activities']",
+      "['who can make money betting on golf outcomes and moneyline bonus offers Sporting News']"
+    ],
+    "searches": [
+      {
+        "query": "Who, according to various articles from Sporting News, can make money by engaging in activities such as placing prop bets on the performance of a team at a specific point in a game, deciding on the outcome of individual matches or the winning team in golf events, and taking advantage of bonus offers when their selected team wins on moneyline bets?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.018
+      }
+    ],
+    "context_characters": 103990,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Bettors can make money by engaging in these activities:\\n\\n*   **Prop bets on team performance:** Prop bets are side wagers on aspects of a game, such as statistical accomplishments or in-game events (40644, 40638), and can include team props (21893, 21951) or player props (21893, 21952) that focus on performance (57070).\\n*   **Deciding on individual matches or winning teams in golf:** In team golf events like the Ryder Cup or Presidents Cup, bettors can choose from various options including betting on the winning team or the outcomes of individual matches (29491). \\n*   **Taking advantage of bonus offers on moneyline wins:** Using a FanDuel promo code, a bettor can bet $5 on any moneyline and receive $150 in bonus bets if their team wins (56931, 56933, 52355).\",\"lines\":[21893,21951,21952,29491,40638,40644,52355,56931,56933,57070]}"
+}

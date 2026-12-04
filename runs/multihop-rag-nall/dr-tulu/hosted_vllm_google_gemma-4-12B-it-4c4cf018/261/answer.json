@@ -1,0 +1,82 @@
+{
+  "task_id": "261",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 27.798984238062985,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 13856,
+        "completion": 1265,
+        "total": 15121
+      },
+      "usd": null,
+      "calls": 4
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 3
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite ids=\"5b4155bf-1\">",
+      "<cite ids=\"31523d89-0\">"
+    ],
+    "cited_ids": [],
+    "lenient_cited_ids": [
+      "5b4155bf-1",
+      "31523d89-0"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Taylor Swift reveals secret start to her relationship with Travis Kelce",
+        "text": "“We started hanging out right after that. So we actually had a significant amount of time that no one knew, which I’m grateful for, because we got to get to know each other.”\n\nSwift also confirmed that when she famously first attended Kelce’s game at Arrowhead Stadium in September, she",
+        "start": 1274,
+        "end": 1559,
+        "document_text": "“We started hanging out right after that.\nSo we actually had a significant amount of time that no one knew, which I’m grateful for, because we got to get to know each other.”\nSwift also confirmed that when she famously first attended Kelce’s game at Arrowhead Stadium in September, she"
+      },
+      {
+        "document": "Taylor Swift-Travis Kelce timeline: Everything to know about rumored romance between pop star, Chiefs TE",
+        "text": "game is taking place at Arrowhead Stadium, where Swift has performed herself and attended a game before. According to Al Michaels, the game will have minimal Swift coverage, though so far there has already been a mention of the superstar.\n\nOct. 15: Kelce",
+        "start": 12113,
+        "end": 12366,
+        "document_text": "game is taking place at Arrowhead Stadium, where Swift has performed herself and attended a game before.\nAccording to Al Michaels, the game will have minimal Swift coverage, though so far there has already been a mention of the superstar.\nOct.\n15: Kelce"
+      }
+    ],
+    "cited": [
+      {
+        "id": "5b4155bf-1",
+        "tool": "google_search",
+        "docid": "3324",
+        "title": "Taylor Swift reveals secret start to her relationship with Travis Kelce",
+        "url": "https://corpus.local/chunks/3324"
+      },
+      {
+        "id": "31523d89-0",
+        "tool": "google_search",
+        "docid": "697",
+        "title": "Taylor Swift-Travis Kelce timeline: Everything to know about rumored romance between pop star, Chiefs TE",
+        "url": "https://corpus.local/chunks/697"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "31523d89-0",
+      "5b4155bf-1"
+    ],
+    "model_calls": 4,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

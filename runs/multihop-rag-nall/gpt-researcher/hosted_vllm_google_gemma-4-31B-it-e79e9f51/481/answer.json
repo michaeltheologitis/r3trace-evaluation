@@ -1,0 +1,54 @@
+{
+  "task_id": "481",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 182.80628406186588,
+  "text": "Based on the provided text, the following people can make money through these activities:\n\n*   **Bettors:** In team golf events, bettors can engage in activities such as betting on the winning team, the outcomes of individual matches, or prop bets (for example, who makes more birdies or which team scores the highest in a round) (Line 29491).\n*   **Users of \"Best Bets\" recommendations:** According to a *Sporting News* article on NFL Best Bets, the authors handpick value opportunities on SuperDraft and Caesars to tell users \"exactly how and why you should attack the books to make some money\" (Line 16402).\n*   **New customers using FanDuel promo codes:** New customers who use a FanDuel promo code link to sign up and bet at least $5 on any moneyline can receive $150 in bonus bets if their team wins (Lines 52352, 52353, 52355).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 51934,
+        "completion": 342,
+        "total": 52276
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🎰 Sports Betting Expert Agent",
+    "sub_queries": [
+      "Sporting News who can make money with team prop bets and golf tournament winners",
+      "Sporting News betting on individual match outcomes and golf winning teams",
+      "Sporting News moneyline bet bonus offers for winning teams"
+    ],
+    "searches": [
+      {
+        "query": "Who, according to various articles from Sporting News, can make money by engaging in activities such as placing prop bets on the performance of a team at a specific point in a game, deciding on the outcome of individual matches or the winning team in golf events, and taking advantage of bonus offers when their selected team wins on moneyline bets?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 104352,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided text, the following people can make money through these activities:\\n\\n*   **Bettors:** In team golf events, bettors can engage in activities such as betting on the winning team, the outcomes of individual matches, or prop bets (for example, who makes more birdies or which team scores the highest in a round) (Line 29491).\\n*   **Users of \\\"Best Bets\\\" recommendations:** According to a *Sporting News* article on NFL Best Bets, the authors handpick value opportunities on SuperDraft and Caesars to tell users \\\"exactly how and why you should attack the books to make some money\\\" (Line 16402).\\n*   **New customers using FanDuel promo codes:** New customers who use a FanDuel promo code link to sign up and bet at least $5 on any moneyline can receive $150 in bonus bets if their team wins (Lines 52352, 52353, 52355).\",\"lines\":[16402,29491,52352,52353,52355]}"
+}

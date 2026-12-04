@@ -1,0 +1,31 @@
+{
+  "task_id": "1413",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 722.2169604839291,
+  "text": "Based on the provided context, there are inconsistencies in the reported battery life improvements for the Steam Deck OLED between the Polygon and Engadget reports:\n\n*   **Polygon reporting:** Valve's claim is a 30-50% increase in longevity (lines 165, 170, 200). In a specific test playing *Hades*, Polygon measured a 62% increase in playtime compared to an 18-month-old original model (line 170).\n*   **Engadget reporting:** In a test playing *Hades*, Engadget recorded that the OLED lasted 4 hours and 23 minutes, while the original died after 2 hours and 42 minutes, which they calculated as a 62% improvement (lines 105, 106, 107). However, in a stress test playing *Elden Ring*, Engadget reported the OLED battery lasted about 40% longer than the original (line 108).\n\nAdditionally, while both reports mention a 2.5-meter charging cable (lines 44, 173, 225), they provide different figures for the price of the 512GB OLED model:\n*   **Polygon:** Reports the 512GB OLED costs $549 (lines 260, 266).\n*   **Engadget:** Reports the 512GB OLED costs $550 (line 90).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 17248,
+        "completion": 326,
+        "total": 17574
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 17248,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Based on the provided context, there are inconsistencies in the reported battery life improvements for the Steam Deck OLED between the Polygon and Engadget reports:\\n\\n*   **Polygon reporting:** Valve's claim is a 30-50% increase in longevity (lines 165, 170, 200). In a specific test playing *Hades*, Polygon measured a 62% increase in playtime compared to an 18-month-old original model (line 170).\\n*   **Engadget reporting:** In a test playing *Hades*, Engadget recorded that the OLED lasted 4 hours and 23 minutes, while the original died after 2 hours and 42 minutes, which they calculated as a 62% improvement (lines 105, 106, 107). However, in a stress test playing *Elden Ring*, Engadget reported the OLED battery lasted about 40% longer than the original (line 108).\\n\\nAdditionally, while both reports mention a 2.5-meter charging cable (lines 44, 173, 225), they provide different figures for the price of the 512GB OLED model:\\n*   **Polygon:** Reports the 512GB OLED costs $549 (lines 260, 266).\\n*   **Engadget:** Reports the 512GB OLED costs $550 (line 90).\",\"lines\":[2963,2964,2965,2966,2976,2985,20179,20204,51397,51400,51405,51411],\"rag_lines\":[44,90,105,106,107,108,165,170,173,200,225,260,266]}"
+}

@@ -1,0 +1,50 @@
+{
+  "task_id": "592",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 64.1490468030097,
+  "text": "The Sporting News did not fail to publish a report on Caesars Sportsbook's expected offer for new sign-ups in Vermont; it published a report titled \"[DOC] Vermont Sportsbook Promos and Sports Betting Launch News\" on September 26, 2023, which included details that Caesars is expected to offer new sign-ups up to a $1,000 Bonus Bet if their first bet loses (Lines 2560, 2731). The coverage of Caesars Sportsbook's betting options was consistent, as multiple sources describe its wide range of markets, different bet types, and live betting platform (Lines 2732, 26456, 26457, 24393).\n\n**Reference Lines:**\n2560: [DOC] Vermont Sportsbook Promos and Sports Betting Launch News | Sporting News | 2023-09-26\n2731: We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to receive up to a $1,000 Bonus Bet if their first bet loses.\n2732: Caesars covers wide range of markets and different bet types while also featuring a terrific live betting platform.\n26456: It has a wide range of bets for the PGA Tour and other major events, such as winning margin, top finishes, and live betting props.\n26457: Caesars is known for its strong selection of bets and live betting interface.\n24393: BETS & BOOSTS: Caesars Sportsbook offers odds boosts, parlays, Same Game Parlays and Quick Picks.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 36447,
+        "completion": 480,
+        "total": 36927
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "📰 Journalism & Media Analyst",
+    "sub_queries": [
+      "Caesars Sportsbook Vermont betting options coverage consistency"
+    ],
+    "searches": [
+      {
+        "query": "Did the Sporting News fail to publish a report on Caesars Sportsbook's expected offer for new sign-ups in Vermont on September 26, 2023, and was the coverage of Caesars Sportsbook's betting options consistent?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.006
+      }
+    ],
+    "context_characters": 52450,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The Sporting News did not fail to publish a report on Caesars Sportsbook's expected offer for new sign-ups in Vermont; it published a report titled \\\"[DOC] Vermont Sportsbook Promos and Sports Betting Launch News\\\" on September 26, 2023, which included details that Caesars is expected to offer new sign-ups up to a $1,000 Bonus Bet if their first bet loses (Lines 2560, 2731). The coverage of Caesars Sportsbook's betting options was consistent, as multiple sources describe its wide range of markets, different bet types, and live betting platform (Lines 2732, 26456, 26457, 24393).\\n\\n**Reference Lines:**\\n2560: [DOC] Vermont Sportsbook Promos and Sports Betting Launch News | Sporting News | 2023-09-26\\n2731: We expect Caesars to offer the same offer in VT is has elsewhere, with new sign-ups eligible to receive up to a $1,000 Bonus Bet if their first bet loses.\\n2732: Caesars covers wide range of markets and different bet types while also featuring a terrific live betting platform.\\n26456: It has a wide range of bets for the PGA Tour and other major events, such as winning margin, top finishes, and live betting props.\\n26457: Caesars is known for its strong selection of bets and live betting interface.\\n24393: BETS & BOOSTS: Caesars Sportsbook offers odds boosts, parlays, Same Game Parlays and Quick Picks.\",\"lines\":[2560,2731,2732,24393,26456,26457]}"
+}

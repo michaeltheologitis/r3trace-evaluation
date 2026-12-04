@@ -1,0 +1,418 @@
+{
+  "task_id": "2133",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 2983.3136215520126,
+  "text": "The provided documents describe serious potential health complications for both Influenza (like sepsis and septic shock) and GLP-1 agonist medications (like gastroparesis, pancreatitis, and bowel obstruction), but the task asks if the Influenza article links to *minor* health issues, which is not supported by the evidence.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 16155425,
+        "completion": 37169,
+        "total": 16192594
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+      "start": 295,
+      "end": 386,
+      "text": "'But for some, the influenza virus can lead to severe illness, hospitalization — even death.'",
+      "document_text": "But for some, the influenza virus can lead to severe illness, hospitalization — even death."
+    },
+    {
+      "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+      "start": 1815,
+      "end": 2024,
+      "text": "'As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia. This led to sepsis, which quickly turned to septic shock.'",
+      "document_text": "As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia.\nThis led to sepsis, which quickly turned to septic shock."
+    },
+    {
+      "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+      "start": 2408,
+      "end": 2558,
+      "text": "'After five days, Miller experienced a rare complication. \"A known complication of that form of life support is amputation,\" she told Fox News Digital.'",
+      "document_text": "After five days, Miller experienced a rare complication.\n\"A known complication of that form of life support is amputation,\" she told Fox News Digital."
+    },
+    {
+      "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+      "start": 4075,
+      "end": 4159,
+      "text": "'A viral illness like influenza can set you up for something more serious further on.'",
+      "document_text": "A viral illness like influenza can set you up for something more serious further on."
+    },
+    {
+      "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+      "start": 6827,
+      "end": 6948,
+      "text": "'Overall, Miller urged, \"don't dismiss the flu as just the flu. It's so much more than that. And it can be life-altering.\"'",
+      "document_text": "Overall, Miller urged, \"don't dismiss the flu as just the flu.\nIt's so much more than that.\nAnd it can be life-altering.\""
+    },
+    {
+      "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+      "start": 138,
+      "end": 344,
+      "text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA.",
+      "document_text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA."
+    },
+    {
+      "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+      "start": 581,
+      "end": 827,
+      "text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss).",
+      "document_text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss)."
+    },
+    {
+      "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+      "start": 1159,
+      "end": 1393,
+      "text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated.",
+      "document_text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"The provided documents describe serious potential health complications for both Influenza (like sepsis and septic shock) and GLP-1 agonist medications (like gastroparesis, pancreatitis, and bowel obstruction), but the task asks if the Influenza article links to *minor* health issues, which is not supported by the evidence.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "The provided documents describe serious potential health complications for both Influenza (like sepsis and septic shock) and GLP-1 agonist medications (like gastroparesis, pancreatitis, and bowel obstruction)",
+      "start": 0,
+      "end": 208,
+      "documents": [
+        "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study"
+      ],
+      "quotes": [
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 295,
+          "end": 386,
+          "text": "'But for some, the influenza virus can lead to severe illness, hospitalization — even death.'",
+          "document_text": "But for some, the influenza virus can lead to severe illness, hospitalization — even death."
+        },
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 1815,
+          "end": 2024,
+          "text": "'As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia. This led to sepsis, which quickly turned to septic shock.'",
+          "document_text": "As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia.\nThis led to sepsis, which quickly turned to septic shock."
+        },
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 2408,
+          "end": 2558,
+          "text": "'After five days, Miller experienced a rare complication. \"A known complication of that form of life support is amputation,\" she told Fox News Digital.'",
+          "document_text": "After five days, Miller experienced a rare complication.\n\"A known complication of that form of life support is amputation,\" she told Fox News Digital."
+        },
+        {
+          "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+          "start": 138,
+          "end": 344,
+          "text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA.",
+          "document_text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA."
+        },
+        {
+          "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+          "start": 581,
+          "end": 827,
+          "text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss).",
+          "document_text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss)."
+        },
+        {
+          "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+          "start": 1159,
+          "end": 1393,
+          "text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated.",
+          "document_text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated."
+        }
+      ]
+    },
+    {
+      "text": "the task asks if the Influenza article links to *minor* health issues, which is not supported by the evidence.",
+      "start": 214,
+      "end": 324,
+      "documents": [
+        "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’"
+      ],
+      "quotes": [
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 295,
+          "end": 386,
+          "text": "'But for some, the influenza virus can lead to severe illness, hospitalization — even death.'",
+          "document_text": "But for some, the influenza virus can lead to severe illness, hospitalization — even death."
+        },
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 1815,
+          "end": 2024,
+          "text": "'As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia. This led to sepsis, which quickly turned to septic shock.'",
+          "document_text": "As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia.\nThis led to sepsis, which quickly turned to septic shock."
+        },
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 2408,
+          "end": 2558,
+          "text": "'After five days, Miller experienced a rare complication. \"A known complication of that form of life support is amputation,\" she told Fox News Digital.'",
+          "document_text": "After five days, Miller experienced a rare complication.\n\"A known complication of that form of life support is amputation,\" she told Fox News Digital."
+        },
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 4075,
+          "end": 4159,
+          "text": "'A viral illness like influenza can set you up for something more serious further on.'",
+          "document_text": "A viral illness like influenza can set you up for something more serious further on."
+        },
+        {
+          "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+          "start": 6827,
+          "end": 6948,
+          "text": "'Overall, Miller urged, \"don't dismiss the flu as just the flu. It's so much more than that. And it can be life-altering.\"'",
+          "document_text": "Overall, Miller urged, \"don't dismiss the flu as just the flu.\nIt's so much more than that.\nAnd it can be life-altering.\""
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+      "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+      "Attorney general going after Jeffrey Epstein's estate says she was fired for her dogged pursuit: 'My bar license, my integrity were more important to me'",
+      "ASX set to rise ahead of inflation report after big tech lifts Wall Street",
+      "10 scorching-hot discoveries made about the sun in 2023",
+      "Founders, are events useful?",
+      "Top ten craziest fight endings in boxing history – Floyd Mayweather’s ruthless KO, Mike Tyson’s bite and a baffled Lennox Lewis",
+      "In the end, the FTX trial was about the friends screwed along the way",
+      "The Crown: What is fact and what is fiction on season 6?",
+      "When do the clocks change in 2023?",
+      "USC basketball futures odds to win Pac-12, NCAA tourney ahead of Bronny James collegiate debut",
+      "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+      "Pittsburgh boy, 10, needs second liver transplant to save his life: ‘Only possible through love’"
+    ],
+    "quotes": [
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 1605,
+        "end": 1738,
+        "text": "Patel described AI as a \"transformative force that has the potential to revolutionize health care delivery, research and operations.\"",
+        "document_text": "Patel described AI as a \"transformative force that has the potential to revolutionize health care delivery, research and operations.\""
+      },
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 2118,
+        "end": 2199,
+        "text": "\"While AI brings forth myriad benefits, it also carries inherent risks,\" he said.",
+        "document_text": "\"While AI brings forth myriad benefits, it also carries inherent risks,\" he said."
+      },
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 2200,
+        "end": 2345,
+        "text": "\"A CAIO provides the necessary oversight to ensure that the implementation of AI is ethical, responsible and in line with regulatory guidelines.\"",
+        "document_text": "\"A CAIO provides the necessary oversight to ensure that the implementation of AI is ethical, responsible and in line with regulatory guidelines.\""
+      },
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 8654,
+        "end": 8817,
+        "text": "\"By recognizing AI’s limitations and actively working to address them, we can harness AI's potential while safeguarding the core values of our health care system.\"",
+        "document_text": "\"By recognizing AI’s limitations and actively working to address them, we can harness AI's potential while safeguarding the core values of our health care system.\""
+      },
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 8818,
+        "end": 8899,
+        "text": "\"AI models are, by nature, a reflection of the data they're trained on,\" he said.",
+        "document_text": "\"AI models are, by nature, a reflection of the data they're trained on,\" he said."
+      },
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 8900,
+        "end": 9025,
+        "text": "\"If this data contains biases — whether racial, gender-based or from other sources — the models may perpetuate these biases.\"",
+        "document_text": "\"If this data contains biases — whether racial, gender-based or from other sources — the models may perpetuate these biases.\""
+      },
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 9026,
+        "end": 9149,
+        "text": "\"There is the additional risk that humans will become overly reliant on AI, leading to a phenomenon called \"automation bias.\"",
+        "document_text": "There is the additional risk that humans will become overly reliant on AI, leading to a phenomenon called \"automation bias."
+      },
+      {
+        "document": "Mayo Clinic sees AI as 'transformative force' in health care, appoints Dr. Bhavik Patel as chief AI officer",
+        "start": 9266,
+        "end": 9382,
+        "text": "\"In health care, understanding the ‘why’ behind a diagnosis or recommendation is as crucial as the result,\" he said.",
+        "document_text": "\"In health care, understanding the ‘why’ behind a diagnosis or recommendation is as crucial as the result,\" he said."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 295,
+        "end": 386,
+        "text": "'But for some, the influenza virus can lead to severe illness, hospitalization — even death.'",
+        "document_text": "But for some, the influenza virus can lead to severe illness, hospitalization — even death."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 1815,
+        "end": 2024,
+        "text": "'As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia. This led to sepsis, which quickly turned to septic shock.'",
+        "document_text": "As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia.\nThis led to sepsis, which quickly turned to septic shock."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 2408,
+        "end": 2558,
+        "text": "'After five days, Miller experienced a rare complication. \"A known complication of that form of life support is amputation,\" she told Fox News Digital.'",
+        "document_text": "After five days, Miller experienced a rare complication.\n\"A known complication of that form of life support is amputation,\" she told Fox News Digital."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 4075,
+        "end": 4159,
+        "text": "'A viral illness like influenza can set you up for something more serious further on.'",
+        "document_text": "A viral illness like influenza can set you up for something more serious further on."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 6827,
+        "end": 6948,
+        "text": "'Overall, Miller urged, \"don't dismiss the flu as just the flu. It's so much more than that. And it can be life-altering.\"'",
+        "document_text": "Overall, Miller urged, \"don't dismiss the flu as just the flu.\nIt's so much more than that.\nAnd it can be life-altering.\""
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 138,
+        "end": 344,
+        "text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA.",
+        "document_text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA."
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 581,
+        "end": 827,
+        "text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss).",
+        "document_text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss)."
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 1159,
+        "end": 1393,
+        "text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated.",
+        "document_text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated."
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 2524,
+        "end": 2671,
+        "text": "Although these complications were rare, the researchers found them concerning, given that millions of people are using these medications worldwide.",
+        "document_text": "Although these complications were rare, the researchers found them concerning, given that millions of people are using these medications worldwide."
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 3257,
+        "end": 3402,
+        "text": "Given the wide use of these drugs, these adverse events, although rare, must be considered by patients thinking about using them for weight loss.",
+        "document_text": "Given the wide use of these drugs, these adverse events, although rare, must be considered by patients thinking about using them for weight loss."
+      },
+      {
+        "document": "Pittsburgh boy, 10, needs second liver transplant to save his life: ‘Only possible through love’",
+        "start": 2342,
+        "end": 2446,
+        "text": "His failing liver is affecting his lung function and his ammonia levels,\" Goeller told Fox News Digital.",
+        "document_text": "His failing liver is affecting his lung function and his ammonia levels,\" Goeller told Fox News Digital."
+      },
+      {
+        "document": "Pittsburgh boy, 10, needs second liver transplant to save his life: ‘Only possible through love’",
+        "start": 2871,
+        "end": 3066,
+        "text": "Those include not being able to grow normally and not getting the proper levels of oxygen to his body and brain, because the blood is being shunted away from the liver,\" he told Fox News Digital.",
+        "document_text": "Those include not being able to grow normally and not getting the proper levels of oxygen to his body and brain, because the blood is being shunted away from the liver,\" he told Fox News Digital."
+      },
+      {
+        "document": "Pittsburgh boy, 10, needs second liver transplant to save his life: ‘Only possible through love’",
+        "start": 5029,
+        "end": 5174,
+        "text": "While Mazariegos noted that the allocation policy is slowly improving, it's still imperfect and doesn't always prioritize children appropriately.",
+        "document_text": "While Mazariegos noted that the allocation policy is slowly improving, it's still imperfect and doesn't always prioritize children appropriately."
+      },
+      {
+        "document": "Pittsburgh boy, 10, needs second liver transplant to save his life: ‘Only possible through love’",
+        "start": 5175,
+        "end": 5248,
+        "text": "Each year, dozens of children in the U.S. die while awaiting a new liver.",
+        "document_text": "Each year, dozens of children in the U.S. die while awaiting a new liver."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+      "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study"
+    ],
+    "quotes": [
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 295,
+        "end": 386,
+        "text": "'But for some, the influenza virus can lead to severe illness, hospitalization — even death.'",
+        "document_text": "But for some, the influenza virus can lead to severe illness, hospitalization — even death."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 1815,
+        "end": 2024,
+        "text": "'As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia. This led to sepsis, which quickly turned to septic shock.'",
+        "document_text": "As Miller would later learn, her influenza had caused bilateral bacterial pneumonia — which affects both lungs and is more severe than viral pneumonia.\nThis led to sepsis, which quickly turned to septic shock."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 2408,
+        "end": 2558,
+        "text": "'After five days, Miller experienced a rare complication. \"A known complication of that form of life support is amputation,\" she told Fox News Digital.'",
+        "document_text": "After five days, Miller experienced a rare complication.\n\"A known complication of that form of life support is amputation,\" she told Fox News Digital."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 4075,
+        "end": 4159,
+        "text": "'A viral illness like influenza can set you up for something more serious further on.'",
+        "document_text": "A viral illness like influenza can set you up for something more serious further on."
+      },
+      {
+        "document": "After losing her leg to the flu, Virginia woman urges people to get vaccinated: ‘Don’t waste time’",
+        "start": 6827,
+        "end": 6948,
+        "text": "'Overall, Miller urged, \"don't dismiss the flu as just the flu. It's so much more than that. And it can be life-altering.\"'",
+        "document_text": "Overall, Miller urged, \"don't dismiss the flu as just the flu.\nIt's so much more than that.\nAnd it can be life-altering.\""
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 138,
+        "end": 344,
+        "text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA.",
+        "document_text": "Popular weight loss drugs like Wegovy and Ozempic could increase the risk of stomach paralysis as well as several other serious gastrointestinal conditions , according to a study published Thursday in JAMA."
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 581,
+        "end": 827,
+        "text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss).",
+        "document_text": "The risk was linked to all semaglutides, a class of medications known as GLP-1 receptor agonists — including Ozempic (prescribed for diabetes management ), Wegovy (prescribed for weight loss), Rybelsus (type 2 diabetes) and Saxenda (weight loss)."
+      },
+      {
+        "document": "Ozempic, Wegovy may be linked to stomach paralysis and other digestive issues in large-scale study",
+        "start": 1159,
+        "end": 1393,
+        "text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated.",
+        "document_text": "In addition to stomach paralysis, the drugs were linked to a greater risk of pancreatitis (inflammation of the pancreas) and bowel obstruction, which prevents food from passing through the small or large intestine, the release stated."
+      }
+    ]
+  }
+}

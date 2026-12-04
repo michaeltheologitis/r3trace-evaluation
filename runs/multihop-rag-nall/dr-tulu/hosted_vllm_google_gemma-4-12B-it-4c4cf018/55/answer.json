@@ -1,0 +1,100 @@
+{
+  "task_id": "55",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 49.096134735038504,
+  "text": "Yes",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 77371,
+        "completion": 2435,
+        "total": 79806
+      },
+      "usd": null,
+      "calls": 10
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+      "text": "When the Seahawks and Cowboys meet in Dallas on \"Thursday Night Football\" to open NFL Week 13 (8:15 p.m. ET, Amazon Prime Video), it will be a prime-time matchup featuring two potential playoff teams",
+      "start": 143,
+      "end": 342,
+      "document_text": "When the Seahawks and Cowboys meet in Dallas on \"Thursday Night Football\" to open NFL Week 13 (8:15 p.m.\nET, Amazon Prime Video), it will be a prime-time matchup featuring two potential playoff teams"
+    },
+    {
+      "document": "NFL standings: Updated AFC, NFC playoff picture for Week 13 of 2023 season",
+      "text": "a dominant offensive performance against the Eagles. They made a statement that they are the new team to beat in the conference, wherever they play. Up three games on the Rams and Seahawks, another division title is coming, too.\n\n3. Detroit Lions (9-3), first",
+      "start": 4083,
+      "end": 4341,
+      "document_text": "a dominant offensive performance against the Eagles.\nThey made a statement that they are the new team to beat in the conference, wherever they play.\nUp three games on the Rams and Seahawks, another division title is coming, too.\n3.\nDetroit Lions (9-3), first"
+    }
+  ],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "answered_by": "search_agent",
+    "stopped_reason": "natural",
+    "tool_calls": {
+      "google_search": 9
+    },
+    "tool_calls_over_limit": 0,
+    "tool_calls_failed": 0,
+    "cite_tags": [
+      "<cite id=\"9f5fc6bd-1\">",
+      "<cite id=\"9f5fc6bd-3\">"
+    ],
+    "cited_ids": [
+      "9f5fc6bd-1",
+      "9f5fc6bd-3"
+    ],
+    "lenient_cited_ids": [
+      "9f5fc6bd-1",
+      "9f5fc6bd-3"
+    ],
+    "lenient_quotes": [
+      {
+        "document": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "text": "When the Seahawks and Cowboys meet in Dallas on \"Thursday Night Football\" to open NFL Week 13 (8:15 p.m. ET, Amazon Prime Video), it will be a prime-time matchup featuring two potential playoff teams",
+        "start": 143,
+        "end": 342,
+        "document_text": "When the Seahawks and Cowboys meet in Dallas on \"Thursday Night Football\" to open NFL Week 13 (8:15 p.m.\nET, Amazon Prime Video), it will be a prime-time matchup featuring two potential playoff teams"
+      },
+      {
+        "document": "NFL standings: Updated AFC, NFC playoff picture for Week 13 of 2023 season",
+        "text": "a dominant offensive performance against the Eagles. They made a statement that they are the new team to beat in the conference, wherever they play. Up three games on the Rams and Seahawks, another division title is coming, too.\n\n3. Detroit Lions (9-3), first",
+        "start": 4083,
+        "end": 4341,
+        "document_text": "a dominant offensive performance against the Eagles.\nThey made a statement that they are the new team to beat in the conference, wherever they play.\nUp three games on the Rams and Seahawks, another division title is coming, too.\n3.\nDetroit Lions (9-3), first"
+      }
+    ],
+    "cited": [
+      {
+        "id": "9f5fc6bd-1",
+        "tool": "google_search",
+        "docid": "4208",
+        "title": "Seahawks-Cowboys Fantasy Start 'Em Sit 'Em Week 13: Should you start Zach Charbonnet, Jake Ferguson on TNF?",
+        "url": "https://corpus.local/chunks/4208"
+      },
+      {
+        "id": "9f5fc6bd-3",
+        "tool": "google_search",
+        "docid": "363",
+        "title": "NFL standings: Updated AFC, NFC playoff picture for Week 13 of 2023 season",
+        "url": "https://corpus.local/chunks/363"
+      }
+    ],
+    "unknown_cited_ids": [],
+    "cited_anywhere": [
+      "9f5fc6bd-1",
+      "9f5fc6bd-3"
+    ],
+    "model_calls": 10,
+    "refused_calls": 0,
+    "other_requests": []
+  },
+  "answer_parsed": "{\"answer\":\"Yes\",\"lines\":[]}"
+}

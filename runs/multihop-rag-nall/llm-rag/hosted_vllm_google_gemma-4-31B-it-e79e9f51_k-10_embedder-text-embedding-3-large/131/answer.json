@@ -1,0 +1,31 @@
+{
+  "task_id": "131",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 669.1513823430287,
+  "text": "Based on the provided text, Sam Bankman-Fried founded the cryptocurrency exchange FTX (lines 34, 41, 44, 45). Bankman-Fried established it after \"wildly successful arbitrage\" at Alameda Research (line 34). Regarding the handling of risk and customer bets, the text states that FTX had a \"risk engine\" (line 74) and a process where accounts \"will automatically sell collateral to limit their losses\" (line 104), a process known as liquidation (lines 105, 106, 107).\n\nReference: Lines 34, 41, 44, 45, 74, 104, 105, 106, 107.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 3295,
+        "completion": 171,
+        "total": 3466
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "truncation": {
+    "truncated": false,
+    "window": 262144,
+    "budget": 235929,
+    "tokenizer": "server",
+    "request_tokens": 3295,
+    "document_tokens_before": null,
+    "document_tokens_after": null
+  },
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Based on the provided text, Sam Bankman-Fried founded the cryptocurrency exchange FTX (lines 34, 41, 44, 45). Bankman-Fried established it after \\\"wildly successful arbitrage\\\" at Alameda Research (line 34). Regarding the handling of risk and customer bets, the text states that FTX had a \\\"risk engine\\\" (line 74) and a process where accounts \\\"will automatically sell collateral to limit their losses\\\" (line 104), a process known as liquidation (lines 105, 106, 107).\\n\\nReference: Lines 34, 41, 44, 45, 74, 104, 105, 106, 107.\",\"lines\":[1219,1220,1221,1222,9191,9194,9195,28418,28426],\"rag_lines\":[34,41,44,45,74,104,105,106,107]}"
+}

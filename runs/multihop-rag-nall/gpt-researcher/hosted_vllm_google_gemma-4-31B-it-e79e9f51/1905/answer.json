@@ -1,0 +1,54 @@
+{
+  "task_id": "1905",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 203.40426236600615,
+  "text": "According to Sporting News, sportsbooks are the entities that perform these actions:\n\n*   **Welcome bonuses with requirements:** Sportsbooks offer welcome bonuses that have specific requirements (29493) or wagering requirements (21756, 21759) that users should read before accepting (5478, 50047).\n*   **Modifying lines due to injuries or roster changes:** Every sportsbook adjusts lines or odds for legitimate reasons, such as a roster move or an injury (55372). Additionally, oddsmakers use injury and roster news to develop lines and odds (55286).\n*   **Tightening NBA Rookie of the Year odds:** Sportsbooks gather information as the season starts and \"begin to tighten the NBA Rookie of the Year lines in response\" (50082).\n*   **Adjusting odds to manage liability:** Sportsbooks adjust odds to balance their liability when a significant amount of money is placed on a particular participant or team (31195, 31197). They may also offer better odds on some teams to \"lay off\" higher liabilities for specific teams (55334).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 50090,
+        "completion": 385,
+        "total": 50475
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🏀 Sports Betting Analyst Agent",
+    "sub_queries": [
+      "Sporting News sportsbooks welcome bonus requirements and line adjustments for injuries",
+      "Sporting News NBA Rookie of the Year odds tightening and sportsbook liability management",
+      "which sportsbooks according to Sporting News adjust odds for roster changes and heavy betting"
+    ],
+    "searches": [
+      {
+        "query": "What are the entities that, according to Sporting News, not only offer welcome bonuses with specific requirements but also modify their betting lines in response to events like injuries or roster changes, and tighten NBA Rookie of the Year odds, all while adjusting odds to manage their liability when heavy betting occurs on a particular team or individual?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.008
+      }
+    ],
+    "context_characters": 97685,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"According to Sporting News, sportsbooks are the entities that perform these actions:\\n\\n*   **Welcome bonuses with requirements:** Sportsbooks offer welcome bonuses that have specific requirements (29493) or wagering requirements (21756, 21759) that users should read before accepting (5478, 50047).\\n*   **Modifying lines due to injuries or roster changes:** Every sportsbook adjusts lines or odds for legitimate reasons, such as a roster move or an injury (55372). Additionally, oddsmakers use injury and roster news to develop lines and odds (55286).\\n*   **Tightening NBA Rookie of the Year odds:** Sportsbooks gather information as the season starts and \\\"begin to tighten the NBA Rookie of the Year lines in response\\\" (50082).\\n*   **Adjusting odds to manage liability:** Sportsbooks adjust odds to balance their liability when a significant amount of money is placed on a particular participant or team (31195, 31197). They may also offer better odds on some teams to \\\"lay off\\\" higher liabilities for specific teams (55334).\",\"lines\":[5478,21756,21759,29493,31195,31197,50047,50082,55286,55334,55372]}"
+}

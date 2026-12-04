@@ -1,0 +1,154 @@
+{
+  "task_id": "376",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 4691.89858275099,
+  "text": "Yes. The Sporting News article (b87514) explicitly identifies Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba as potential 'busts' for the week, suggesting they may underperform. In contrast, the CBSSports.com article (6efa8a) discusses Najee Harris's past performance (noting he had one of his best games of the year against Cincinnati) rather than making future performance predictions.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 13446810,
+        "completion": 71894,
+        "total": 13518704
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "start": 14023,
+      "end": 14128,
+      "text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+      "document_text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+    },
+    {
+      "document": "Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver",
+      "start": 4611,
+      "end": 4779,
+      "text": "Beware of Terry McLaurin (vs. Dolphins), Puka Nacua and Tutu Atwell (vs. Browns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week.",
+      "document_text": "Beware of Terry McLaurin (vs.\nDolphins), Puka Nacua and Tutu Atwell (vs.\nBrowns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes. The Sporting News article (b87514) explicitly identifies Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba as potential 'busts' for the week, suggesting they may underperform. In contrast, the CBSSports.com article (6efa8a) discusses Najee Harris's past performance (noting he had one of his best games of the year against Cincinnati) rather than making future performance predictions.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "The Sporting News article (b87514) explicitly identifies Terry McLaurin, Puka Nacua, Tutu Atwell, Drake London, Tyler Lockett, and Jaxon Smith-Njigba as potential 'busts' for the week, suggesting they may underperform.",
+      "start": 5,
+      "end": 223,
+      "documents": [
+        "Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver",
+          "start": 4611,
+          "end": 4779,
+          "text": "Beware of Terry McLaurin (vs. Dolphins), Puka Nacua and Tutu Atwell (vs. Browns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week.",
+          "document_text": "Beware of Terry McLaurin (vs.\nDolphins), Puka Nacua and Tutu Atwell (vs.\nBrowns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week."
+        }
+      ]
+    },
+    {
+      "text": "In contrast, the CBSSports.com article (6efa8a) discusses Najee Harris's past performance (noting he had one of his best games of the year against Cincinnati) rather than making future performance predictions.",
+      "start": 224,
+      "end": 433,
+      "documents": [
+        "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game"
+      ],
+      "quotes": [
+        {
+          "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+          "start": 14023,
+          "end": 14128,
+          "text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+          "document_text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 2769,
+        "end": 2882,
+        "text": "SITS: Tyler Lockett (flex at best), Geno Smith, Jaxon Smith-Njigba, Zach Charbonnet, Michael Gallup, Seahawks DST",
+        "document_text": "SITS: Tyler Lockett (flex at best), Geno Smith, Jaxon Smith-Njigba, Zach Charbonnet, Michael Gallup, Seahawks DST"
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 5390,
+        "end": 5403,
+        "text": "STARTS: ... Drake London, ...",
+        "document_text": "Drake London,"
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 14023,
+        "end": 14128,
+        "text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+        "document_text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 18951,
+        "end": 18980,
+        "text": "STARTS: ... Terry McLaurin (low-end WR2), ...",
+        "document_text": "Terry McLaurin (low-end WR2),"
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 22951,
+        "end": 23152,
+        "text": "It is silly to say the Rams passing game is struggling when Matthew Stafford just threw four touchdowns, but Cooper Kupp looked like he played hurt last week and Puka Nacua didn't look that much better.",
+        "document_text": "It's silly to say the Rams passing game is struggling when Matthew Stafford just threw four touchdowns, but Cooper Kupp looked like he played hurt last week and Puka Nacua didn't look that much better."
+      },
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 23459,
+        "end": 23471,
+        "text": "SITS: ... Tutu Atwell, ...",
+        "document_text": "Tutu Atwell,"
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver",
+        "start": 4611,
+        "end": 4779,
+        "text": "Beware of Terry McLaurin (vs. Dolphins), Puka Nacua and Tutu Atwell (vs. Browns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week.",
+        "document_text": "Beware of Terry McLaurin (vs.\nDolphins), Puka Nacua and Tutu Atwell (vs.\nBrowns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+      "Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver"
+    ],
+    "quotes": [
+      {
+        "document": "Fantasy Football Week 13 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "start": 14023,
+        "end": 14128,
+        "text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year.",
+        "document_text": "But they also ran the ball effectively at Cincinnati -- Najee Harris had one of his best games this year."
+      },
+      {
+        "document": "Fantasy Football WR PPR Rankings Week 13: Who to start, best sleepers at wide receiver",
+        "start": 4611,
+        "end": 4779,
+        "text": "Beware of Terry McLaurin (vs. Dolphins), Puka Nacua and Tutu Atwell (vs. Browns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week.",
+        "document_text": "Beware of Terry McLaurin (vs.\nDolphins), Puka Nacua and Tutu Atwell (vs.\nBrowns), Drake London (@ Jets), and Tyler Lockett and Jaxon Smith-Njigba (@ Cowboys) this week."
+      }
+    ]
+  }
+}

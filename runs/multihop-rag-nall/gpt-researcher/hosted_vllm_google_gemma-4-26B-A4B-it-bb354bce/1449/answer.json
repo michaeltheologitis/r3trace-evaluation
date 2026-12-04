@@ -1,0 +1,50 @@
+{
+  "task_id": "1449",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 25.667806155979633,
+  "text": "The two public figures are Taylor Swift and Travis Kelce (16793, 9284, 9285). Kelce was seen wearing a themed friendship bracelet that read “Vigilante S***” (16802, 16803, 9334), and Swift was spotted cheering enthusiastically from the box seats at Arrowhead Stadium (16800, 16810).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 14809,
+        "completion": 252,
+        "total": 15061
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "truncation": null,
+  "audit": {
+    "agent": "🔍 Celebrity News Agent",
+    "sub_queries": [
+      "Who are the public figures linked by rumors in CBSSports and The Independent wearing a themed bracelet"
+    ],
+    "searches": [
+      {
+        "query": "Which two public figures, linked by rumors of a romance covered by 'CBSSports.com' and 'The Independent - Life and Style', have been seen enjoying time together and showing affection, with one being spotted wearing a themed bracelet and the other cheering enthusiastically from box seats at a sporting event?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.015
+      }
+    ],
+    "context_characters": 8800,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"The two public figures are Taylor Swift and Travis Kelce (16793, 9284, 9285). Kelce was seen wearing a themed friendship bracelet that read “Vigilante S***” (16802, 16803, 9334), and Swift was spotted cheering enthusiastically from the box seats at Arrowhead Stadium (16800, 16810).\",\"lines\":[9284,9285,9334,16793,16800,16802,16803,16810]}"
+}

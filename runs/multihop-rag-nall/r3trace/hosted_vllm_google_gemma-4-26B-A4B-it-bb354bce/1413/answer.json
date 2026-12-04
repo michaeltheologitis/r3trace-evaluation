@@ -1,0 +1,359 @@
+{
+  "task_id": "1413",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 4021.070647458986,
+  "text": "Yes, the reporting was inconsistent regarding the Steam Deck's APU. The Engadget review (published 2023-11-09) reports that the OLED model features a 'more efficient 6nm APU' which is an improvement over the original. However, the Polygon report published after November 16, 2023 (published 2023-11-17), states that the APU is 'identical to the original Steam Deck' and explicitly notes this is not an improvement.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 7090515,
+        "completion": 26761,
+        "total": 7117276
+      },
+      "usd": null
+    }
+  },
+  "error": null,
+  "quotes": [
+    {
+      "document": "Steam Deck OLED review: It's just better",
+      "start": 2245,
+      "end": 2385,
+      "text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient.",
+      "document_text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient."
+    },
+    {
+      "document": "The Steam Deck OLED improves much more than its screen",
+      "start": 1458,
+      "end": 1541,
+      "text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck.",
+      "document_text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck."
+    },
+    {
+      "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+      "start": 1666,
+      "end": 1742,
+      "text": "The new APU is produced on a 6nm process, rather than the older 7nm process.",
+      "document_text": "The new APU is produced on a 6nm process, rather than the older 7nm process."
+    }
+  ],
+  "truncation": null,
+  "audit": null,
+  "answer_parsed": "{\"answer\":\"Yes, the reporting was inconsistent regarding the Steam Deck's APU. The Engadget review (published 2023-11-09) reports that the OLED model features a 'more efficient 6nm APU' which is an improvement over the original. However, the Polygon report published after November 16, 2023 (published 2023-11-17), states that the APU is 'identical to the original Steam Deck' and explicitly notes this is not an improvement.\",\"lines\":[]}",
+  "claims": [
+    {
+      "text": "Yes, the reporting was inconsistent regarding the Steam Deck's APU.",
+      "start": 0,
+      "end": 67,
+      "documents": [
+        "Steam Deck OLED review: It's just better",
+        "The Steam Deck OLED improves much more than its screen",
+        "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life"
+      ],
+      "quotes": [
+        {
+          "document": "Steam Deck OLED review: It's just better",
+          "start": 2245,
+          "end": 2385,
+          "text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient.",
+          "document_text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient."
+        },
+        {
+          "document": "The Steam Deck OLED improves much more than its screen",
+          "start": 1458,
+          "end": 1541,
+          "text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck.",
+          "document_text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck."
+        },
+        {
+          "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+          "start": 1666,
+          "end": 1742,
+          "text": "The new APU is produced on a 6nm process, rather than the older 7nm process.",
+          "document_text": "The new APU is produced on a 6nm process, rather than the older 7nm process."
+        }
+      ]
+    },
+    {
+      "text": "The Engadget review (published 2023-11-09) reports that the OLED model features a 'more efficient 6nm APU' which is an improvement over the original.",
+      "start": 68,
+      "end": 217,
+      "documents": [
+        "Steam Deck OLED review: It's just better",
+        "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life"
+      ],
+      "quotes": [
+        {
+          "document": "Steam Deck OLED review: It's just better",
+          "start": 2245,
+          "end": 2385,
+          "text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient.",
+          "document_text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient."
+        },
+        {
+          "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+          "start": 1666,
+          "end": 1742,
+          "text": "The new APU is produced on a 6nm process, rather than the older 7nm process.",
+          "document_text": "The new APU is produced on a 6nm process, rather than the older 7nm process."
+        }
+      ]
+    },
+    {
+      "text": "However, the Polygon report published after November 16, 2023 (published 2023-11-17), states that the APU is 'identical to the original Steam Deck' and explicitly notes this is not an improvement.",
+      "start": 218,
+      "end": 414,
+      "documents": [
+        "The Steam Deck OLED improves much more than its screen"
+      ],
+      "quotes": [
+        {
+          "document": "The Steam Deck OLED improves much more than its screen",
+          "start": 1458,
+          "end": 1541,
+          "text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck.",
+          "document_text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck."
+        }
+      ]
+    }
+  ],
+  "relevant_trail": {
+    "documents": [
+      "Steam Deck OLED review: It's just better",
+      "The Steam Deck OLED improves much more than its screen",
+      "The Ray-Ban Meta smart glasses actually make the future look cool",
+      "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life"
+    ],
+    "quotes": [
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 550,
+        "end": 702,
+        "text": "The new Steam Deck’s main upgrade is its OLED screen, which replaces the original LCD and, crucially, has native support for HDR and faster frame rates.",
+        "document_text": "The new Steam Deck’s main upgrade is its OLED screen, which replaces the original LCD and, crucially, has native support for HDR and faster frame rates."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 703,
+        "end": 819,
+        "text": "The OLED also has smaller bezels, making the display larger at 7.4 inches, compared with the original 7-inch screen.",
+        "document_text": "The OLED also has smaller bezels, making the display larger at 7.4 inches, compared with the original 7-inch screen."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 1288,
+        "end": 1416,
+        "text": "It features a wider P3 color gamut, pure blacks, and a peak brightness of 1,000 nits, compared with the original max of 400 nits.",
+        "document_text": "It features a wider P3 color gamut, pure blacks and a peak brightness of 1,000 nits, compared with the original max of 400 nits."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 1594,
+        "end": 1736,
+        "text": "The screen on the new model doesn’t support variable refresh rates (VRR), but it now tops out at 90Hz, while the original could only hit 60Hz.",
+        "document_text": "The screen on the new model doesn’t support variable refresh rates (VRR), but it now tops out at 90Hz, while the original could only hit 60Hz."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 2025,
+        "end": 2229,
+        "text": "Valve says the new Steam Deck battery will last 30 to 50 percent longer, depending on how you’re playing, and it charges faster — the company claims it will go from 20 percent to 80 percent in 45 minutes.",
+        "document_text": "Valve says the new Steam Deck battery will last 30 to 50 percent longer, depending on how you’re playing, and it charges faster — the company claims it will go from 20 percent to 80 percent in 45 minutes."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 2245,
+        "end": 2385,
+        "text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient.",
+        "document_text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 3072,
+        "end": 3152,
+        "text": "The thumbsticks on the new model are actually 1mm taller than the first version.",
+        "document_text": "The thumbsticks on the new model are actually 1mm taller than the first version."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 4021,
+        "end": 4153,
+        "text": "the haptic feedback on the built-in trackpads feels even more precise, populating in reactive pin-pricks under the textured plastic.",
+        "document_text": "the haptic feedback on the built-in trackpads feels even more precise, populating in reactive pin-pricks under the textured plastic."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 5553,
+        "end": 5693,
+        "text": "The Steam Deck OLED has a new Wi-Fi 6E module and improved antennas that should enable faster downloads for anyone with a compatible router.",
+        "document_text": "The Steam Deck OLED has a new Wi-Fi 6E module and improved antennas that should enable faster downloads for anyone with a compatible router."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 5964,
+        "end": 6107,
+        "text": "The device uses Bluetooth 5.3 and adds a dedicated antenna, which should improve functionality when using Wi-Fi and Bluetooth at the same time.",
+        "document_text": "The device uses Bluetooth 5.3 and adds a dedicated antenna, which should improve functionality when using Wi-Fi and Bluetooth at the same time."
+      },
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 7380,
+        "end": 7816,
+        "text": "The company has lowered the price of its LCD lineup and will sell through its backstock of 64GB and 512GB models until they’re all gone. It’ll continue selling the 256GB LCD model at a reduced price of $400, while the 512GB OLED model will cost $550 and the 1TB OLED model will cost $650. There’s also a limited edition 1TB OLED version priced at $680 that comes with a special carrying case, a translucent gray body and orange accents.",
+        "document_text": "The company has lowered the price of its LCD lineup and will sell through its backstock of 64GB and 512GB models until they’re all gone.\nIt’ll continue selling the 256GB LCD model at a reduced price of $400, while the 512GB OLED model will cost $550 and the 1TB OLED model will cost $650.\nThere’s also a limited edition 1TB OLED version priced at $680 that comes with a special carrying case, a translucent gray body and orange accents."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 1458,
+        "end": 1541,
+        "text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck.",
+        "document_text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 1985,
+        "end": 2079,
+        "text": "The Steam Deck OLED has longer battery life, faster Wi-Fi, and a stand-alone Bluetooth module.",
+        "document_text": "The Steam Deck OLED has longer battery life, faster Wi-Fi, and a stand-alone Bluetooth module."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 2080,
+        "end": 2321,
+        "text": "And the screen isn’t just OLED; it’s HDR OLED — the first HDR OLED screen on any gaming portable, with a peak brightness of 1,000 nits for HDR content and 600 nits for SDR (for comparison, the original screen’s peak brightness was 400 nits).",
+        "document_text": "And the screen isn’t just OLED; it’s HDR OLED — the first HDR OLED screen on any gaming portable, with a peak brightness of 1,000 nits for HDR content and 600 nits for SDR (for comparison, the original screen’s peak brightness was 400 nits)."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 2677,
+        "end": 2843,
+        "text": "Though the device has the same shape as the original Steam Deck, smaller screen bezels allow for a display that’s slightly larger, at 7.4 inches compared to 7 inches.",
+        "document_text": "Though the device has the same shape as the original Steam Deck, smaller screen bezels allow for a display that’s slightly larger, at 7.4 inches compared to 7 inches."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 3026,
+        "end": 3276,
+        "text": "Valve’s promise of 30-50% more battery raised one obvious question: Is that comparing the OLED model with a Steam Deck running its original firmware (which had poor battery life), or a Steam Deck using the latest firmware? Valve’s answer: the latter!",
+        "document_text": "Valve’s promise of 30-50% more battery raised one obvious question: Is that comparing the OLED model with a Steam Deck running its original firmware (which had poor battery life), or a Steam Deck using the latest firmware?\nValve’s answer: the latter!"
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 3389,
+        "end": 3489,
+        "text": "The OLED panel also has a 90 Hz refresh rate — perfect for frame doubling from 45 frames per second.",
+        "document_text": "The OLED panel also has a 90 Hz refresh rate — perfect for frame doubling from 45 frames per second."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 5479,
+        "end": 5824,
+        "text": "The Steam Deck OLED now includes a Wi-Fi 6E radio (great if you have a modern router and connection to make use of it) and a dedicated Bluetooth module, which allows for improved audio quality with wireless headphones, the option to wake the Steam Deck from a controller, and the capability to connect many Bluetooth controllers for multiplayer.",
+        "document_text": "The Steam Deck OLED now includes a Wi-Fi 6E radio (great if you have a modern router and connection to make use of it) and a dedicated Bluetooth module, which allows for improved audio quality with wireless headphones, the option to wake the Steam Deck from a controller, and the capability to connect many Bluetooth controllers for multiplayer."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 5825,
+        "end": 5891,
+        "text": "The haptics are noticeably improved, with a wider frequency range.",
+        "document_text": "The haptics are noticeably improved, with a wider frequency range."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 5892,
+        "end": 6053,
+        "text": "And the touchscreen is markedly better — it’s responsive to the point where I don’t feel the need to plug in a USB-C keyboard anytime I need to type a few words.",
+        "document_text": "And the touchscreen is markedly better — it’s responsive to the point where I don’t feel the need to plug in a USB-C keyboard anytime I need to type a few words."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 6401,
+        "end": 6565,
+        "text": "However, I did enjoy the new power supply, with its faster charging (45 minutes gets you from 20% to 80%) and 2.5-meter cable that stretches the length of my couch.",
+        "document_text": "However, I did enjoy the new power supply, with its faster charging (45 minutes gets you from 20% to 80%) and 2.5-meter cable that stretches the length of my couch."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 1058,
+        "end": 1179,
+        "text": "The new model squeezes a 7.4-inch OLED screen into the same space, significantly shrinking the bezels around the display.",
+        "document_text": "The new model squeezes a 7.4-inch OLED screen into the same space, significantly shrinking the bezels around the display."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 1180,
+        "end": 1261,
+        "text": "The new panel runs at the same resolution, but with a refresh rate of up to 90Hz.",
+        "document_text": "The new panel runs at the same resolution, but with a refresh rate of up to 90Hz."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 1262,
+        "end": 1402,
+        "text": "It’s also HDR, covering 110 percent of the P3 color space with a peak brightness of 1,000 nits — the old model maxed out at around 400 nits.",
+        "document_text": "It’s also HDR, covering 110 percent of the P3 color space with a peak brightness of 1,000 nits — the old model maxed out at around 400 nits."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 1666,
+        "end": 1742,
+        "text": "The new APU is produced on a 6nm process, rather than the older 7nm process.",
+        "document_text": "The new APU is produced on a 6nm process, rather than the older 7nm process."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 2048,
+        "end": 2191,
+        "text": "In concert with the more-efficient processor, there’s also a 25 percent larger battery with a 50Whr capacity, compared to the original’s 40Whr.",
+        "document_text": "In concert with the more-efficient processor, there’s also a 25 percent larger battery with a 50Whr capacity, compared to the original’s 40Whr."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 2727,
+        "end": 2901,
+        "text": "Other improvements include support for both Wi-Fi 6E and Bluetooth 5.3, together with a new antenna array that will give a better experience when using both at the same time.",
+        "document_text": "Other improvements include support for both Wi-Fi 6E and Bluetooth 5.3, together with a new antenna array that will give a better experience when using both at the same time."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 3069,
+        "end": 3166,
+        "text": "The thumbsticks have also been made 1mm taller, and the touch pads' haptics are slightly sharper.",
+        "document_text": "The thumbsticks have also been made 1mm taller, and the touch pads' haptics are slightly sharper."
+      }
+    ]
+  },
+  "evidence_trail": {
+    "from": "claims",
+    "documents": [
+      "Steam Deck OLED review: It's just better",
+      "The Steam Deck OLED improves much more than its screen",
+      "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life"
+    ],
+    "quotes": [
+      {
+        "document": "Steam Deck OLED review: It's just better",
+        "start": 2245,
+        "end": 2385,
+        "text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient.",
+        "document_text": "The Steam Deck OLED has a die-shrunk version of the custom AMD APU found in the original Steam Deck — same CPU and GPU, just more efficient."
+      },
+      {
+        "document": "The Steam Deck OLED improves much more than its screen",
+        "start": 1458,
+        "end": 1541,
+        "text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck.",
+        "document_text": "In terms of raw power, the Steam Deck OLED is identical to the original Steam Deck."
+      },
+      {
+        "document": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+        "start": 1666,
+        "end": 1742,
+        "text": "The new APU is produced on a 6nm process, rather than the older 7nm process.",
+        "document_text": "The new APU is produced on a 6nm process, rather than the older 7nm process."
+      }
+    ]
+  }
+}

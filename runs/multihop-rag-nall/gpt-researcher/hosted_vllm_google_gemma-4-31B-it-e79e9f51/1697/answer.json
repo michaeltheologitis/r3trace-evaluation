@@ -1,0 +1,54 @@
+{
+  "task_id": "1697",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 231.32770827086642,
+  "text": "Based on the provided text, there was no discrepancy in the bonus bet amount offered to new customers if their first bet loses between the Sporting News report on Caesars Sportsbook's promotional offer in Vermont and the other reports from Sporting News (the reports are all attributed to \"Sporting News\" in the documents provided; there is no mention of \"CBSSports.com\").\n\nBoth the Vermont-specific report and the reports on other offers state that new customers are eligible to receive up to $1,000 in bonus bets if their first bet loses:\n\n*   **Vermont report:** New sign-ups are expected to be \"eligible to receive up to a $1,000 Bonus Bet if their first bet loses\" (Line 30596) and can \"receive back the equivalent amount in the form of a Bonus Bet worth up to $1,000\" (Line 30602).\n*   **Other reports:** New users are offered a \"First Bet up to $1,000 on Caesars\" (Line 23756), where if the first bet loses, Caesars will credit the account \"with bonus bets in the amount of your wager up to $1,000\" (Line 23758), and \"if it loses you’ll get the amount of that wager (up to $1,000) as a single bonus bet\" (Line 26686).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 52655,
+        "completion": 438,
+        "total": 53093
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "agent": "⚖️ Fact-Checker Agent",
+    "sub_queries": [
+      "Sporting News Caesars Sportsbook Vermont new customer bonus bet amount",
+      "CBSSports.com Caesars Sportsbook new customer offer bonus bet amount",
+      "Caesars Sportsbook first bet loss bonus bet discrepancy Sporting News vs CBSSports"
+    ],
+    "searches": [
+      {
+        "query": "Between the Sporting News report on Caesars Sportsbook's promotional offer in Vermont and the CBSSports.com report on Caesars Sportsbook's new customer offer, was there a discrepancy in the bonus bet amount being offered to new customers if their first bet loses?",
+        "results": 5,
+        "error": null,
+        "seconds": 0.007
+      }
+    ],
+    "context_characters": 106310,
+    "empty_context": false,
+    "guard_refused": [
+      {
+        "event": "subprocess.Popen",
+        "target": "['uname', '-p']"
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "failed_calls": [],
+    "calls_left_under_way": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided text, there was no discrepancy in the bonus bet amount offered to new customers if their first bet loses between the Sporting News report on Caesars Sportsbook's promotional offer in Vermont and the other reports from Sporting News (the reports are all attributed to \\\"Sporting News\\\" in the documents provided; there is no mention of \\\"CBSSports.com\\\").\\n\\nBoth the Vermont-specific report and the reports on other offers state that new customers are eligible to receive up to $1,000 in bonus bets if their first bet loses:\\n\\n*   **Vermont report:** New sign-ups are expected to be \\\"eligible to receive up to a $1,000 Bonus Bet if their first bet loses\\\" (Line 30596) and can \\\"receive back the equivalent amount in the form of a Bonus Bet worth up to $1,000\\\" (Line 30602).\\n*   **Other reports:** New users are offered a \\\"First Bet up to $1,000 on Caesars\\\" (Line 23756), where if the first bet loses, Caesars will credit the account \\\"with bonus bets in the amount of your wager up to $1,000\\\" (Line 23758), and \\\"if it loses you’ll get the amount of that wager (up to $1,000) as a single bonus bet\\\" (Line 26686).\",\"lines\":[23756,23758,26686,30596,30602]}"
+}
