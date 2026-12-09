@@ -1,0 +1,59 @@
+{
+  "task_id": "293",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 42.62787248007953,
+  "text": "Based on the provided documents, the individual is **Sam Bankman-Fried**.\n\n**Reference:**\n- Line 53238: Sam Bankman-Fried, the founder of failed cryptocurrency exchange FTX, is on trial for seven counts of wire fraud and conspiracy.\n- Line 53239: FTX was a fraud “from the start,” the Securities and Exchange Commission alleges — with a “multi-billion-dollar deficiency caused by his own misappropriation of customer funds.”\n- Line 53251: Bankman-Fried is accused of using “billions of dollars in misappropriated FTX customer deposits” to help buy more than $200 million of real estate for himself, make billions of dollars of investments for his own interest, and repay Alameda’s lenders, according to the indictment, Additionally, Bankman-Fried allegedly used more than $100 million of customer funds to make political contributions; prosecutors can show evidence of those contributions in this trial, even though they aren’t part of the charges brought.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 73703,
+        "completion": 441,
+        "total": 74144
+      },
+      "usd": null,
+      "calls": 4
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 4,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 1,
+      "file_editor": 2
+    },
+    "terminal_commands": [
+      "ls -R"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-12B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "51e7cfe4-3cdc-41d1-ad81-6bd93dd907e2",
+        "calls": 4
+      }
+    ],
+    "model_calls": 4,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided documents, the individual is **Sam Bankman-Fried**.\\n\\n**Reference:**\\n- Line 53238: Sam Bankman-Fried, the founder of failed cryptocurrency exchange FTX, is on trial for seven counts of wire fraud and conspiracy.\\n- Line 53239: FTX was a fraud “from the start,” the Securities and Exchange Commission alleges — with a “multi-billion-dollar deficiency caused by his own misappropriation of customer funds.”\\n- Line 53251: Bankman-Fried is accused of using “billions of dollars in misappropriated FTX customer deposits” to help buy more than $200 million of real estate for himself, make billions of dollars of investments for his own interest, and repay Alameda’s lenders, according to the indictment, Additionally, Bankman-Fried allegedly used more than $100 million of customer funds to make political contributions; prosecutors can show evidence of those contributions in this trial, even though they aren’t part of the charges brought.\",\"lines\":[53238,53239,53251]}"
+}

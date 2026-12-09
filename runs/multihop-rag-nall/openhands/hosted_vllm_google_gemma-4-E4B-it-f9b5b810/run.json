@@ -1,0 +1,135 @@
+{
+  "identity": {
+    "benchmark": "multihop-rag",
+    "variant": "nall",
+    "method": "openhands",
+    "model": "hosted_vllm/google/gemma-4-E4B-it",
+    "seed": null
+  },
+  "invocations": [
+    {
+      "started": "2026-12-07T20:32:45.047296+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "openhands",
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:25658/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "summary_rounds": null,
+        "repeat": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:25658/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-E4B-it",
+            "object": "model",
+            "created": 1796675565,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-E4B-it",
+            "parent": null,
+            "max_model_len": 131072,
+            "permission": [
+              {
+                "id": "modelperm-8c8595adfe2d5a9e",
+                "object": "model_permission",
+                "created": 1796675565,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "openhands-sdk": "1.66.0",
+        "openhands-tools": "1.66.0",
+        "litellm": "1.108.26"
+      }
+    },
+    {
+      "started": "2026-12-07T20:40:00.178178+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "openhands",
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:25658/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "summary_rounds": null,
+        "repeat": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-E4B-it",
+        "base_url": "http://localhost:25658/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-E4B-it",
+            "object": "model",
+            "created": 1796676000,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-E4B-it",
+            "parent": null,
+            "max_model_len": 131072,
+            "permission": [
+              {
+                "id": "modelperm-92468d251d7fa0b3",
+                "object": "model_permission",
+                "created": 1796676000,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "openhands-sdk": "1.66.0",
+        "openhands-tools": "1.66.0",
+        "litellm": "1.108.26"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "task_id": "2448",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 29.50549462204799,
+  "text": "The question asks whether articles from CBSSports.com, and both articles from Sporting News agree that Caesars Sportsbook offers a welcome bonus of up to $1000 to new sign-ups.\n\nFrom the context:\n\n1.  **Sporting News Articles:**\n    *   `Best_sports_betting_promo_codes_for_college_basketball_Claim_5_000_in_bonuses_from_Caesars_Sportsbook_BetMGM_Bet365_FanDuel_DraftKings_BetRivers-49b5676c.txt` mentions two relevant lines regarding the bonus amount:\n        *   Line 29002: \"Top Sportsbook Bonuses Offer Promo Code Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000 BetMGM $1,500 First Bet + $50 bonus bet TSN50 Bet365 First Bet Safety Net up to $1,000 OR Bet $5, Get $150 in bonus bets TSNCO FanDuel Bet $5 on any moneyline, Get $150 in bonus bets if your team wins Click to claim DraftKings Up to $1,200 in welcome offers Click to claim BetRivers 2nd chance bet up to $500 SPORTSRIV\"\n        *   Line 29012: \"Caesars Sportsbook promo code NEWS1000 for $1,000 First Bet on Caesars for Volunteers vs.\"\n    *   `Best_sportsbook_bonus_offers_for_NFL_Monday_Night_Football_Eagles_vs._Seahawks_Claim_over_5_000_in_bonuses_from_Bet365_BetMGM_BetRivers_Caesars_Sportsbook_DraftKings_and_FanDuel_-6b28faba.txt` also mentions the bonus amount:\n        *   Line 51417: \"Top Sportsbook Bonuses Offer Promo Code Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000 BetMGM $1,500 First Bet SPORTSPICK Bet365 First Bet Safety Net up to $1,000 --or-- Bet $5, Get $150 in bonus bets TSNCO FanDuel Bet $5 on any moneyline, Get $150 in bonus bets if your team wins Click to claim DraftKings Up to $1,200 in welcome offers Click to claim BetRivers 2nd chance bet up to $500 SPORTSRIV\"\n        *   Line 51442: \"Use our Caesars Sportsbook promo code NEWS1000 to register a new Caesars account and claim a First Bet bonus of up to $1,000.\"\n\n2.  **CBSSports.com Articles:**\n    *   No files explicitly mention \"CBSSports.com\" in the context search results.\n\n**Conclusion:**\nThe two articles found from Sporting News mention that Caesars Sportsbook offers a welcome bonus of up to $1,000 (specifically citing \"Get $1,000 First Bet on Caesars\" or \"First Bet bonus of up to $1,000\"). However, there is no context provided from any article sourced from **CBSSports.com**.\n\nNA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 48748,
+        "completion": 1026,
+        "total": 49774
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 3,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 2
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -i \"Caesars Sportsbook\" *.txt"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-E4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "1e2c3e00-6eb1-4039-bbb2-e95b96f0b158",
+        "calls": 3
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The question asks whether articles from CBSSports.com, and both articles from Sporting News agree that Caesars Sportsbook offers a welcome bonus of up to $1000 to new sign-ups.\\n\\nFrom the context:\\n\\n1.  **Sporting News Articles:**\\n    *   `Best_sports_betting_promo_codes_for_college_basketball_Claim_5_000_in_bonuses_from_Caesars_Sportsbook_BetMGM_Bet365_FanDuel_DraftKings_BetRivers-49b5676c.txt` mentions two relevant lines regarding the bonus amount:\\n        *   Line 29002: \\\"Top Sportsbook Bonuses Offer Promo Code Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000 BetMGM $1,500 First Bet + $50 bonus bet TSN50 Bet365 First Bet Safety Net up to $1,000 OR Bet $5, Get $150 in bonus bets TSNCO FanDuel Bet $5 on any moneyline, Get $150 in bonus bets if your team wins Click to claim DraftKings Up to $1,200 in welcome offers Click to claim BetRivers 2nd chance bet up to $500 SPORTSRIV\\\"\\n        *   Line 29012: \\\"Caesars Sportsbook promo code NEWS1000 for $1,000 First Bet on Caesars for Volunteers vs.\\\"\\n    *   `Best_sportsbook_bonus_offers_for_NFL_Monday_Night_Football_Eagles_vs._Seahawks_Claim_over_5_000_in_bonuses_from_Bet365_BetMGM_BetRivers_Caesars_Sportsbook_DraftKings_and_FanDuel_-6b28faba.txt` also mentions the bonus amount:\\n        *   Line 51417: \\\"Top Sportsbook Bonuses Offer Promo Code Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000 BetMGM $1,500 First Bet SPORTSPICK Bet365 First Bet Safety Net up to $1,000 --or-- Bet $5, Get $150 in bonus bets TSNCO FanDuel Bet $5 on any moneyline, Get $150 in bonus bets if your team wins Click to claim DraftKings Up to $1,200 in welcome offers Click to claim BetRivers 2nd chance bet up to $500 SPORTSRIV\\\"\\n        *   Line 51442: \\\"Use our Caesars Sportsbook promo code NEWS1000 to register a new Caesars account and claim a First Bet bonus of up to $1,000.\\\"\\n\\n2.  **CBSSports.com Articles:**\\n    *   No files explicitly mention \\\"CBSSports.com\\\" in the context search results.\\n\\n**Conclusion:**\\nThe two articles found from Sporting News mention that Caesars Sportsbook offers a welcome bonus of up to $1,000 (specifically citing \\\"Get $1,000 First Bet on Caesars\\\" or \\\"First Bet bonus of up to $1,000\\\"). However, there is no context provided from any article sourced from **CBSSports.com**.\\n\\nNA\",\"lines\":[29002,29012,51417,51442]}"
+}

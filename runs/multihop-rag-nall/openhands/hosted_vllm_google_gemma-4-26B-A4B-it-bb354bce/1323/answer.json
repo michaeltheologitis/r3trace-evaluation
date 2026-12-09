@@ -1,0 +1,59 @@
+{
+  "task_id": "1323",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 38.741537131369114,
+  "text": "\nSam Bankman-Fried is the individual who was once considered the trustworthy face of the cryptocurrency industry according to The Verge (12850), is alleged by the prosecution for committing fraud for wealth and influence (12848), and was reported by The Verge to have permitted withdrawals from a trading account up to the limit of total trading revenue (12845).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 245259,
+        "completion": 655,
+        "total": 245914
+      },
+      "usd": null,
+      "calls": 9
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 9,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 1,
+      "file_editor": 7
+    },
+    "terminal_commands": [
+      "ls -R"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-26B-A4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "a180e355-3d76-4670-aada-190d4165084d",
+        "calls": 9
+      }
+    ],
+    "model_calls": 9,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"\\nSam Bankman-Fried is the individual who was once considered the trustworthy face of the cryptocurrency industry according to The Verge (12850), is alleged by the prosecution for committing fraud for wealth and influence (12848), and was reported by The Verge to have permitted withdrawals from a trading account up to the limit of total trading revenue (12845).\",\"lines\":[12845,12848,12850]}"
+}

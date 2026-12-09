@@ -1,0 +1,64 @@
+{
+  "task_id": "57",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 69.11654635705054,
+  "text": "\nThe documents do not provide information about a report by CBSSports.com on October 13, 2023, regarding a Caesars Sportsbook offer for new customers.\n\nThe document titled \"[DOC] Vermont Sportsbook Promos and Sports Betting Launch News | Sporting News | 2023-09-26\" (File: `Vermont_Sportsbook_Promos_and_Sports_Betting_Launch_News-acad4df4.txt`) reported on September 26, 2023, that Caesars Sportsbook is expected to offer new sign-ups in Vermont an offer where they are \"eligible to receive up to a $1,000 Bonus Bet if their first bet loses\" (lines 54502-54503). It also mentions a promo code NEWS1000 (lines 54506, 54580) which, when used, allows new users to receive a \"First Bet up to $1,000 on Caesars\" (line 54580) and if the \"first bet loses, Caesars will credit your account with bonus bets in the amount of your wager up to $1,000\" (line 54582).\n\nNA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 693437,
+        "completion": 1262,
+        "total": 694699
+      },
+      "usd": null,
+      "calls": 15
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 15,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 6,
+      "file_editor": 8
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -n \"Sporting News\" /tmp/openhands-jfhd7ilg/work/*.txt",
+      "grep -n \"Caesars\" /tmp/openhands-jfhd7ilg/work/*.txt",
+      "grep -l \"CBSSports.com\" /tmp/openhands-jfhd7ilg/work/*.txt",
+      "grep -rn \"CBSSports.com\" /tmp/openhands-jfhd7ilg/work/",
+      "grep -rn \"Caesars\" /tmp/openhands-jfhd7ilg/work/ | grep -v \"Kentucky\""
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-26B-A4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "4a1b1544-e476-4aa7-8507-92e42f8c8aaa",
+        "calls": 15
+      }
+    ],
+    "model_calls": 15,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"\\nThe documents do not provide information about a report by CBSSports.com on October 13, 2023, regarding a Caesars Sportsbook offer for new customers.\\n\\nThe document titled \\\"[DOC] Vermont Sportsbook Promos and Sports Betting Launch News | Sporting News | 2023-09-26\\\" (File: `Vermont_Sportsbook_Promos_and_Sports_Betting_Launch_News-acad4df4.txt`) reported on September 26, 2023, that Caesars Sportsbook is expected to offer new sign-ups in Vermont an offer where they are \\\"eligible to receive up to a $1,000 Bonus Bet if their first bet loses\\\" (lines 54502-54503). It also mentions a promo code NEWS1000 (lines 54506, 54580) which, when used, allows new users to receive a \\\"First Bet up to $1,000 on Caesars\\\" (line 54580) and if the \\\"first bet loses, Caesars will credit your account with bonus bets in the amount of your wager up to $1,000\\\" (line 54582).\\n\\nNA\",\"lines\":[54502,54503,54506,54580,54582]}"
+}

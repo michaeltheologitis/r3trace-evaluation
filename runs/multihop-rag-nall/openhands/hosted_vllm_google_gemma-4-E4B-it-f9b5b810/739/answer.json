@@ -1,0 +1,56 @@
+{
+  "task_id": "739",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 14.327106340322644,
+  "text": "The context provided contains many articles, but none of them explicitly mention an individual implicated by allegations from **Fortune, The Verge, and TechCrunch** involving the specific combination of:\n1. Using a front person for secret access to customer funds.\n2. Inability to manage two major crypto entities due to their growth.\n3. Instructing to take billions from customers to repay debts.\n4. Being accused of committing fraud for personal gain.\n\nTherefore, based *only* on the provided file context, the question is not answerable.\n\nNA. Lines: N/A",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 26763,
+        "completion": 428,
+        "total": 27191
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 3,
+    "condensations": 0,
+    "tool_calls": {
+      "file_editor": 2
+    },
+    "terminal_commands": [],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-E4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "d90a93bb-24e0-47ad-97bc-889e552347f4",
+        "calls": 3
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The context provided contains many articles, but none of them explicitly mention an individual implicated by allegations from **Fortune, The Verge, and TechCrunch** involving the specific combination of:\\n1. Using a front person for secret access to customer funds.\\n2. Inability to manage two major crypto entities due to their growth.\\n3. Instructing to take billions from customers to repay debts.\\n4. Being accused of committing fraud for personal gain.\\n\\nTherefore, based *only* on the provided file context, the question is not answerable.\\n\\nNA. Lines: N/A\",\"lines\":[]}"
+}

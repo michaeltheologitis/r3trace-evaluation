@@ -1,0 +1,59 @@
+{
+  "task_id": "2248",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 24.121627521701157,
+  "text": "The individual being tried for fraud and conspiracy is Sam Bankman-Fried. He is the founder of FTX and Alameda Research and is accused of building a successful crypto exchange on falsehoods, specifically by lying about consumer protection and the segregation of customer assets (lines 52699, 52703, 52711, 52714). He is alleged to have misused billions of dollars in FTX customer funds to buy real estate, make investments, and repay Alameda's lenders (line 52715). According to the indictment, the prosecution claims he sought wealth and influence through these fraudulent means, such as using more than $100 million of customer funds for political contributions (line 52715).\n\nLines: 52699, 52703, 52711, 52714, 52715",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 68618,
+        "completion": 350,
+        "total": 68968
+      },
+      "usd": null,
+      "calls": 4
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 4,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 1,
+      "file_editor": 2
+    },
+    "terminal_commands": [
+      "ls -R"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-26B-A4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "a0bc179f-d25a-46d3-969c-aab689916ce0",
+        "calls": 4
+      }
+    ],
+    "model_calls": 4,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The individual being tried for fraud and conspiracy is Sam Bankman-Fried. He is the founder of FTX and Alameda Research and is accused of building a successful crypto exchange on falsehoods, specifically by lying about consumer protection and the segregation of customer assets (lines 52699, 52703, 52711, 52714). He is alleged to have misused billions of dollars in FTX customer funds to buy real estate, make investments, and repay Alameda's lenders (line 52715). According to the indictment, the prosecution claims he sought wealth and influence through these fraudulent means, such as using more than $100 million of customer funds for political contributions (line 52715).\\n\\nLines: 52699, 52703, 52711, 52714, 52715\",\"lines\":[52699,52703,52711,52714,52715]}"
+}

@@ -1,0 +1,59 @@
+{
+  "task_id": "1943",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 79.27744321897626,
+  "text": "Based on the provided context, the company is Google.\n\nThe documents state that Google spent $26.3 billion in 2021 to make itself the default search engine across platforms including Apple, Samsung, and Mozilla (lines 10, 12). The information that Google paid these amounts is reported by The Verge (line 12). The documents also mention that the company is involved in a U.S. government antitrust trial over its dominance in the online search market (lines 2, 4, 51). Furthermore, the government has argued that Google's deals with partners to be the default search engine block out competition (line 6).\n\n**Reference Lines:**\n10, 12, 2, 4, 5, 6, 51",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 47944,
+        "completion": 283,
+        "total": 48227
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 3,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 1,
+      "file_editor": 1
+    },
+    "terminal_commands": [
+      "ls -R"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-12B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "e644c59f-f20a-47b0-96ee-c064481c1bf4",
+        "calls": 3
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"Based on the provided context, the company is Google.\\n\\nThe documents state that Google spent $26.3 billion in 2021 to make itself the default search engine across platforms including Apple, Samsung, and Mozilla (lines 10, 12). The information that Google paid these amounts is reported by The Verge (line 12). The documents also mention that the company is involved in a U.S. government antitrust trial over its dominance in the online search market (lines 2, 4, 51). Furthermore, the government has argued that Google's deals with partners to be the default search engine block out competition (line 6).\\n\\n**Reference Lines:**\\n10, 12, 2, 4, 5, 6, 51\",\"lines\":[2,4,5,6,10,12,51]}"
+}

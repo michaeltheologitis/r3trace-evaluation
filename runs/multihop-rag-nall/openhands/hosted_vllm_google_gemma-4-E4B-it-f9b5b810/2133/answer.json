@@ -1,0 +1,60 @@
+{
+  "task_id": "2133",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 47.80972486594692,
+  "text": "The question is not answerable from the context.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 65461,
+        "completion": 465,
+        "total": 65926
+      },
+      "usd": null,
+      "calls": 4
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 4,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 3
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -i \"influenza\" .",
+      "grep -i \"GLP-1\" ."
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-E4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "d499500a-dbbc-4668-9977-38cfe7877152",
+        "calls": 4
+      }
+    ],
+    "model_calls": 4,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The question is not answerable from the context.\",\"lines\":[]}"
+}

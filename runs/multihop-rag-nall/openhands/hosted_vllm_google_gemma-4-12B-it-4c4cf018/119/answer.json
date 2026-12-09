@@ -1,0 +1,63 @@
+{
+  "task_id": "119",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 47.841205853037536,
+  "text": "\nNA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 207434,
+        "completion": 493,
+        "total": 207927
+      },
+      "usd": null,
+      "calls": 9
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 9,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 5,
+      "file_editor": 3
+    },
+    "terminal_commands": [
+      "ls -R",
+      "grep -r \"September 28, 2023\" .",
+      "grep -r \"December 19, 2023\" .",
+      "grep -r \"GPT-4 with vision\" .",
+      "grep -r \"app store for AI\" ."
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-12B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "21cbaf3b-ce0a-476e-848a-12ca31c4db06",
+        "calls": 9
+      }
+    ],
+    "model_calls": 9,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"\\nNA\",\"lines\":[]}"
+}

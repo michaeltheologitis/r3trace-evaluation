@@ -1,0 +1,62 @@
+{
+  "task_id": "1266",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 31.668528474867344,
+  "text": "\nNA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 169743,
+        "completion": 268,
+        "total": 170011
+      },
+      "usd": null,
+      "calls": 6
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 6,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 4,
+      "file_editor": 1
+    },
+    "terminal_commands": [
+      "ls -R",
+      "ls -F",
+      "grep -i \"Polygon\" *",
+      "grep -i \"Verge\" *"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-12B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "0e146c49-8c51-4b7e-9dc4-aedcaec22e52",
+        "calls": 6
+      }
+    ],
+    "model_calls": 6,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"\\nNA\",\"lines\":[]}"
+}

@@ -1,0 +1,56 @@
+{
+  "task_id": "1155",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 13.512814943678677,
+  "text": "NA.\nThe question is not answerable from the context.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 26613,
+        "completion": 375,
+        "total": 26988
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 3,
+    "condensations": 0,
+    "tool_calls": {
+      "file_editor": 2
+    },
+    "terminal_commands": [],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-E4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "d9ca3f1c-74b3-4e33-82a3-a3601d4a0ec7",
+        "calls": 3
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA.\\nThe question is not answerable from the context.\",\"lines\":[]}"
+}

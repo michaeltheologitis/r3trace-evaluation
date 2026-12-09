@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "benchmark": "multihop-rag",
+    "variant": "nall",
+    "method": "openhands",
+    "model": "hosted_vllm/google/gemma-4-12B-it",
+    "seed": null
+  },
+  "invocations": [
+    {
+      "started": "2026-12-07T20:36:04.627754+00:00",
+      "arguments": {
+        "benchmark": "multihop-rag:nall",
+        "method": "openhands",
+        "model": "hosted_vllm/google/gemma-4-12B-it",
+        "base_url": "http://localhost:25659/v1",
+        "api_key_env": "VLLM_KEY",
+        "limit": 200,
+        "ids": null,
+        "workers": 32,
+        "runs_dir": "runs",
+        "seed": null,
+        "max_tokens": null,
+        "effort": null,
+        "summary_rounds": null,
+        "repeat": null,
+        "rag_k": null,
+        "embedder": null,
+        "embedder_base_url": null,
+        "embedder_api_key_env": null
+      },
+      "endpoint": {
+        "model": "hosted_vllm/google/gemma-4-12B-it",
+        "base_url": "http://localhost:25659/v1"
+      },
+      "server_models": {
+        "object": "list",
+        "data": [
+          {
+            "id": "google/gemma-4-12B-it",
+            "object": "model",
+            "created": 1796675764,
+            "owned_by": "vllm",
+            "root": "google/gemma-4-12B-it",
+            "parent": null,
+            "max_model_len": 262144,
+            "permission": [
+              {
+                "id": "modelperm-81aebac2f85fb7d3",
+                "object": "model_permission",
+                "created": 1796675764,
+                "allow_create_engine": false,
+                "allow_sampling": true,
+                "allow_logprobs": true,
+                "allow_search_indices": false,
+                "allow_view": true,
+                "allow_fine_tuning": false,
+                "organization": "*",
+                "group": null,
+                "is_blocking": false
+              }
+            ]
+          }
+        ]
+      },
+      "versions": {
+        "openhands-sdk": "1.66.0",
+        "openhands-tools": "1.66.0",
+        "litellm": "1.108.26"
+      }
+    }
+  ]
+}

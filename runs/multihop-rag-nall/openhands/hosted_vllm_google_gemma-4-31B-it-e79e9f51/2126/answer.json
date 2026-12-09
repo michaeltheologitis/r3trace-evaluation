@@ -1,0 +1,61 @@
+{
+  "task_id": "2126",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 459.3336455123499,
+  "text": "The approach to presenting prop bets to bettors by Sporting News changed between the report on NBA prop bets (published October 2, 2023) and the report on NCAAF bowl season prop bets (published December 15, 2023). \n\nIn the NBA report, Sporting News provided an extensive educational guide on prop bets, including:\n*   A definition of what prop bets are (lines 6-7) and examples of both player props (lines 8-16) and team props (lines 17-23).\n*   A detailed step-by-step guide on how to bet on NBA props, including choosing a sportsbook, registering, accepting terms, getting a bonus, making a deposit, and starting to bet (lines 25-44).\n*   An explanation of how to read prop bet odds, with examples of negative and positive numbers (lines 45-55).\n*   Further distinctions between team and player props (lines 56-67).\n*   Three specific tips for betting on NBA props: paying attention to player/team news (lines 70-74), monitoring usage and minutes (lines 75-77), and shopping for the best lines (lines 78-81).\n\nIn contrast, the NCAAF bowl season report took a much more streamlined approach. Instead of a comprehensive guide, it:\n*   Mentioned that sportsbooks offer a wider variety of prop bets to match the hype (line 3).\n*   Provided direct links for bettors to find specific \"Touchdown props\" for the Rose Bowl (lines 105-106) and the Sugar Bowl (line 113).\n*   Offered a brief definition of bowl game props as \"side bets made with the sportsbook about events or statistical milestones that happen in the game,\" with a few examples (lines 134-137).\n*   Included a generic \"How to bet\" section (lines 141-156) that outlined the account creation process but lacked the specific prop-betting educational content (odds reading, strategic tips) found in the NBA report.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 139764,
+        "completion": 918,
+        "total": 140682
+      },
+      "usd": null,
+      "calls": 7
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 7,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 3,
+      "file_editor": 3
+    },
+    "terminal_commands": [
+      "ls",
+      "grep -l \"prop bet\" *.txt",
+      "grep -l \"Sporting News\" NBA_Prop_Bets_-_Best_Team_and_Player_Props_2023_24_Season-336817f1.txt College_Bowl_Odds_Spreads_Money_Lines_and_Totals_-_NCAAF_2023_Bowl_Season-e1abbd70.txt"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-31B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "b7702b4b-2c53-4a1d-a895-87cb1fa0e904",
+        "calls": 7
+      }
+    ],
+    "model_calls": 7,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The approach to presenting prop bets to bettors by Sporting News changed between the report on NBA prop bets (published October 2, 2023) and the report on NCAAF bowl season prop bets (published December 15, 2023). \\n\\nIn the NBA report, Sporting News provided an extensive educational guide on prop bets, including:\\n*   A definition of what prop bets are (lines 6-7) and examples of both player props (lines 8-16) and team props (lines 17-23).\\n*   A detailed step-by-step guide on how to bet on NBA props, including choosing a sportsbook, registering, accepting terms, getting a bonus, making a deposit, and starting to bet (lines 25-44).\\n*   An explanation of how to read prop bet odds, with examples of negative and positive numbers (lines 45-55).\\n*   Further distinctions between team and player props (lines 56-67).\\n*   Three specific tips for betting on NBA props: paying attention to player/team news (lines 70-74), monitoring usage and minutes (lines 75-77), and shopping for the best lines (lines 78-81).\\n\\nIn contrast, the NCAAF bowl season report took a much more streamlined approach. Instead of a comprehensive guide, it:\\n*   Mentioned that sportsbooks offer a wider variety of prop bets to match the hype (line 3).\\n*   Provided direct links for bettors to find specific \\\"Touchdown props\\\" for the Rose Bowl (lines 105-106) and the Sugar Bowl (line 113).\\n*   Offered a brief definition of bowl game props as \\\"side bets made with the sportsbook about events or statistical milestones that happen in the game,\\\" with a few examples (lines 134-137).\\n*   Included a generic \\\"How to bet\\\" section (lines 141-156) that outlined the account creation process but lacked the specific prop-betting educational content (odds reading, strategic tips) found in the NBA report.\",\"lines\":[3,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,70,71,72,73,74,75,76,77,78,79,80,81,105,106,113,134,135,136,137,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156]}"
+}

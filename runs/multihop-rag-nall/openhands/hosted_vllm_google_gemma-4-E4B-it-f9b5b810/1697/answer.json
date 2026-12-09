@@ -1,0 +1,59 @@
+{
+  "task_id": "1697",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 23.44795315619558,
+  "text": "The provided context does not contain the CBSSports.com report regarding Caesars Sportsbook's new customer offer to allow for a direct comparison with the Sporting News report.\n\nThe context does contain two relevant pieces of information about Caesars Sportsbook's offers:\n\n1.  **From `Best_sports_betting_promo_codes_for_college_basketball_Claim_5_000_in_bonuses_from_Caesars_Sportsbook_BetMGM_Bet365_FanDuel_DraftKings_BetRivers-49b5676c.txt`**:\n    *   Line 23744 states: \"Top Sportsbook Bonuses Offer Promo Code Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000 BetMGM $1,500 First Bet + $50 bonus bet TSN50 Bet365 First Bet Safety Net up to $1,000 OR Bet $5, Get $150 in bonus bets TSNCO FanDuel Bet $5 on any moneyline, Get $150 in bonus bets if your team wins Click to claim DraftKings Up to $1,200 in welcome offers Click to claim BetRivers 2nd chance bet up to $500 SPORTSRIV\"\n    *   Line 23756 states: \"Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars!\"\n    *   Line 23759 states: \"Click to claim: Caesars Sportsbook promo code NEWS1000 for First Bet up to $1K on Caesars\"\n\n2.  **From `Best_sportsbook_bonus_offers_for_NFL_Monday_Night_Football_Eagles_vs._Seahawks_Claim_over_5_000_in_bonuses_from_Bet365_BetMGM_BetRivers_Caesars_Sportsbook_DraftKings_and_FanDuel_-6b28faba.txt`**:\n    *   Line 26686 states: \"After that, place your first Caesars Sportsbook bet and if it loses you’ll get the amount of that wager (up to $1,000) as a single bonus bet.\"\n\nSince the document containing the CBSSports.com report is not present, I cannot perform the requested comparison.\n\nNA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 48784,
+        "completion": 834,
+        "total": 49618
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 3,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 2
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -i \"Caesars Sportsbook\" *"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-E4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "afc8ef8f-a60f-411e-8f75-d8764ea61e46",
+        "calls": 3
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The provided context does not contain the CBSSports.com report regarding Caesars Sportsbook's new customer offer to allow for a direct comparison with the Sporting News report.\\n\\nThe context does contain two relevant pieces of information about Caesars Sportsbook's offers:\\n\\n1.  **From `Best_sports_betting_promo_codes_for_college_basketball_Claim_5_000_in_bonuses_from_Caesars_Sportsbook_BetMGM_Bet365_FanDuel_DraftKings_BetRivers-49b5676c.txt`**:\\n    *   Line 23744 states: \\\"Top Sportsbook Bonuses Offer Promo Code Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000 BetMGM $1,500 First Bet + $50 bonus bet TSN50 Bet365 First Bet Safety Net up to $1,000 OR Bet $5, Get $150 in bonus bets TSNCO FanDuel Bet $5 on any moneyline, Get $150 in bonus bets if your team wins Click to claim DraftKings Up to $1,200 in welcome offers Click to claim BetRivers 2nd chance bet up to $500 SPORTSRIV\\\"\\n    *   Line 23756 states: \\\"Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars!\\\"\\n    *   Line 23759 states: \\\"Click to claim: Caesars Sportsbook promo code NEWS1000 for First Bet up to $1K on Caesars\\\"\\n\\n2.  **From `Best_sportsbook_bonus_offers_for_NFL_Monday_Night_Football_Eagles_vs._Seahawks_Claim_over_5_000_in_bonuses_from_Bet365_BetMGM_BetRivers_Caesars_Sportsbook_DraftKings_and_FanDuel_-6b28faba.txt`**:\\n    *   Line 26686 states: \\\"After that, place your first Caesars Sportsbook bet and if it loses you’ll get the amount of that wager (up to $1,000) as a single bonus bet.\\\"\\n\\nSince the document containing the CBSSports.com report is not present, I cannot perform the requested comparison.\\n\\nNA\",\"lines\":[23744,23756,23759,26686]}"
+}

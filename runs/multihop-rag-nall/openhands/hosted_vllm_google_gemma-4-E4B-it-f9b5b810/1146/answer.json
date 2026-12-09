@@ -1,0 +1,59 @@
+{
+  "task_id": "1146",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 15.693649873137474,
+  "text": "The provided context does not contain any information answering your question.\n\nNA\n\nThe question is not answerable from the context.",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 55528,
+        "completion": 405,
+        "total": 55933
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 3,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 2
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -i -E \"fraud|conspiracy|trial|TechCrunch|Cnbc|investor\" *"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-E4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "88f45ab1-0115-4e08-bf5a-71ba93ae1203",
+        "calls": 3
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The provided context does not contain any information answering your question.\\n\\nNA\\n\\nThe question is not answerable from the context.\",\"lines\":[]}"
+}

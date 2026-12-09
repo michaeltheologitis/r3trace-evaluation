@@ -1,0 +1,61 @@
+{
+  "task_id": "2404",
+  "metadata": {
+    "question_type": "inference_query"
+  },
+  "seconds": 99.45789814600721,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 256770,
+        "completion": 1949,
+        "total": 258719
+      },
+      "usd": null,
+      "calls": 10
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 10,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 3,
+      "file_editor": 6
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -riE \"news|publisher|limited|AI model\" .",
+      "grep -riE \"news|publisher|limited|AI model\" ."
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-26B-A4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "a07dcde9-6ba2-4dfa-a286-3c3560cc2bed",
+        "calls": 10
+      }
+    ],
+    "model_calls": 10,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}

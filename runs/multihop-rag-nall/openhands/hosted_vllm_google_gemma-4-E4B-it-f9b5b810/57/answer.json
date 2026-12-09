@@ -1,0 +1,59 @@
+{
+  "task_id": "57",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 17.586483552120626,
+  "text": "The context provided does not contain the specific information needed to answer the question regarding inconsistencies in promotional offers reported by Sporting News on September 26, 2023, or by CBSSports.com on October 13, 2023, about the Caesars Sportsbook offer for new customers in Vermont.\n\nNA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-E4B-it": {
+      "tokens": {
+        "prompt": 48841,
+        "completion": 571,
+        "total": 49412
+      },
+      "usd": null,
+      "calls": 3
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 3,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 2
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -r \"Caesars Sportsbook\" ."
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-E4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "d5f2c07c-2f0e-42ed-af8f-5b2bf96740a6",
+        "calls": 3
+      }
+    ],
+    "model_calls": 3,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"The context provided does not contain the specific information needed to answer the question regarding inconsistencies in promotional offers reported by Sporting News on September 26, 2023, or by CBSSports.com on October 13, 2023, about the Caesars Sportsbook offer for new customers in Vermont.\\n\\nNA\",\"lines\":[]}"
+}

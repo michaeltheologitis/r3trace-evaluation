@@ -1,0 +1,66 @@
+{
+  "task_id": "57",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 565.5305011132732,
+  "text": "\nBased on the provided documents:\n\n*   **Sporting News (September 26, 2023):** Reported that for new sign-ups in Vermont, Caesars Sportsbook was expected to offer \"up to a $1,000 Bonus Bet if their first bet loses\" (line 172). The specific process involved entering the bonus code \"NEWS1000\" during registration (line 176) and placing a first bet within 30 days; if it lost, the user would receive a Bonus Bet worth up to $1,000 (line 178).\n*   **CBSSports.com (October 13, 2023):** Reported that new customers at Caesars Sportsbook \"can get up to $1000 in bonus bets if they lose their first bet\" (line 39246).\n\nThere was no inconsistency in the promotional offers reported by the two sources; both reported a welcome offer of up to $1,000 in bonus bets if the first bet loses.\n\n**References:**\n*   Sporting News: lines 172, 176, 178\n*   CBSSports.com: line 39246",
+  "usage": {
+    "hosted_vllm/google/gemma-4-31B-it": {
+      "tokens": {
+        "prompt": 323632,
+        "completion": 1134,
+        "total": 324766
+      },
+      "usd": null,
+      "calls": 12
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 12,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 8,
+      "file_editor": 3
+    },
+    "terminal_commands": [
+      "ls",
+      "grep -l \"Caesars Sportsbook\" *.txt",
+      "grep -l \"Sporting News\" *.txt && grep -l \"CBSSports.com\" *.txt",
+      "grep -i \"Caesars Sportsbook\" Vermont_Sportsbook_Promos_and_Sports_Betting_Launch_News-acad4df4.txt",
+      "grep -n \"Caesars Sportsbook\" /tmp/openhands-86w96ux1/work/Vermont_Sportsbook_Promos_and_Sports_Betting_Launch_News-acad4df4.txt",
+      "grep -r \"CBSSports.com\" .",
+      "grep -i \"Caesars Sportsbook\" /tmp/openhands-86w96ux1/work/2023_Kentucky_online_sports_betting_sites_Best_legal_sportsbooks_promos_bonuses_mobile_apps_how_to_bet-cee41485.txt",
+      "grep -C 10 \"Caesars Sportsbook\" /tmp/openhands-86w96ux1/work/2023_Kentucky_online_sports_betting_sites_Best_legal_sportsbooks_promos_bonuses_mobile_apps_how_to_bet-cee41485.txt"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-31B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "a0adfa3c-5f13-4e32-9795-982787611bc8",
+        "calls": 12
+      }
+    ],
+    "model_calls": 12,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"\\nBased on the provided documents:\\n\\n*   **Sporting News (September 26, 2023):** Reported that for new sign-ups in Vermont, Caesars Sportsbook was expected to offer \\\"up to a $1,000 Bonus Bet if their first bet loses\\\" (line 172). The specific process involved entering the bonus code \\\"NEWS1000\\\" during registration (line 176) and placing a first bet within 30 days; if it lost, the user would receive a Bonus Bet worth up to $1,000 (line 178).\\n*   **CBSSports.com (October 13, 2023):** Reported that new customers at Caesars Sportsbook \\\"can get up to $1000 in bonus bets if they lose their first bet\\\" (line 39246).\\n\\nThere was no inconsistency in the promotional offers reported by the two sources; both reported a welcome offer of up to $1,000 in bonus bets if the first bet loses.\\n\\n**References:**\\n*   Sporting News: lines 172, 176, 178\\n*   CBSSports.com: line 39246\",\"lines\":[172,176,178,39246]}"
+}

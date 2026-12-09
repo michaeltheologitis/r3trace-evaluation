@@ -1,0 +1,64 @@
+{
+  "task_id": "2448",
+  "metadata": {
+    "question_type": "comparison_query"
+  },
+  "seconds": 79.4286446259357,
+  "text": "\nYes, the articles from CBSSports.com and both articles from Sporting News agree that Caesars Sportsbook offers a welcome bonus of up to $1,000 to new sign-ups.\n\n*   **CBSSports.com**: In the article \"2023 Kentucky online sports betting sites: Best legal sportsbooks, promos, bonuses, mobile apps, how to bet\", it states that \"New customers can get up to $1000 in bonus bets if they lose their first bet\" (lines 23752).\n*   **Sporting News (Article 1)**: In \"Best sports betting promo codes for college basketball: Claim $5,000+ in bonuses from Caesars Sportsbook, BetMGM, Bet365, FanDuel, DraftKings, BetRivers\", it mentions \"Caesars Sportsbook Get $1,000 First Bet on Caesars\" (line 29002) and \"Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars!\" (line 29014).\n*   **Sporting News (Article 2)**: In \"Best sportsbook bonus offers for NFL Monday Night Football Eagles vs. Seahawks: Claim over $5,000 in bonuses from Bet365, BetMGM, BetRivers, Caesars Sportsbook, DraftKings and FanDuel\", it mentions \"Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000\" (line 51417) and \"Use our Caesars Sportsbook promo code NEWS1000 to register a new Caesars account and claim a First Bet bonus of up to $1,000\" (line 51442).",
+  "usage": {
+    "hosted_vllm/google/gemma-4-26B-A4B-it": {
+      "tokens": {
+        "prompt": 467906,
+        "completion": 1588,
+        "total": 469494
+      },
+      "usd": null,
+      "calls": 15
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 15,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 6,
+      "file_editor": 8
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -l \"Caesars Sportsbook\" *.txt",
+      "grep -l \"CBSSports.com\" *.txt",
+      "grep -i \"CBSSports.com\" *.txt",
+      "grep -l \"CBSSports.com\" *.txt",
+      "grep -l \"CBSSports.com\" *.txt"
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-26B-A4B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "84600e5a-686e-4025-8b29-21464fc7445e",
+        "calls": 15
+      }
+    ],
+    "model_calls": 15,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"\\nYes, the articles from CBSSports.com and both articles from Sporting News agree that Caesars Sportsbook offers a welcome bonus of up to $1,000 to new sign-ups.\\n\\n*   **CBSSports.com**: In the article \\\"2023 Kentucky online sports betting sites: Best legal sportsbooks, promos, bonuses, mobile apps, how to bet\\\", it states that \\\"New customers can get up to $1000 in bonus bets if they lose their first bet\\\" (lines 23752).\\n*   **Sporting News (Article 1)**: In \\\"Best sports betting promo codes for college basketball: Claim $5,000+ in bonuses from Caesars Sportsbook, BetMGM, Bet365, FanDuel, DraftKings, BetRivers\\\", it mentions \\\"Caesars Sportsbook Get $1,000 First Bet on Caesars\\\" (line 29002) and \\\"Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars!\\\" (line 29014).\\n*   **Sporting News (Article 2)**: In \\\"Best sportsbook bonus offers for NFL Monday Night Football Eagles vs. Seahawks: Claim over $5,000 in bonuses from Bet365, BetMGM, BetRivers, Caesars Sportsbook, DraftKings and FanDuel\\\", it mentions \\\"Caesars Sportsbook Get $1,000 First Bet on Caesars NEWS1000\\\" (line 51417) and \\\"Use our Caesars Sportsbook promo code NEWS1000 to register a new Caesars account and claim a First Bet bonus of up to $1,000\\\" (line 51442).\",\"lines\":[23752,29002,29014,51417,51442]}"
+}

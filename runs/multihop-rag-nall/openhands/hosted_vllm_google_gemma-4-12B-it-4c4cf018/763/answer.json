@@ -1,0 +1,60 @@
+{
+  "task_id": "763",
+  "metadata": {
+    "question_type": "temporal_query"
+  },
+  "seconds": 69.93758717970923,
+  "text": "NA",
+  "usage": {
+    "hosted_vllm/google/gemma-4-12B-it": {
+      "tokens": {
+        "prompt": 74499,
+        "completion": 173,
+        "total": 74672
+      },
+      "usd": null,
+      "calls": 4
+    }
+  },
+  "error": null,
+  "quotes": [],
+  "claims": null,
+  "relevant_trail": null,
+  "evidence_trail": null,
+  "truncation": null,
+  "audit": {
+    "status": "finished",
+    "steps": 4,
+    "condensations": 0,
+    "tool_calls": {
+      "terminal": 2,
+      "file_editor": 1
+    },
+    "terminal_commands": [
+      "ls -F",
+      "grep -rn \"October 7, 2023\" ."
+    ],
+    "counts": {
+      "network_commands": 0,
+      "outside_paths": 0
+    },
+    "network_commands": [],
+    "outside_paths": [],
+    "errors": [],
+    "agent_errors": 0,
+    "call_settings": [
+      {
+        "max_completion_tokens": 16384,
+        "model": "google/gemma-4-12B-it",
+        "path": "/v1/chat/completions",
+        "prompt_cache_key": "2cc75fd6-941c-4fb7-8a7f-facd8068d245",
+        "calls": 4
+      }
+    ],
+    "model_calls": 4,
+    "refused_calls": 0,
+    "calls_left_under_way": 0,
+    "leftover_processes_killed": 0
+  },
+  "answer_parsed": "{\"answer\":\"NA\",\"lines\":[]}"
+}
