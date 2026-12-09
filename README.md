@@ -8,6 +8,12 @@ Benchmarks, baselines, saved runs, and analysis notebook for the [r3trace](https
 uv sync
 ```
 
+The `openhands` method runs in an environment of its own (its SDK's dependencies conflict with `dr-agent`'s):
+
+```bash
+uv sync --project envs/openhands
+```
+
 Put API keys in a `.env` file (git-ignored), e.g. `OPENAI_API_KEY` for judging and RAG embeddings. The judge model (`openai/gpt-6-luna`) is configured in [`evals.toml`](evals.toml).
 
 ## Benchmarks
@@ -24,6 +30,7 @@ Put API keys in a `.env` file (git-ignored), e.g. `OPENAI_API_KEY` for judging a
 - **`llm-rag`** — LC-EBG RAG@K over 256-token chunks (`multihop-rag:nall` only; requires `--rag-k`, `--embedder`, and precomputed embeddings).
 - **`gpt-researcher`** — GPT-Researcher (`0.17.0`) in local-document mode with local BM25, offline (`multihop-rag` only).
 - **`dr-tulu`** — DR-Tulu (`dr-agent`) iterative search harness with local BM25 over 256-token chunks (`multihop-rag` only).
+- **`openhands`** — OpenHands (`openhands-sdk` and `openhands-tools` `1.66.0`) with its default CLI agent (terminal, file editor, task tracker) over the articles as files, without a sandbox (`multihop-rag` only; requires its own environment, above).
 - **`claude-code`** — Headless Claude Code (`claude -p`) in a sandboxed directory (`--effort {low,medium,high,xhigh,max}`; requires `claude`, `bwrap`, and `socat`).
 
 ## How to Run

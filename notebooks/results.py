@@ -109,6 +109,7 @@ def gemma_rows(model):
         **rag_rows(model),
         "GPT-Researcher": f"gpt-researcher/{model}",
         "DR-Tulu": f"dr-tulu/{model}",
+        "OpenHands": f"openhands/{model}",
         r"\method{} (ours)": f"r3trace/{model}",
     }
 

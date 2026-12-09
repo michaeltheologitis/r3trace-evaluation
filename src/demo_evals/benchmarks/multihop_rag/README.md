@@ -21,7 +21,7 @@ Uses all 2,255 non-null queries across 609 news articles in LC-EBG's fixed seed-
 - **`joint`**: 1 if both `ans` and `evid` are 1 (primary score).
 - **`citation_precision`**, **`citation_recall`**, **`citation_f1`**: Line-level citation retrieval metrics against gold evidence lines.
 
-Cited lines come from line numbers parsed from the reply (`llm`, `llm-rag`, `gpt-researcher`, `claude-code`) and/or haystack lines overlapped by located quotes (`r3trace` evidence trail, `dr-tulu` `<cite>` snippets). `llm-rag` maps cited chunk lines back to the task's full haystack numbering.
+Cited lines come from line numbers parsed from the reply (`llm`, `llm-rag`, `gpt-researcher`, `openhands`, `claude-code`) and/or haystack lines overlapped by located quotes (`r3trace` evidence trail, `dr-tulu` `<cite>` snippets). `llm-rag` maps cited chunk lines back to the task's full haystack numbering.
 
 ## Methods
 
@@ -30,6 +30,7 @@ Cited lines come from line numbers parsed from the reply (`llm`, `llm-rag`, `gpt
 - **`llm-rag`** (`multihop-rag:nall` only): Top-`K` 256-token chunks (`cl100k_base`, 10% overlap) ranked by cosine similarity across all 609 articles, using the `llm` prompt.
 - **`gpt-researcher`**: Bare question as query, line-numbered articles as local documents, and the `llm` prompt as `custom_prompt`.
 - **`dr-tulu`**: Bare question in exact-answer mode (`<answer>\boxed{}</answer>`), searching 256-token chunks via local BM25; `<cite>` snippet spans map to article body lines (excluding `[DOC]` headers).
+- **`openhands`**: The `llm` prompt, then that the documents are the files in the current folder and that each line begins with its line number; line-numbered articles as files in the agent's working folder.
 
 ## How to Run
 
